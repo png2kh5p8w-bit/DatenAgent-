@@ -1,0 +1,2983 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=5">
+<title>Daten-Agent</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daten-Agent">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2f3b" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#080f13" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="format-detection" content="telephone=no">
+<meta name="color-scheme" content="light dark">
+<meta name="claude:search" content="Web App, die CSV-, Excel- oder JSON-Daten lädt und Fragen dazu per Chat beantwortet. Ein Agent mit Google Gemini rechnet die Zahlen im Browser aus und zeichnet Diagramme und Tabellen. Hell und dunkel, für iPad und Handy.">
+<style>
+:root{
+  /* —— Design Tokens (primitive) —— */
+  --color-white:#ffffff;
+  --color-black:#0a0e10;
+  --color-teal-50:#e8f6fa;
+  --color-teal-100:#d0ecf3;
+  --color-teal-500:#1490b0;
+  --color-teal-700:#0a6a88;
+  --color-teal-900:#04222c;
+  --color-slate-50:#f0f4f7;
+  --color-slate-100:#e2eef3;
+  --color-slate-200:#d0dde4;
+  --color-slate-500:#5a6f7a;
+  --color-slate-800:#0c1a22;
+  --color-slate-900:#080f13;
+  --color-amber-400:#e09a2e;
+  --color-amber-300:#f0b84a;
+  --color-green-600:#1a9a5c;
+  --color-green-400:#3dcc86;
+  --color-red-700:#b3261e;
+  --color-red-300:#ff8a80;
+  --color-chart-1:#0f6e8c;
+  --color-chart-2:#e0a030;
+  --color-chart-3:#3f9b6e;
+  --color-chart-4:#c9503c;
+  --color-chart-5:#7a5cc2;
+  --color-chart-6:#2aa3b8;
+  --color-chart-7:#d1497f;
+  --color-chart-8:#8aa83a;
+
+  /* —— Semantic tokens (light) —— */
+  --color-bg:var(--color-slate-50);
+  --color-bg-subtle:var(--color-slate-100);
+  --color-surface:var(--color-white);
+  --color-surface-raised:#f7fbfd;
+  --color-text:var(--color-slate-800);
+  --color-text-muted:var(--color-slate-500);
+  --color-border:var(--color-slate-200);
+  --color-accent:var(--color-teal-700);
+  --color-accent-hover:var(--color-teal-500);
+  --color-accent-contrast:var(--color-white);
+  --color-warning:var(--color-amber-400);
+  --color-success:var(--color-green-600);
+  --color-danger:var(--color-red-700);
+
+  /* —— Spacing scale (4px base) —— */
+  --space-0:0;
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-5:20px;
+  --space-6:24px;
+  --space-8:32px;
+  --space-10:40px;
+  --space-12:48px;
+
+  /* —— Radius —— */
+  --radius-sm:8px;
+  --radius-md:12px;
+  --radius-lg:16px;
+  --radius-xl:22px;
+  --radius-full:999px;
+
+  /* —— Typography —— */
+  --font-sans:Figtree,"Avenir Next","Segoe UI",system-ui,sans-serif;
+  --font-display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --font-mono:ui-monospace,Menlo,Consolas,monospace;
+  --text-xs:0.75rem;
+  --text-sm:0.875rem;
+  --text-md:1rem;
+  --text-lg:1.125rem;
+  --text-xl:1.5rem;
+  --text-2xl:1.9rem;
+  --leading-tight:1.15;
+  --leading-normal:1.55;
+  --weight-medium:550;
+  --weight-semibold:650;
+  --weight-bold:700;
+  --weight-extrabold:800;
+
+  /* —— Elevation —— */
+  --shadow-sm:0 1px 2px rgba(12,40,55,.05);
+  --shadow-md:0 1px 2px rgba(12,40,55,.05),0 8px 24px rgba(12,40,55,.07);
+  --shadow-lg:0 2px 8px rgba(12,40,55,.1),0 16px 40px rgba(12,40,55,.1);
+  --shadow-focus:0 0 0 3px color-mix(in srgb,var(--color-accent) 18%,transparent);
+
+  /* —— Motion —— */
+  --ease-standard:cubic-bezier(.22,1,.36,1);
+  --duration-fast:120ms;
+  --duration-normal:200ms;
+  --duration-slow:320ms;
+
+  /* —— Layout —— */
+  --size-max-content:800px;
+  --size-touch:44px;
+  --size-touch-sm:40px;
+  --z-composer:50;
+  --z-toast:80;
+  --z-skip:100;
+
+  /* —— Legacy aliases (bestehende Styles) —— */
+  --bg:var(--color-bg);
+  --bg2:var(--color-bg-subtle);
+  --card:var(--color-surface);
+  --card2:var(--color-surface-raised);
+  --ink:var(--color-text);
+  --mut:var(--color-text-muted);
+  --line:var(--color-border);
+  --acc:var(--color-accent);
+  --acc2:var(--color-accent-hover);
+  --accink:var(--color-accent-contrast);
+  --sun:var(--color-warning);
+  --ok:var(--color-success);
+  --err:var(--color-danger);
+  --sh:var(--shadow-md);
+  --sh2:var(--shadow-lg);
+  --r:var(--radius-lg);
+  --r2:var(--radius-md);
+  --hd:var(--font-display);
+  --ease:var(--ease-standard);
+}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --color-bg:#080f13;
+    --color-bg-subtle:#0e1c24;
+    --color-surface:#101a21;
+    --color-surface-raised:#152229;
+    --color-text:#e6eef2;
+    --color-text-muted:#8fa3ad;
+    --color-border:#243540;
+    --color-accent:#5ec4e0;
+    --color-accent-hover:#8ad4ec;
+    --color-accent-contrast:#031820;
+    --color-warning:#f0b84a;
+    --color-success:#3dcc86;
+    --color-danger:#ff8a80;
+    --shadow-sm:0 1px 2px rgba(0,0,0,.4);
+    --shadow-md:0 1px 2px rgba(0,0,0,.4),0 8px 28px rgba(0,0,0,.35);
+    --shadow-lg:0 4px 16px rgba(0,0,0,.45),0 20px 48px rgba(0,0,0,.4);
+    --shadow-focus:0 0 0 3px color-mix(in srgb,var(--color-accent) 22%,transparent);
+  }
+}
+:root[data-theme=dark]{
+  --color-bg:#080f13;
+  --color-bg-subtle:#0e1c24;
+  --color-surface:#101a21;
+  --color-surface-raised:#152229;
+  --color-text:#e6eef2;
+  --color-text-muted:#8fa3ad;
+  --color-border:#243540;
+  --color-accent:#5ec4e0;
+  --color-accent-hover:#8ad4ec;
+  --color-accent-contrast:#031820;
+  --color-warning:#f0b84a;
+  --color-success:#3dcc86;
+  --color-danger:#ff8a80;
+  --shadow-sm:0 1px 2px rgba(0,0,0,.4);
+  --shadow-md:0 1px 2px rgba(0,0,0,.4),0 8px 28px rgba(0,0,0,.35);
+  --shadow-lg:0 4px 16px rgba(0,0,0,.45),0 20px 48px rgba(0,0,0,.4);
+  --shadow-focus:0 0 0 3px color-mix(in srgb,var(--color-accent) 22%,transparent);
+}
+
+*{box-sizing:border-box}
+html,body{margin:0}
+html{scroll-behavior:smooth}
+body{
+  background:
+    radial-gradient(1100px 480px at 92% -12%,color-mix(in srgb,var(--acc) 16%,transparent),transparent),
+    radial-gradient(800px 400px at -8% 4%,color-mix(in srgb,var(--sun) 10%,transparent),transparent),
+    var(--bg);
+  background-attachment:fixed;
+  color:var(--ink);
+  font:16px/1.55 Figtree,"Avenir Next","Segoe UI",system-ui,sans-serif;
+  padding:env(safe-area-inset-top) 0 0;
+  -webkit-text-size-adjust:100%;
+  font-variant-numeric:tabular-nums;
+  min-height:100dvh;
+}
+main{max-width:800px;margin:0 auto;padding:20px 18px 200px}
+/* Header */
+.top{display:flex;align-items:center;gap:14px;margin:4px 0 24px}
+.top img{
+  border-radius:14px;width:52px;height:52px;
+  box-shadow:0 0 0 1px var(--line),var(--sh);
+  transition:transform .25s var(--ease);
+}
+.top img:hover{transform:scale(1.04)}
+.top>div{flex:1;min-width:0}
+h1{font:800 1.9rem/1.05 var(--hd);margin:0;letter-spacing:-.03em}
+.top p{margin:5px 0 0;color:var(--mut);font-size:.92rem;font-weight:500}
+/* Section titles */
+h2{
+  display:flex;align-items:flex-start;gap:12px;
+  font:700 1.12rem/1.25 var(--hd);margin:0 0 16px;letter-spacing:-.01em;
+}
+h2 small{display:block;font:500 .82rem/1.35 Figtree,system-ui,sans-serif;color:var(--mut);margin-top:3px;letter-spacing:0}
+h2 .n{
+  flex:none;display:grid;place-items:center;
+  width:28px;height:28px;margin-top:1px;border-radius:9px;
+  background:linear-gradient(145deg,var(--acc),var(--acc2));
+  color:var(--accink);font:700 .85rem/1 var(--hd);
+  box-shadow:0 3px 10px color-mix(in srgb,var(--acc) 32%,transparent);
+}
+/* Cards */
+.card{
+  background:linear-gradient(180deg,var(--card) 0%,var(--card2) 100%);
+  border:1px solid var(--line);
+  border-radius:var(--r);
+  padding:20px 20px 18px;
+  margin-bottom:14px;
+  box-shadow:var(--sh);
+  transition:border-color .2s,box-shadow .25s var(--ease);
+}
+.card.drag{
+  border-color:var(--acc);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 18%,transparent),var(--sh2);
+}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.acts{flex-wrap:nowrap;overflow-x:auto;padding:2px 0 10px;margin-bottom:4px;scrollbar-width:none;-ms-overflow-style:none}
+.acts::-webkit-scrollbar{display:none}
+.acts>*{flex:none}
+/* Buttons */
+.btn,button{
+  font:600 .95rem Figtree,system-ui,sans-serif;
+  border:0;border-radius:12px;padding:11px 18px;
+  background:linear-gradient(145deg,var(--acc),var(--acc2));
+  color:var(--accink);cursor:pointer;min-height:44px;white-space:nowrap;
+  box-shadow:0 3px 12px color-mix(in srgb,var(--acc) 26%,transparent);
+  transition:transform .12s var(--ease),box-shadow .2s,border-color .15s,background .15s,opacity .15s;
+  letter-spacing:-.01em;
+}
+.btn:hover,button:hover{box-shadow:0 5px 18px color-mix(in srgb,var(--acc) 36%,transparent)}
+.btn:active,button:active{transform:scale(.97)}
+.btn.ghost,button.ghost{
+  background:color-mix(in srgb,var(--card) 80%,var(--bg));
+  color:var(--acc);
+  border:1.5px solid var(--line);
+  box-shadow:none;
+}
+.btn.ghost:hover,button.ghost:hover{
+  border-color:color-mix(in srgb,var(--acc) 55%,var(--line));
+  background:color-mix(in srgb,var(--acc) 8%,var(--card));
+}
+button:disabled{opacity:.38;cursor:not-allowed;box-shadow:none;transform:none}
+:focus-visible{outline:2.5px solid var(--acc);outline-offset:2px}
+.sm{padding:7px 14px;min-height:36px;font-size:.84rem;border-radius:10px;font-weight:600}
+.mut{color:var(--mut);font-size:.9rem;margin:12px 0 0;line-height:1.5}
+/* Status pill */
+.pill{
+  display:inline-flex;align-items:center;gap:6px;margin-left:8px;
+  padding:3px 11px;border-radius:999px;
+  background:color-mix(in srgb,var(--bg) 70%,var(--card));
+  border:1px solid var(--line);color:var(--mut);
+  font-size:.75rem;font-weight:600;vertical-align:2px;letter-spacing:.01em;
+}
+.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 2px color-mix(in srgb,var(--sun) 25%,transparent)}
+.pill.ok:before{background:var(--ok);box-shadow:0 0 0 2px color-mix(in srgb,var(--ok) 25%,transparent)}
+/* Settings */
+summary{cursor:pointer;font-weight:650;min-height:32px;list-style:none;user-select:none}
+summary::-webkit-details-marker{display:none}
+summary:before{
+  content:"";display:inline-block;width:0;height:0;margin-right:10px;
+  border-left:5px solid var(--acc);border-top:4px solid transparent;border-bottom:4px solid transparent;
+  transition:transform .18s var(--ease);vertical-align:2px;
+}
+details[open]>summary:before{transform:rotate(90deg)}
+.set{padding:16px 20px}
+label.f{display:block;margin:14px 0 6px;font-size:.8rem;font-weight:600;color:var(--mut);letter-spacing:.02em;text-transform:uppercase}
+input[type=password],input[type=text],select,textarea{
+  width:100%;font:inherit;color:var(--ink);background:var(--bg);
+  border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;
+  transition:border-color .15s,box-shadow .15s;
+}
+input[type=password]:focus,input[type=text]:focus,select:focus,textarea:focus{
+  border-color:var(--acc);outline:0;
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 18%,transparent);
+}
+input[type=checkbox]{width:18px;height:18px;margin-right:8px;vertical-align:-3px;accent-color:var(--acc)}
+select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='%23566a73'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+/* Stats tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin-top:16px}
+.tile{
+  position:relative;overflow:hidden;
+  background:var(--bg);border:1px solid var(--line);border-radius:14px;
+  padding:14px 14px 12px 18px;
+  transition:transform .15s var(--ease),border-color .15s;
+}
+.tile:hover{border-color:color-mix(in srgb,var(--acc) 40%,var(--line))}
+.tile:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--acc);border-radius:4px 0 0 4px}
+.tile.w:before{background:var(--sun)}
+.tile b{display:block;font:750 1.45rem/1.15 var(--hd);letter-spacing:-.02em}
+.tile span{color:var(--mut);font-size:.78rem;font-weight:500}
+#chk{margin-top:14px}
+/* Suggestion chips */
+#chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none;-ms-overflow-style:none}
+#chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;gap:2px}
+.chip button{
+  border-radius:999px;background:var(--card);
+  box-shadow:0 1px 3px rgba(12,40,55,.06);
+  border:1px solid var(--line);color:var(--ink);font-weight:550;
+  max-width:280px;overflow:hidden;text-overflow:ellipsis;
+}
+.chip button:hover{border-color:var(--acc);color:var(--acc);background:color-mix(in srgb,var(--acc) 6%,var(--card))}
+/* Empty state */
+#empty{
+  text-align:center;color:var(--mut);
+  padding:36px 18px 28px;
+  border:1.5px dashed color-mix(in srgb,var(--line) 80%,var(--mut));
+  border-radius:16px;
+  background:color-mix(in srgb,var(--bg) 55%,transparent);
+  margin-top:8px;
+}
+#chat:not(:empty)+#empty{display:none}
+#empty svg{width:140px;height:auto;margin-bottom:12px;opacity:.9}
+#empty b{display:block;color:var(--ink);font:700 1.08rem var(--hd);margin-bottom:6px;letter-spacing:-.015em}
+/* Chat messages */
+.msg{
+  margin:14px 0;border-radius:var(--r);padding:14px 16px;
+  animation:rise .32s var(--ease) both;
+}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.u{
+  background:linear-gradient(145deg,var(--acc),var(--acc2));
+  color:var(--accink);margin-left:12%;
+  border-bottom-right-radius:6px;font-weight:500;
+  box-shadow:0 6px 18px color-mix(in srgb,var(--acc) 26%,transparent);
+}
+.a{
+  background:var(--card);border:1px solid var(--line);
+  border-bottom-left-radius:6px;box-shadow:var(--sh);
+}
+.a:before{
+  content:"Agent";display:block;
+  font:700 .68rem/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--acc);margin-bottom:10px;opacity:.9;
+}
+.st{color:var(--mut);font-size:.9rem;font-weight:500}
+.st:before{
+  content:"";display:inline-block;width:8px;height:8px;border-radius:50%;
+  background:var(--acc);margin-right:10px;vertical-align:1px;
+  animation:pulse 1.1s ease-in-out infinite;
+}
+@keyframes pulse{50%{opacity:.3;transform:scale(.65)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.err{
+  color:var(--err);font-weight:600;margin-top:10px;white-space:pre-wrap;
+  padding:10px 12px;border-radius:10px;
+  background:color-mix(in srgb,var(--err) 8%,transparent);
+  border:1px solid color-mix(in srgb,var(--err) 22%,transparent);
+}
+.cw{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:14px;margin:14px 0;box-shadow:0 1px 3px rgba(12,40,55,.05);
+}
+:root[data-theme=dark] .cw,:root:not([data-theme=light]) .cw{
+  background:var(--card2);
+}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .cw{background:var(--card2)}
+}
+.cw button{color:var(--acc);border-color:var(--line);margin-top:10px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;font-size:.88rem;width:100%}
+th{
+  background:var(--bg);color:var(--mut);font-size:.7rem;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;position:sticky;top:0;
+}
+th,td{padding:10px 14px;text-align:left;white-space:nowrap;border-bottom:1px solid var(--line)}
+th.num,td.num{text-align:right;font-variant-numeric:tabular-nums}
+tr:nth-child(even) td{background:color-mix(in srgb,var(--bg) 50%,transparent)}
+tr:last-child td{border-bottom:0}
+tr:hover td{background:color-mix(in srgb,var(--acc) 5%,transparent)}
+.li{padding-left:1.1em;text-indent:-.85em;margin:4px 0}.li:before{content:"• ";color:var(--acc);font-weight:700}
+.p{margin:8px 0;line-height:1.55}
+.code{margin-top:12px}
+.code summary{font-size:.82rem;color:var(--mut);font-weight:550}
+.code pre{
+  overflow-x:auto;background:var(--bg);border:1px solid var(--line);
+  border-radius:12px;padding:14px;font:.78rem/1.55 ui-monospace,Menlo,Consolas,monospace;
+}
+.cl{display:grid;grid-template-columns:1fr 130px;gap:8px;margin:8px 0}
+.vf{
+  font-size:.88rem;margin-top:12px;padding:10px 14px;border-radius:12px;
+  border:1px solid var(--line);background:var(--bg);line-height:1.45;
+}
+.vf.w{border-color:color-mix(in srgb,var(--err) 45%,var(--line));color:var(--err);font-weight:600;background:color-mix(in srgb,var(--err) 6%,var(--bg))}
+.site-footer p{margin:0}.site-footer,footer{
+  text-align:center;color:var(--mut);font-size:.78rem;margin:22px 10px 0;
+  line-height:1.5;max-width:36em;margin-left:auto;margin-right:auto;
+}
+/* Composer bar */
+.bar{
+  position:fixed;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));
+  max-width:772px;margin:0 auto;padding:8px;
+  border-radius:24px;
+  background:color-mix(in srgb,var(--card) 88%,transparent);
+  -webkit-backdrop-filter:blur(20px) saturate(1.2);
+  backdrop-filter:blur(20px) saturate(1.2);
+  border:1px solid var(--line);
+  box-shadow:0 12px 40px rgba(8,28,40,.18),var(--sh);
+  transition:border-color .2s,box-shadow .25s;
+}
+.bar:focus-within{
+  border-color:color-mix(in srgb,var(--acc) 55%,var(--line));
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 16%,transparent),0 14px 44px rgba(8,28,40,.2);
+}
+.bar>div{display:flex;gap:8px;align-items:flex-end}
+textarea{
+  resize:none;max-height:160px;min-height:46px;border:0;background:transparent;
+  border-radius:14px;padding:12px 8px;box-shadow:none!important;line-height:1.4;
+}
+textarea:focus-visible{outline:0}
+#go{border-radius:999px;min-width:96px;font-weight:700}
+#go:disabled{opacity:.5}
+.ic{
+  width:44px;height:44px;padding:0;display:grid;place-items:center;
+  font-size:1.15rem;border-radius:50%;flex:none;
+}
+#thumbs{display:flex;gap:10px;overflow-x:auto;padding:6px 8px 10px}
+#thumbs[hidden]{display:none}
+.th{position:relative;flex:none}
+.th img{height:56px;width:56px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.th button{
+  position:absolute;top:-6px;right:-6px;min-height:22px;width:22px;padding:0;
+  border-radius:50%;font-size:.75rem;line-height:1;
+  background:var(--ink);color:var(--card);border:0;box-shadow:var(--sh);
+}
+.uimg{display:block;max-width:100%;max-height:200px;border-radius:12px;margin-top:10px;border:1px solid color-mix(in srgb,var(--accink) 20%,transparent)}
+.cw canvas{max-height:320px}
+/* Theme toggle */
+#theme{
+  width:44px;height:44px;border-radius:50%;padding:0;
+  display:grid;place-items:center;font-size:1.15rem;
+}
+/* File load row polish */
+label.btn{display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+/* Touch / iOS basics */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:contain}
+button,.btn,label.btn,a,.chip button,.ex-ask,.ex-copy{
+  touch-action:manipulation;
+  -webkit-user-select:none;user-select:none;
+}
+textarea,input,select{-webkit-user-select:text;user-select:text}
+/* iOS: 16px verhindert Auto-Zoom bei Fokus */
+input[type=password],input[type=text],select,textarea{font-size:16px}
+#q{font-size:16px;line-height:1.45}
+.acts,#chips,.tw,#thumbs{-webkit-overflow-scrolling:touch;scroll-behavior:smooth}
+.acts,#chips{scroll-snap-type:x proximity}
+.chip{scroll-snap-align:start}
+/* Composer: grössere Hit-Areas */
+.ic{width:46px;height:46px;min-width:46px}
+#go{min-height:46px;min-width:100px;padding:12px 18px}
+.bar{
+  left:max(10px, env(safe-area-inset-left));
+  right:max(10px, env(safe-area-inset-right));
+  bottom:calc(10px + env(safe-area-inset-bottom));
+  padding:10px;
+  border-radius:22px;
+  z-index:50;
+}
+.bar>div{gap:6px}
+@media(max-width:520px){
+  main{
+    padding:12px 12px 0;
+    padding-bottom:calc(120px + env(safe-area-inset-bottom));
+  }
+  h1{font-size:1.5rem}
+  .top{margin:0 0 16px;gap:12px}
+  .top img{width:44px;height:44px;border-radius:12px}
+  .top p{font-size:.86rem}
+  .u{margin-left:4%;padding:12px 14px}
+  .a{padding:12px 14px}
+  .card{padding:14px;border-radius:14px;margin-bottom:12px}
+  .btn,button{min-height:46px;padding:12px 16px;border-radius:12px}
+  .sm{min-height:40px;padding:8px 14px}
+  .chip button{min-height:40px;padding:8px 14px;font-size:.88rem;max-width:min(280px,78vw)}
+  .row{gap:8px}
+  /* Datei-Buttons stapeln auf schmalen Screens besser */
+  .row.file-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .row.file-row .btn,
+  .row.file-row button{width:100%;justify-content:center}
+  .row.file-row #resume{grid-column:1/-1}
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .tile b{font-size:1.25rem}
+  .ex-item pre{max-height:220px;font-size:.72rem}
+  .ex-actions{flex-direction:column;align-items:stretch}
+  .ex-actions button{width:100%;justify-content:center}
+  .bar{
+    left:8px;right:8px;
+    bottom:calc(8px + env(safe-area-inset-bottom));
+    max-width:none;
+    border-radius:20px;
+    padding:8px;
+  }
+  #go{min-width:88px;font-size:.95rem}
+  .cw{padding:10px;overflow-x:auto}
+  .cw canvas{max-height:260px}
+  footer{font-size:.72rem;padding:0 6px;margin:16px 4px 0}
+  /* Horizontal tables: hint area */
+  .tw{border-radius:12px;-webkit-overflow-scrolling:touch}
+}
+/* Sehr schmale iPhones SE */
+@media(max-width:380px){
+  h1{font-size:1.35rem}
+  .top img{width:40px;height:40px}
+  main{padding-left:10px;padding-right:10px}
+  .ic{width:42px;height:42px;min-width:42px;font-size:1.05rem}
+}
+/* Landscape + home indicator */
+@media(max-height:420px) and (orientation:landscape){
+  main{padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+  .bar{padding:6px}
+  #q{min-height:40px;max-height:88px}
+}
+/* Dynamic keyboard offset via JS sets --kb */
+.bar{bottom:calc(10px + env(safe-area-inset-bottom) + var(--kb, 0px))}
+@media(max-width:520px){
+  .bar{bottom:calc(8px + env(safe-area-inset-bottom) + var(--kb, 0px))}
+  main{padding-bottom:calc(120px + env(safe-area-inset-bottom) + var(--kb, 0px))}
+}
+
+.tblpick{margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.tblpick select{margin-top:4px}
+.tblpick .f{margin-top:0}
+
+#stop{border-radius:999px;min-width:88px;color:var(--err);border-color:color-mix(in srgb,var(--err) 35%,var(--line))}
+#stop:not([hidden]){display:inline-flex;align-items:center;justify-content:center}
+.templates{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.templates:empty{display:none}
+.templates button{
+  border-radius:999px;min-height:40px;font-size:.84rem;
+  background:color-mix(in srgb,var(--acc) 10%,var(--card));
+  border:1.5px solid color-mix(in srgb,var(--acc) 30%,var(--line));
+  color:var(--ink);box-shadow:none;
+}
+.templates button:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 16%,var(--card))}
+.templates button small{display:block;font-weight:500;color:var(--mut);font-size:.72rem;margin-top:2px}
+#preview{margin-top:12px}
+.tblpick{margin-top:12px}
+
+.skip{
+  position:absolute;left:-9999px;top:0;z-index:100;
+  padding:10px 16px;background:var(--acc);color:var(--accink);
+  border-radius:0 0 12px 0;font-weight:700;
+}
+.skip:focus{left:0;outline-offset:2px}
+.site-header{display:flex;align-items:center;gap:14px;margin:4px 0 24px}
+.site-header .brand{flex:1;min-width:0}
+.site-header .logo{border-radius:14px;width:52px;height:52px;box-shadow:0 0 0 1px var(--line),var(--sh)}
+.section-head{display:flex;align-items:flex-start;gap:12px;margin:0 0 16px}
+.section-head .n{
+  flex:none;display:grid;place-items:center;width:28px;height:28px;margin-top:1px;
+  border-radius:9px;background:linear-gradient(145deg,var(--acc),var(--acc2));
+  color:var(--accink);font:700 .85rem/1 var(--hd);
+  box-shadow:0 3px 10px color-mix(in srgb,var(--acc) 32%,transparent);
+}
+.section-head h2{font:700 1.12rem/1.25 var(--hd);margin:0;letter-spacing:-.01em}
+.section-head p{margin:3px 0 0;font:500 .82rem/1.35 Figtree,system-ui,sans-serif;color:var(--mut)}
+.composer{
+  position:fixed;left:max(10px, env(safe-area-inset-left));right:max(10px, env(safe-area-inset-right));
+  bottom:calc(10px + env(safe-area-inset-bottom) + var(--kb, 0px));
+  max-width:772px;margin:0 auto;padding:10px;border-radius:22px;z-index:50;
+  background:color-mix(in srgb,var(--card) 88%,transparent);
+  -webkit-backdrop-filter:blur(20px) saturate(1.2);backdrop-filter:blur(20px) saturate(1.2);
+  border:1px solid var(--line);box-shadow:0 12px 40px rgba(8,28,40,.18),var(--sh);
+}
+.composer:focus-within{
+  border-color:color-mix(in srgb,var(--acc) 55%,var(--line));
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 16%,transparent),0 14px 44px rgba(8,28,40,.2);
+}
+.composer-tools{display:flex;gap:8px;align-items:flex-end}
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+.toast{
+  position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom) + var(--kb,0px));
+  transform:translateX(-50%) translateY(12px);z-index:80;
+  max-width:min(520px,92vw);padding:12px 16px;border-radius:14px;
+  background:var(--ink);color:var(--card);font-size:.9rem;font-weight:550;line-height:1.4;
+  box-shadow:var(--sh2);opacity:0;pointer-events:none;transition:opacity .2s,transform .25s var(--ease);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);pointer-events:auto}
+.toast.ok{background:color-mix(in srgb,var(--ok) 85%,var(--ink))}
+.toast.err{background:color-mix(in srgb,var(--err) 90%,#400)}
+.help-steps{margin:12px 0 0;padding:12px 14px;border-radius:14px;background:var(--bg);border:1px dashed var(--line)}
+.help-steps ol{margin:8px 0 0;padding-left:1.25em;color:var(--mut);font-size:.9rem}
+.help-steps li{margin:4px 0}
+.help-steps strong{color:var(--ink)}
+#info.ok{color:var(--ok)}
+#info.warn{color:color-mix(in srgb,var(--sun) 80%,var(--ink))}
+.acts-label{font-size:.75rem;font-weight:650;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;width:100%;margin:4px 0 0}
+
+/* =============================================================================
+   UI-Komponenten – Design Patterns (Single-File Design System)
+   -----------------------------------------------------------------------------
+   1) Token Pattern     – Design-Tokens in :root (Farbe, Radius, Schatten, Ease)
+   2) Surface Pattern   – .card / .surface = erhabene Inhaltsfläche
+   3) Section Pattern   – .section-head + nummerierter Block (Workflow)
+   4) Button Pattern    – primär | .ghost | .sm | .ic (gleiche Hit-Area-Logik)
+   5) Chip Pattern      – horizontale, scrollbare Schnellaktionen
+   6) Status Pattern    – .pill · .toast · #info (Feedback-Kanal)
+   7) Composer Pattern  – fixes .bar / .composer (Eingabe über Tastatur)
+   8) Disclosure Pattern– <details> für progressive disclosure
+   9) Empty Pattern     – #empty = Zero-Data-State
+  10) List/Table Pattern– .tw + table (datenreiche Darstellung)
+  ============================================================================= */
+
+/* Surface */
+.surface,.card{
+  background:linear-gradient(180deg,var(--card) 0%,var(--card2) 100%);
+  border:1px solid var(--line);
+  border-radius:var(--r);
+  box-shadow:var(--sh);
+}
+.surface-inset{
+  background:var(--bg);
+  border:1px solid var(--line);
+  border-radius:var(--r2);
+}
+
+/* Button variants (explizit) */
+.btn-primary,button:not(.ghost):not(.ic){
+  /* primary already default on button */
+}
+.btn-secondary,button.ghost,.btn.ghost{
+  background:color-mix(in srgb,var(--card) 80%,var(--bg));
+  color:var(--acc);
+  border:1.5px solid var(--line);
+  box-shadow:none;
+}
+.btn-danger#stop{
+  color:var(--err);
+  border-color:color-mix(in srgb,var(--err) 35%,var(--line));
+}
+
+/* Field pattern */
+.field{display:flex;flex-direction:column;gap:6px;margin:12px 0}
+.field > .f{margin:0}
+
+/* Stack / Cluster layout patterns */
+.stack{display:flex;flex-direction:column;gap:12px}
+.cluster{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cluster-nowrap{display:flex;flex-wrap:nowrap;gap:8px;align-items:center;overflow-x:auto}
+
+/* Status / Banner */
+.banner{
+  padding:12px 14px;border-radius:var(--r2);border:1px solid var(--line);
+  background:color-mix(in srgb,var(--acc) 8%,var(--card));font-size:.9rem;
+}
+.banner.warn{background:color-mix(in srgb,var(--sun) 12%,var(--card));border-color:color-mix(in srgb,var(--sun) 35%,var(--line))}
+.banner.err{background:color-mix(in srgb,var(--err) 8%,var(--card));border-color:color-mix(in srgb,var(--err) 30%,var(--line))}
+
+/* Skeleton loading pattern */
+.skeleton{
+  background:linear-gradient(90deg,var(--line),color-mix(in srgb,var(--card) 60%,var(--line)),var(--line));
+  background-size:200% 100%;animation:sk 1.2s ease-in-out infinite;border-radius:8px;min-height:1em;
+}
+@keyframes sk{0%{background-position:100% 0}100%{background-position:-100% 0}}
+@media(prefers-reduced-motion:reduce){.skeleton{animation:none}}
+
+/* Code examples */
+.ex{margin-top:4px}
+.ex-grid{display:grid;gap:12px;margin-top:12px}
+.ex-item{
+  background:var(--bg);border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;transition:border-color .15s;
+}
+.ex-item:hover{border-color:color-mix(in srgb,var(--acc) 40%,var(--line))}
+.ex-item h3{
+  font:700 .92rem/1.3 var(--hd);margin:0 0 6px;letter-spacing:-.01em;
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+}
+.ex-item h3 .tag{
+  font:600 .68rem/1 Figtree,sans-serif;letter-spacing:.04em;text-transform:uppercase;
+  padding:3px 8px;border-radius:999px;background:color-mix(in srgb,var(--acc) 12%,var(--card));
+  color:var(--acc);border:1px solid color-mix(in srgb,var(--acc) 25%,var(--line));
+}
+.ex-item p{margin:0 0 10px;color:var(--mut);font-size:.88rem;line-height:1.45}
+.ex-item pre{
+  margin:0;overflow-x:auto;background:color-mix(in srgb,var(--card) 70%,var(--bg));
+  border:1px solid var(--line);border-radius:10px;padding:12px 14px;
+  font:.76rem/1.55 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);
+  white-space:pre;
+}
+.ex-item .ex-ask{
+  margin-top:10px;font-size:.82rem;min-height:34px;padding:6px 12px;
+}
+.ex-item .ex-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.ex-item pre{max-height:280px}
+.ex-item .ex-copy{font-size:.78rem;min-height:32px;padding:5px 11px}
+.ex-api{
+  display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;
+}
+.ex-api code{
+  font:.75rem/1.3 ui-monospace,Menlo,Consolas,monospace;
+  padding:4px 8px;border-radius:8px;background:var(--bg);border:1px solid var(--line);
+}
+
+
+#pOut .tw{margin-top:12px}#pOut td a{color:var(--color-accent,#0a6a88);font-weight:600}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.pbul{margin:12px 0 0;padding-left:1.1em}.pbul li{margin:4px 0}
+#mic.on{background:var(--color-red-700,#b3261e);color:#fff;border-color:transparent}
+#testout{position:fixed;inset:auto 8px 8px 8px;z-index:99;background:#fff;color:#111;border:2px solid #0a6a88;border-radius:12px;padding:10px;font:12px/1.4 monospace;white-space:pre-wrap;max-height:50vh;overflow:auto}
+
+/* Seitenmenü */
+#scrim{position:fixed;inset:0;background:rgba(6,20,26,.5);z-index:85;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+#scrim[hidden]{display:none}
+#drawer{position:fixed;top:0;bottom:0;left:0;width:min(86vw,330px);z-index:90;background:var(--card);color:var(--ink);border-right:1px solid var(--line);box-shadow:0 0 40px rgba(0,0,0,.3);transform:translateX(-104%);transition:transform .25s cubic-bezier(.22,1,.36,1);padding:calc(12px + env(safe-area-inset-top)) 14px calc(16px + env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;visibility:hidden}
+#drawer.open{transform:none;visibility:visible}
+.dr-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.dr-head strong{font-size:1.15rem}
+.dr-new{width:100%;margin:4px 0 12px}
+#drawer details{border-top:1px solid var(--line);padding:8px 0}
+#drawer summary{font-weight:700;min-height:40px;display:flex;align-items:center}
+.dr-item{display:flex;gap:6px;margin:6px 0}
+.dr-main{flex:1;min-width:0;text-align:left;overflow:hidden;text-overflow:ellipsis}
+.dr-q{display:block;width:100%;text-align:left;margin:6px 0;white-space:normal;line-height:1.3}
+.dr-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+/* Eingabeleiste: Anhänge hinter ＋ */
+#amenu{display:flex;gap:10px;padding:6px 8px 10px}#amenu[hidden]{display:none}
+#q{font-size:max(16px,1rem)}
+@media (max-width:600px){
+  #go{font-size:0;width:46px;min-width:46px;padding:0;border-radius:50%}
+  #go:before{content:"↑";font-size:1.5rem;line-height:1;font-weight:700}
+  #go:disabled:before{content:"…"}
+  .composer-tools{gap:6px}
+}
+button,.btn,label.ic{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media (display-mode: standalone){html,body{overscroll-behavior-y:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main-content">Zum Inhalt springen</a>
+<a class="skip" href="#composer">Zur Eingabe springen</a>
+
+<main id="main-content">
+  <header class="top site-header" role="banner">
+    <button type="button" class="ghost ic" id="menuBtn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="drawer">☰</button>
+    <img id="logo" class="logo" alt="Logo Daten-Agent" width="48" height="48">
+    <div class="brand">
+      <h1>Daten-Agent</h1>
+      <p>Daten laden, Frage stellen – Auswertung und Diagramme im Browser.</p>
+    </div>
+    <button type="button" class="ghost ic" id="theme" aria-label="Darstellung: Hell oder Dunkel" title="Darstellung umschalten">🌓</button>
+  </header>
+
+  <section id="settings" class="card set surface" data-pattern="disclosure-settings" aria-labelledby="settings-title">
+    <details id="set">
+      <summary id="settings-title">Einstellungen &amp; API-Key <span class="pill" id="pill"></span></summary>
+      <div class="settings-body">
+<label class="f" for="prov">Anbieter</label>
+<select id="prov"><option value="gemini">Google Gemini</option><option value="groq">Groq</option><option value="openrouter">OpenRouter</option></select>
+<label class="f" for="key" id="keylab">API-Key</label>
+<input type="password" id="key" autocomplete="off">
+<label class="f"><input type="checkbox" id="rem"> Key in diesem Browser merken</label>
+<p class="mut">Tipp: Key speichern. Für automatischen Wechsel bei Limits beide Anbieter hinterlegen.</p>
+<label class="f"><input type="checkbox" id="dbl"> Ergebnisse doppelt nachrechnen (genauer, etwas langsamer)</label>
+<details><summary>Datenschutz: Was wird gesendet?</summary><p class="mut">An Google bzw. Groq gehen deine Fragen, die Spaltennamen mit Typen, die ersten fünf Zeilen, der Daten-Check und die Ergebnisse der Berechnungen (Ausgaben, Tabellen- und Diagrammwerte). Die ganze Datei bleibt auf deinem Gerät, der Code läuft lokal. Bei kostenlosen Tarifen können Anbieter Eingaben nach ihren Bedingungen auswerten: Lies diese, bevor du sensible Daten nutzt.</p></details>
+<label class="f" for="palSel">Diagrammfarben</label><select id="palSel"><option value="">Standard</option><option value="pastell">Pastell</option><option value="kontrast">Hoher Kontrast</option><option value="grau">Graustufen</option></select>
+<label class="f" for="model">Modell</label>
+<select id="model"></select>
+      </div>
+    </details>
+  </section>
+
+  <section id="data-load" class="card surface" data-pattern="section-workflow" aria-labelledby="data-title">
+    <header class="section-head">
+      <span class="n" aria-hidden="true">1</span>
+      <div>
+        <h2 id="data-title">1. Daten laden</h2>
+        <p>CSV, Excel oder JSON – oder zum Ausprobieren Beispieldaten</p>
+      </div>
+    </header>
+<div class="row file-row">
+<label class="btn" title="CSV, Excel oder JSON">Datei öffnen<input type="file" id="file" accept=".csv,.tsv,.txt,.xlsx,.xls,.json,text/csv,text/plain,application/json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel" multiple hidden></label>
+<button type="button" class="ghost" id="demo" title="Demo-Umsatzdaten 2026">Beispieldaten</button>
+<button type="button" class="ghost" id="url" title="Öffentliche CSV oder Google Sheet">Per Link</button>
+<label class="btn ghost" id="pdfTabL" title="Tabelle aus einem PDF lesen">PDF-Tabelle<input type="file" id="pdfTab" accept="application/pdf,.pdf" hidden></label>
+<input type="text" id="pdfPages" placeholder="Seiten, z. B. 1-3" aria-label="Seiten für die PDF-Tabelle (optional)" style="width:150px">
+<button type="button" class="ghost" id="resume" hidden title="Letzte Sitzung wiederherstellen">Weitermachen</button>
+</div>
+<div class="row file-row" style="margin-top:8px">
+<label class="btn ghost" title="Zweite Datei zum Vergleich">+ Vergleich<input type="file" id="file2" accept=".csv,.tsv,.txt,.xlsx,.xls,.json,text/csv,text/plain,application/json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel" multiple hidden></label>
+<button type="button" class="ghost" id="demo2" title="2025 und 2026 zum Vergleich">Demo-Vergleich</button>
+<button type="button" class="ghost" id="cmp" disabled title="Beide Tabellen analysieren lassen">Jetzt vergleichen</button>
+</div>
+<div id="tblpick" class="tblpick" hidden>
+  <label class="f" for="mainTbl">Haupttabelle</label>
+  <select id="mainTbl" aria-label="Haupttabelle wählen"></select>
+  <p class="mut" id="tblhint" style="margin-top:8px"></p>
+</div>
+<p class="mut" id="info">Noch keine Daten. Starte mit <strong>Beispieldaten</strong> oder öffne eine eigene Datei.</p>
+<div class="help-steps" id="onboard">
+  <strong>So geht’s</strong>
+  <ol>
+    <li>Optional: unter <strong>Einstellungen</strong> den API-Key eintragen</li>
+    <li><strong>Beispieldaten</strong> oder eigene Datei laden</li>
+    <li>Unten eine Frage tippen oder eine <strong>Vorlage</strong> starten</li>
+  </ol>
+</div>
+<div id="tiles" class="tiles"></div>
+<details id="preview" hidden><summary>Datenvorschau (erste Zeilen)</summary><div id="prevb"></div></details>
+<details id="chk" hidden><summary>Daten-Check und Bereinigen</summary><div id="chkb"></div></details>
+  </section>
+
+<details class="card set" id="proj"><summary>Projekte</summary>
+<div class="pgrid"><div><label class="f" for="projSel">Gespeicherte Projekte</label><select id="projSel"></select></div><div><label class="f" for="projName">Name (neu)</label><input type="text" id="projName" placeholder="z. B. Preise Q1"></div></div>
+<div class="row" style="margin-top:10px"><button type="button" class="sm" id="projSave">Speichern</button><button type="button" class="ghost sm" id="projLoad">Laden</button><button type="button" class="ghost sm" id="projDel">Löschen</button></div></details>
+<details class="card set" id="price"><summary>Preisvergleich mit Marktpreisen <span class="pill">Gemini-Websuche</span></summary>
+<p class="mut" style="margin-top:8px">Vergleicht deine Preise mit aktuellen Preisen im Netz. Lade deine Tabelle oder trage Produkte unten ein. Eigene Preise sind optional. Zur Suche gehen Produktname, Artikelnummer, dein Preis und die URL an Google (Gemini).</p>
+<div class="pgrid">
+<div><label class="f" for="pId">Artikelnummer</label><select id="pId"></select></div>
+<div><label class="f" for="pName">Produktname</label><select id="pName"></select></div>
+<div><label class="f" for="pPrice">Mein Preis (optional)</label><select id="pPrice"></select></div>
+<div><label class="f" for="pUrl">Ziel-URL (optional)</label><select id="pUrl"></select></div>
+<div><label class="f" for="pTax">Meine Preise sind</label><select id="pTax"><option value="0">brutto</option><option value="0.19">netto (19 % USt)</option><option value="0.07">netto (7 % USt)</option></select></div>
+<div><label class="f" for="pMax">Anzahl Produkte (max.)</label><input type="text" id="pMax" value="10" inputmode="numeric"></div>
+</div>
+<label class="f" for="pList">Oder Produkte direkt eintragen (eine Zeile pro Produkt, optional: Name; Artikelnummer; Preis)</label>
+<textarea id="pList" rows="3" placeholder="Akku-Schrauber 18V; A-1001; 99,90&#10;Bohrer-Set 13-teilig" style="width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px"></textarea>
+<label class="f" for="pSites">Websites (z. B. Amazon.de, Idealo.de)</label>
+<input type="text" id="pSites" placeholder="leer = gängige deutsche Shops und Preisvergleiche">
+<div class="pgrid">
+<div><label class="f" for="pEk">Einkaufspreis (optional)</label><select id="pEk"></select></div>
+<div><label class="f" for="pTarget">Ziel zum Markt in % (z. B. -2)</label><input type="text" id="pTarget" value="0" inputmode="decimal"></div>
+<div><label class="f" for="pMinM">Mindestmarge in %</label><input type="text" id="pMinM" placeholder="z. B. 15" inputmode="decimal"></div></div>
+<label class="f"><input type="checkbox" id="pVerify" checked> Preis auf der Produktseite gegenprüfen</label>
+<label class="f" id="pResL" hidden><input type="checkbox" id="pResume"> Letzten abgebrochenen Lauf fortsetzen</label>
+<div class="row" style="margin-top:12px"><button type="button" id="pGo">Marktpreise recherchieren</button><button type="button" class="ghost" id="pStop" hidden>Stopp</button><button type="button" class="ghost" id="pHistBtn">Verlauf</button></div>
+<p class="mut" id="pInfo"></p><div id="pOut"></div><div id="pHist"></div></details>
+<details class="card set ex" id="examples" aria-labelledby="examples-sum">
+<summary id="examples-sum">Code-Beispiele <span class="pill">optional</span></summary>
+<p class="mut" style="margin-top:8px">Für Fortgeschrittene: fertige Auswertungs-Muster. Mit <strong>Frage stellen</strong> startet der Agent eine passende Analyse (Beispieldaten empfohlen).</p>
+<div class="ex-grid">
+
+  <div class="ex-item">
+    <h3>1. Summe, Mittelwert, Min, Max <span class="tag">Aggregation</span></h3>
+    <p>Kennzahlen einer Zahlenspalte mit fehlenden Werten absichern und deutsch formatieren.</p>
+    <pre>// Spalte anpassen, falls nötig
+const col = "umsatz";
+const werte = data
+  .map(r => r[col])
+  .filter(v => typeof v === "number" && isFinite(v));
+
+if (!werte.length) {
+  print("Keine Zahlen in Spalte:", col);
+} else {
+  const summe = werte.reduce((a, b) => a + b, 0);
+  const mittel = summe / werte.length;
+  const min = Math.min(...werte);
+  const max = Math.max(...werte);
+  const fmt = n => n.toLocaleString("de-DE", { maximumFractionDigits: 2 });
+
+  print("Spalte:", col);
+  print("Anzahl Werte:", werte.length, "| fehlend:", data.length - werte.length);
+  print("Summe:", fmt(summe));
+  print("Mittelwert:", fmt(mittel));
+  print("Minimum:", fmt(min));
+  print("Maximum:", fmt(max));
+
+  table([{
+    Spalte: col,
+    Anzahl: werte.length,
+    Summe: Number(summe.toFixed(2)),
+    Mittelwert: Number(mittel.toFixed(2)),
+    Minimum: min,
+    Maximum: max
+  }]);
+}</pre>
+    <div class="ex-actions">
+      <button type="button" class="ghost sm ex-copy">Code kopieren</button>
+      <button type="button" class="ghost sm ex-ask" data-q="Berechne Summe, Mittelwert, Minimum und Maximum vom Umsatz und zeige die Kennzahlen als Tabelle">Frage stellen</button>
+    </div>
+  </div>
+
+  <div class="ex-item">
+    <h3>2. Gruppierung nach Kategorie <span class="tag">Tabelle</span></h3>
+    <p>Summen und Anteile je Gruppe, sortiert und als Tabelle.</p>
+    <pre>const groupCol = "region";
+const valueCol = "umsatz";
+const map = {};
+
+for (const r of data) {
+  const key = r[groupCol] == null || r[groupCol] === "" ? "unbekannt" : String(r[groupCol]);
+  const val = typeof r[valueCol] === "number" && isFinite(r[valueCol]) ? r[valueCol] : 0;
+  if (!map[key]) map[key] = { summe: 0, anzahl: 0 };
+  map[key].summe += val;
+  map[key].anzahl += 1;
+}
+
+const total = Object.values(map).reduce((a, x) => a + x.summe, 0);
+const rows = Object.entries(map)
+  .map(([gruppe, x]) => ({
+    [groupCol]: gruppe,
+    Summe: Number(x.summe.toFixed(2)),
+    Anzahl: x.anzahl,
+    "Anteil %": total ? Number(((x.summe / total) * 100).toFixed(1)) : 0
+  }))
+  .sort((a, b) => b.Summe - a.Summe);
+
+table(rows);
+print("Gruppen:", rows.length, "| Gesamtsumme:", total.toLocaleString("de-DE", { maximumFractionDigits: 2 }));</pre>
+    <div class="ex-actions">
+      <button type="button" class="ghost sm ex-copy">Code kopieren</button>
+      <button type="button" class="ghost sm ex-ask" data-q="Gruppiere den Umsatz nach Region: Summe, Anzahl und Anteil in Prozent, als Tabelle absteigend sortiert">Frage stellen</button>
+    </div>
+  </div>
+
+  <div class="ex-item">
+    <h3>3. Zeitreihe als Liniendiagramm <span class="tag">Diagramm</span></h3>
+    <p>Monatsaggregation mit sortierter Achse, Titel und Achsenbeschriftung.</p>
+    <pre>const dateCol = "datum";
+const valueCol = "umsatz";
+const map = {};
+
+for (const r of data) {
+  const raw = r[dateCol];
+  if (raw == null || raw === "") continue;
+  const month = String(raw).slice(0, 7); // YYYY-MM
+  if (!/^\d{4}-\d{2}$/.test(month)) continue;
+  const val = typeof r[valueCol] === "number" && isFinite(r[valueCol]) ? r[valueCol] : 0;
+  map[month] = (map[month] || 0) + val;
+}
+
+const labels = Object.keys(map).sort();
+const values = labels.map(k => Number(map[k].toFixed(2)));
+
+if (!labels.length) {
+  print("Keine gültigen Monatsdaten in", dateCol);
+} else {
+  const monate = ["", "Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
+  const labelsDe = labels.map(k => {
+    const [y, m] = k.split("-");
+    return monate[Number(m)] + " " + y;
+  });
+
+  chart({
+    type: "line",
+    data: {
+      labels: labelsDe,
+      datasets: [{
+        label: valueCol,
+        data: values,
+        tension: 0.25,
+        fill: false
+      }]
+    },
+    options: {
+      plugins: {
+        title: { display: true, text: valueCol + " über die Zeit" }
+      },
+      scales: {
+        x: { title: { display: true, text: "Monat" } },
+        y: { title: { display: true, text: valueCol }, beginAtZero: true }
+      }
+    }
+  });
+  print("Monate:", labels.length, "| Zeitraum:", labels[0], "bis", labels[labels.length - 1]);
+}</pre>
+    <div class="ex-actions">
+      <button type="button" class="ghost sm ex-copy">Code kopieren</button>
+      <button type="button" class="ghost sm ex-ask" data-q="Zeichne den Umsatz über die Zeit als Liniendiagramm nach Monaten, mit Titel und Achsenbeschriftung">Frage stellen</button>
+    </div>
+  </div>
+
+  <div class="ex-item">
+    <h3>4. Balkendiagramm nach Produkt <span class="tag">Vergleich</span></h3>
+    <p>Mengenvergleich inklusive Sortierung und klarer Beschriftung.</p>
+    <pre>const catCol = "produkt";
+const valueCol = "menge";
+const map = {};
+
+for (const r of data) {
+  const key = r[catCol] == null || r[catCol] === "" ? "sonstige" : String(r[catCol]);
+  const val = typeof r[valueCol] === "number" && isFinite(r[valueCol]) ? r[valueCol] : 0;
+  map[key] = (map[key] || 0) + val;
+}
+
+const entries = Object.entries(map).sort((a, b) => b[1] - a[1]);
+const labels = entries.map(e => e[0]);
+const values = entries.map(e => Number(e[1].toFixed(2)));
+
+chart({
+  type: "bar",
+  data: {
+    labels,
+    datasets: [{ label: valueCol, data: values }]
+  },
+  options: {
+    plugins: {
+      title: { display: true, text: valueCol + " nach " + catCol }
+    },
+    scales: {
+      x: { title: { display: true, text: catCol } },
+      y: { title: { display: true, text: valueCol }, beginAtZero: true }
+    }
+  }
+});
+
+table(entries.map(([k, v]) => ({ [catCol]: k, [valueCol]: Number(v.toFixed(2)) })));
+print("Kategorien:", labels.length);</pre>
+    <div class="ex-actions">
+      <button type="button" class="ghost sm ex-copy">Code kopieren</button>
+      <button type="button" class="ghost sm ex-ask" data-q="Vergleiche die Menge nach Produkt als Balkendiagramm und zeige die Werte zusätzlich als Tabelle">Frage stellen</button>
+    </div>
+  </div>
+
+  <div class="ex-item">
+    <h3>5. Top-N Zeilen <span class="tag">Ranking</span></h3>
+    <p>Die stärksten Einträge extrahieren und tabellarisch ausgeben.</p>
+    <pre>const valueCol = "umsatz";
+const n = 10;
+
+const top = data
+  .filter(r => typeof r[valueCol] === "number" && isFinite(r[valueCol]))
+  .sort((a, b) => b[valueCol] - a[valueCol])
+  .slice(0, n)
+  .map((r, i) => ({
+    Rang: i + 1,
+    datum: r.datum,
+    produkt: r.produkt,
+    region: r.region,
+    menge: r.menge,
+    umsatz: r.umsatz
+  }));
+
+if (!top.length) {
+  print("Keine Zahlen in", valueCol);
+} else {
+  table(top);
+  const sumTop = top.reduce((a, r) => a + r.umsatz, 0);
+  const sumAll = data
+    .map(r => r[valueCol])
+    .filter(v => typeof v === "number")
+    .reduce((a, b) => a + b, 0);
+  print("Top", top.length, "| Summe Top:", sumTop.toLocaleString("de-DE"));
+  print("Anteil an Gesamt:", sumAll ? ((sumTop / sumAll) * 100).toFixed(1) + " %" : "–");
+}</pre>
+    <div class="ex-actions">
+      <button type="button" class="ghost sm ex-copy">Code kopieren</button>
+      <button type="button" class="ghost sm ex-ask" data-q="Zeige die Top 10 Zeilen nach Umsatz mit Rang, Datum, Produkt, Region und Anteil an der Gesamtsumme">Frage stellen</button>
+    </div>
+  </div>
+
+  <div class="ex-item">
+    <h3>6. Datenqualität &amp; Ausreißer <span class="tag">Prüfung</span></h3>
+    <p>Fehlwerte, Spannweite und IQR-Ausreißer systematisch prüfen.</p>
+    <pre>const col = "umsatz";
+const raw = data.map(r => r[col]);
+const vals = raw.filter(v => typeof v === "number" && isFinite(v));
+const miss = raw.length - vals.length;
+
+if (!vals.length) {
+  print("Keine Zahlen in Spalte:", col);
+} else {
+  const sorted = [...vals].sort((a, b) => a - b);
+  const q = p => sorted[Math.min(sorted.length - 1, Math.max(0, Math.floor(p * (sorted.length - 1))))];
+  const q1 = q(0.25), q3 = q(0.75), iqr = q3 - q1;
+  const low = q1 - 1.5 * iqr, high = q3 + 1.5 * iqr;
+  const outliers = vals.filter(v => v < low || v > high);
+  const mean = vals.reduce((a, b) => a + b, 0) / vals.length;
+
+  table([{
+    Spalte: col,
+    Zeilen: data.length,
+    Gültig: vals.length,
+    Fehlend: miss,
+    Minimum: sorted[0],
+    Q1: Number(q1.toFixed(2)),
+    Median: Number(q(0.5).toFixed(2)),
+    Q3: Number(q3.toFixed(2)),
+    Maximum: sorted[sorted.length - 1],
+    Mittelwert: Number(mean.toFixed(2)),
+    Ausreißer: outliers.length
+  }]);
+
+  print("IQR-Grenzen:", low.toFixed(2), "bis", high.toFixed(2));
+  if (outliers.length) {
+    const sample = [...outliers].sort((a, b) => b - a).slice(0, 8);
+    print("Beispiel-Ausreißer:", sample.map(v => v.toLocaleString("de-DE")).join(", "));
+  } else {
+    print("Keine IQR-Ausreißer gefunden.");
+  }
+}</pre>
+    <div class="ex-actions">
+      <button type="button" class="ghost sm ex-copy">Code kopieren</button>
+      <button type="button" class="ghost sm ex-ask" data-q="Prüfe die Datenqualität der Spalte Umsatz: fehlende Werte, Quartile, Mittelwert und IQR-Ausreißer als Tabelle">Frage stellen</button>
+    </div>
+  </div>
+
+  <div class="ex-item">
+    <h3>7. Kreuztabelle Region × Produkt <span class="tag">Pivot</span></h3>
+    <p>Zwei Dimensionen kombinieren – klassische Pivot-Auswertung.</p>
+    <pre>const rowCol = "region";
+const colCol = "produkt";
+const valueCol = "umsatz";
+const pivot = {};
+const colKeys = new Set();
+
+for (const r of data) {
+  const row = r[rowCol] == null || r[rowCol] === "" ? "unbekannt" : String(r[rowCol]);
+  const col = r[colCol] == null || r[colCol] === "" ? "sonstige" : String(r[colCol]);
+  const val = typeof r[valueCol] === "number" && isFinite(r[valueCol]) ? r[valueCol] : 0;
+  if (!pivot[row]) pivot[row] = {};
+  pivot[row][col] = (pivot[row][col] || 0) + val;
+  colKeys.add(col);
+}
+
+const colsSorted = [...colKeys].sort();
+const rows = Object.keys(pivot).sort().map(row => {
+  const out = { [rowCol]: row };
+  let sum = 0;
+  for (const c of colsSorted) {
+    const v = pivot[row][c] || 0;
+    out[c] = Number(v.toFixed(2));
+    sum += v;
+  }
+  out.Summe = Number(sum.toFixed(2));
+  return out;
+});
+
+table(rows);
+print("Zeilen:", rows.length, "| Spalten:", colsSorted.length);</pre>
+    <div class="ex-actions">
+      <button type="button" class="ghost sm ex-copy">Code kopieren</button>
+      <button type="button" class="ghost sm ex-ask" data-q="Erstelle eine Kreuztabelle Umsatz nach Region und Produkt inklusive Zeilensumme">Frage stellen</button>
+    </div>
+  </div>
+
+  <div class="ex-item">
+    <h3>8. Kreisdiagramm Anteile <span class="tag">Anteile</span></h3>
+    <p>Verteilung einer Kategorie als Doughnut mit Prozentwerten in der Tabelle.</p>
+    <pre>const catCol = "region";
+const valueCol = "umsatz";
+const map = {};
+
+for (const r of data) {
+  const key = r[catCol] == null || r[catCol] === "" ? "unbekannt" : String(r[catCol]);
+  const val = typeof r[valueCol] === "number" && isFinite(r[valueCol]) ? r[valueCol] : 0;
+  map[key] = (map[key] || 0) + val;
+}
+
+const entries = Object.entries(map).sort((a, b) => b[1] - a[1]);
+const total = entries.reduce((a, e) => a + e[1], 0);
+const labels = entries.map(e => e[0]);
+const values = entries.map(e => Number(e[1].toFixed(2)));
+
+chart({
+  type: "doughnut",
+  data: {
+    labels,
+    datasets: [{ label: valueCol, data: values }]
+  },
+  options: {
+    plugins: {
+      title: { display: true, text: "Anteile " + valueCol + " nach " + catCol }
+    }
+  }
+});
+
+table(entries.map(([k, v]) => ({
+  [catCol]: k,
+  [valueCol]: Number(v.toFixed(2)),
+  "Anteil %": total ? Number(((v / total) * 100).toFixed(1)) : 0
+})));
+print("Gesamt:", total.toLocaleString("de-DE", { maximumFractionDigits: 2 }));</pre>
+    <div class="ex-actions">
+      <button type="button" class="ghost sm ex-copy">Code kopieren</button>
+      <button type="button" class="ghost sm ex-ask" data-q="Zeige die Umsatz-Anteile nach Region als Kreisdiagramm und als Tabelle mit Prozent">Frage stellen</button>
+    </div>
+  </div>
+
+</div>
+  <div class="ex-item">
+    <h3>9. Zwei Tabellen vergleichen <span class="tag">Vergleich</span></h3>
+    <p>Schema und Kennzahlen zweier Tabellen aus <code>tables</code> gegenüberstellen.</p>
+    <pre>const names = Object.keys(tables);
+if (names.length < 2) {
+  print("Mindestens zwei Tabellen in tables nötig.");
+} else {
+  const a = names[0], b = names[1];
+  const A = tables[a], B = tables[b];
+  const colsA = Object.keys(A[0] || {});
+  const colsB = Object.keys(B[0] || {});
+  const common = colsA.filter(c => colsB.includes(c));
+  const onlyA = colsA.filter(c => !colsB.includes(c));
+  const onlyB = colsB.filter(c => !colsA.includes(c));
+
+  print("A:", a, A.length, "Zeilen | B:", b, B.length, "Zeilen");
+  print("Gemeinsame Spalten:", common.join(", ") || "–");
+  print("Nur in A:", onlyA.join(", ") || "–");
+  print("Nur in B:", onlyB.join(", ") || "–");
+
+  const numCols = common.filter(c =>
+    A.some(r => typeof r[c] === "number") && B.some(r => typeof r[c] === "number")
+  );
+
+  const rows = numCols.map(c => {
+    const sum = (arr) => arr.reduce((s, r) => s + (typeof r[c] === "number" ? r[c] : 0), 0);
+    const sa = sum(A), sb = sum(B);
+    return {
+      Spalte: c,
+      ["Summe " + a]: Number(sa.toFixed(2)),
+      ["Summe " + b]: Number(sb.toFixed(2)),
+      Differenz: Number((sa - sb).toFixed(2)),
+      "Δ %": sb ? Number((((sa - sb) / sb) * 100).toFixed(1)) : null
+    };
+  });
+  if (rows.length) table(rows);
+
+  // Optional: grouped bar für erste Zahlenspalte
+  if (numCols[0]) {
+    const c = numCols[0];
+    const sum = (arr) => arr.reduce((s, r) => s + (typeof r[c] === "number" ? r[c] : 0), 0);
+    chart({
+      type: "bar",
+      data: {
+        labels: [c],
+        datasets: [
+          { label: a, data: [Number(sum(A).toFixed(2))] },
+          { label: b, data: [Number(sum(B).toFixed(2))] }
+        ]
+      },
+      options: {
+        plugins: { title: { display: true, text: "Vergleich " + c } }
+      }
+    });
+  }
+}</pre>
+    <div class="ex-actions">
+      <button type="button" class="ghost sm ex-copy">Code kopieren</button>
+      <button type="button" class="ghost sm ex-ask" data-q="Vergleiche alle geladenen Tabellen: Schema, Summen gemeinsamer Zahlenspalten und relative Differenzen">Frage stellen</button>
+    </div>
+  </div>
+
+<p class="mut" style="margin-top:14px"><strong>API im Worker:</strong></p>
+<div class="ex-api">
+  <code>data</code><code>columns</code><code>tables</code><code>print(...)</code><code>table(rows, max?)</code><code>chart(config)</code>
+</div>
+<p class="mut">Kein DOM, kein <code>fetch</code>, keine externen Bibliotheken. <code>chart</code>-Config nur als reines JSON (keine Funktionen). Zahlen mit <code>toLocaleString("de-DE")</code> formatieren.</p>
+</details>
+
+  <section id="qa" class="card surface" data-pattern="section-workflow" aria-labelledby="qa-title">
+    <header class="section-head">
+      <span class="n" aria-hidden="true">2</span>
+      <div>
+        <h2 id="qa-title">2. Auswerten</h2>
+        <p>Frage stellen, Vorlage starten oder Bericht erzeugen</p>
+      </div>
+    </header>
+<div id="chips"></div>
+<p class="acts-label">Vorlagen</p>
+<div id="templates" class="templates"></div>
+<p class="acts-label">Gespräch &amp; Export</p>
+<div class="row acts">
+<button type="button" class="ghost sm" id="reset" disabled title="Chat leeren">Neu starten</button>
+<button type="button" class="ghost sm" id="star" title="Aktuelle Frage in den Vorschlägen behalten">★ Merken</button>
+<button type="button" class="ghost sm" id="san" disabled title="Bisherige Fragen als Vorlage speichern">Als Vorlage</button>
+<button type="button" class="ghost sm" id="autorep" disabled title="Fertigen Bericht erzeugen (HTML + Markdown)">Bericht erstellen</button>
+<button type="button" class="ghost sm" id="rep" disabled title="Chat inkl. Diagramme als HTML">HTML</button>
+<button type="button" class="ghost sm" id="pdf" title="Chat als PDF drucken oder sichern">PDF</button>
+<button type="button" class="ghost sm" id="repmd" disabled title="Strukturierter Markdown-Bericht">Markdown</button>
+<button type="button" class="ghost sm" id="replast" disabled title="Nur die letzte Antwort">Nur letzte</button>
+</div>
+<div id="chat" aria-live="polite"></div>
+<div id="empty"><svg viewBox="0 0 160 100" aria-hidden="true"><rect x="14" y="58" width="22" height="30" rx="5" style="fill:var(--acc);opacity:.35"/><rect x="46" y="40" width="22" height="48" rx="5" style="fill:var(--acc);opacity:.55"/><rect x="78" y="48" width="22" height="40" rx="5" style="fill:var(--acc);opacity:.75"/><rect x="110" y="22" width="22" height="66" rx="5" style="fill:var(--acc)"/><path d="M25 46 L57 28 L89 36 L121 10" fill="none" style="stroke:var(--sun)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="121" cy="10" r="6" style="fill:var(--sun)"/></svg><b>Hier erscheinen die Antworten</b>Lade zuerst Daten oben. Danach kannst du fragen, Vorlagen nutzen oder einen Bericht erstellen.</div>
+  </section>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>Key und Rohdaten bleiben auf dem Gerät. An die KI gehen nur Fragen, Spalteninfos und Rechenergebnisse. <span style="opacity:.85">Enter sendet, Umschalt+Enter neue Zeile.</span></p>
+  </footer>
+</main>
+
+<div id="scrim" hidden></div>
+<aside id="drawer" aria-label="Menü" aria-hidden="true">
+  <div class="dr-head"><strong>Menü</strong><button type="button" class="ghost ic" id="drClose" aria-label="Menü schließen">✕</button></div>
+  <button type="button" class="dr-new" id="drNew">＋ Neues Projekt</button>
+  <details id="drInst"><summary>App installieren</summary><p class="mut" id="instHint"></p><button type="button" class="sm" id="instBtn" hidden>App installieren</button></details>
+  <details open><summary>Projekte</summary><div id="drProj"></div></details>
+  <details open><summary>Suchverlauf</summary><div id="drHist"></div><button type="button" class="ghost sm" id="drHistClr">Verlauf löschen</button></details>
+  <details><summary>Schnellzugriff</summary><div class="dr-links">
+    <button type="button" class="ghost sm" data-go="data">Daten laden</button>
+    <button type="button" class="ghost sm" data-go="price">Preisvergleich</button>
+    <button type="button" class="ghost sm" data-go="set">Einstellungen</button>
+    <button type="button" class="ghost sm" data-go="wp">Webpreissuche</button>
+    <button type="button" class="ghost sm" data-go="theme">Hell/Dunkel</button></div></details>
+</aside>
+<form id="composer" class="bar composer" data-pattern="composer" aria-label="Nachricht an den Agenten">
+  <div id="thumbs" hidden></div>
+  <div class="composer-tools">
+    <label class="btn ghost ic" aria-label="Foto aufnehmen" title="Foto aufnehmen">📷<input type="file" id="cam" accept="image/*" capture="environment" hidden></label>
+    <label class="btn ghost ic" aria-label="Bild auswählen" title="Bild auswählen">🖼<input type="file" id="pic" accept="image/*" multiple hidden></label>
+<label class="btn ghost ic" aria-label="PDF anhängen" title="PDF anhängen">📄<input type="file" id="docIn" accept="application/pdf,.pdf" multiple hidden></label>
+<button type="button" class="ghost ic" id="mic" aria-label="Diktieren" title="Diktieren">🎤</button>
+    <label class="sr-only" for="q">Frage eingeben</label>
+    <textarea id="q" rows="1" placeholder="z. B. Umsatz nach Region als Diagramm…" enterkeyhint="send" autocomplete="off" autocorrect="on" autocapitalize="sentences"></textarea>
+    <button type="submit" id="go" aria-label="Frage senden" title="Frage senden">Fragen</button>
+    <button type="button" id="stop" class="ghost" hidden aria-label="Anfrage abbrechen" title="Abbrechen">Abbrechen</button>
+  </div>
+</form>
+
+<script src="libs/chart.umd.min.js"></script>
+<script>window.Chart||document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"><\/script>')</script>
+<script src="libs/papaparse.min.js"></script>
+<script>window.Papa||document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"><\/script>')</script>
+<script src="libs/xlsx.full.min.js"></script>
+<script>window.XLSX||document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"><\/script>')</script>
+<script>
+const $=s=>document.querySelector(s);
+/* Design Tokens → JS (für Charts, Toast, dynamische Styles) */
+function token(name, fallback){
+  const v=getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  return v||fallback||"";
+}
+function tokensChartPalette(){
+  return [1,2,3,4,5,6,7,8].map(i=>token("--color-chart-"+i)).filter(Boolean);
+}
+const TOKENS={
+  get accent(){return token("--color-accent","#0a6a88")},
+  get text(){return token("--color-text","#0c1a22")},
+  get muted(){return token("--color-text-muted","#5a6f7a")},
+  get surface(){return token("--color-surface","#fff")},
+  get border(){return token("--color-border","#d0dde4")},
+  get danger(){return token("--color-danger","#b3261e")},
+  get success(){return token("--color-success","#1a9a5c")},
+  get warning(){return token("--color-warning","#e09a2e")},
+  get bg(){return token("--color-bg","#f0f4f7")},
+  get radius(){return token("--radius-lg","16px")},
+  get font(){return token("--font-sans")},
+  get chart(){return tokensChartPalette()}
+};
+
+function toast(msg,kind){
+  let n=$(".toast");
+  if(!n){n=document.createElement("div");n.className="toast";n.setAttribute("role","status");document.body.appendChild(n)}
+  n.textContent=msg;n.className="toast"+(kind?" "+kind:"")+" show";
+  clearTimeout(toast._t);toast._t=setTimeout(()=>n.classList.remove("show"),3200);
+}
+function setInfo(msg,kind){
+  const el=$("#info");if(!el)return;
+  el.textContent=msg;
+  el.classList.remove("ok","warn");
+  if(kind)el.classList.add(kind);
+  const ob=$("#onboard");if(ob)ob.hidden=!!(typeof data!=="undefined"&&data.length);
+}
+
+const $$=(s,r=document)=>r.querySelectorAll(s);
+function sampleRows(arr,max){
+  const n=arr.length;if(n<=max)return arr;
+  const out=new Array(max),step=(n-1)/(max-1);
+  for(let i=0;i<max;i++)out[i]=arr[Math.round(i*step)];
+  return out;
+}
+function frag(){return document.createDocumentFragment()}
+function debounce(fn,ms){let t;return function(){const a=arguments,c=this;clearTimeout(t);t=setTimeout(()=>fn.apply(c,a),ms)}}
+function scheduleIdle(fn){
+  if(typeof requestIdleCallback==="function")requestIdleCallback(()=>fn(),{timeout:800});
+  else setTimeout(fn,0);
+}
+
+const DEF={
+  gemini:["gemini-3.8-flash","gemini-3.6-flash","gemini-3.5-flash-lite"],
+  groq:["qwen/qwen3.8-27b","openai/gpt-oss-120b","openai/gpt-oss-20b","llama-3.3-70b-versatile","llama-3.1-8b-instant"]
+};
+DEF.openrouter=["meta-llama/llama-3.3-70b-instruct:free","mistralai/mistral-small-3.1-24b-instruct:free","google/gemma-3-27b-it:free"];
+const PNAME={gemini:"Gemini",groq:"Groq",openrouter:"OpenRouter"},VISION=new Set();
+function pickOR(j){
+  const free=(j.data||[]).filter(m=>{const p=m.pricing||{};return(/:free$/.test(m.id)||(+p.prompt===0&&+p.completion===0))&&(m.supported_parameters||[]).includes("tools")});
+  free.sort((a,b)=>(b.context_length||0)-(a.context_length||0));
+  return {ids:free.map(m=>m.id),vision:free.filter(m=>((m.architecture||{}).input_modalities||[]).includes("image")).map(m=>m.id)}}
+let TB={},SESS=null,dname="",PF=[],SUG=[],SQ=[],PROV="gemini",MODELS=DEF.gemini,loaded=false;
+const EP=m=>"https://generativelanguage.googleapis.com/v1beta/models/"+m+":generateContent";
+const PAL0=()=> (TOKENS.chart.length?TOKENS.chart:["#0f6e8c","#e0a030","#3f9b6e","#c9503c","#7a5cc2","#2aa3b8","#d1497f","#8aa83a"]);
+const TOOL={functionDeclarations:[{name:"run_js",description:"Führt synchrones JavaScript im Browser aus. Kern: data, columns, tables, print, chart(config als reines JSON ohne Funktionen), table(rows,max). Hilfsfunktionen: num(x), sum(arr,col?), mean(arr,col?), median(arr,col?), quantile(arr,p,col?), groupBy(arr,keyCol,valCol,agg), describe(arr,cols?), corr(arr,colA,colB), topN(arr,col,n), filterEq(arr,col,val). Variablen bleiben nicht erhalten. Kein DOM, fetch oder Netzwerk.",parameters:{type:"object",properties:{code:{type:"string",description:"JavaScript-Code"}},required:["code"]}}]};
+let data=[],cols=[],contents=[],worker=null,busy=false,mi=0,abortAsk=null;
+const MAX_CONTENTS=24;
+function trimContents(){if(contents.length>MAX_CONTENTS)contents=contents.slice(-MAX_CONTENTS)}
+
+class Fatal extends Error{}
+function friendlyHttpError(code,msg){
+  msg=String(msg||"").slice(0,200);
+  const m={0:"Keine Verbindung oder Zeitüberschreitung. Internet prüfen und erneut versuchen.",400:"Anfrage abgelehnt (400).",401:"API-Key ungültig oder fehlt.",403:"Zugriff verweigert. Key oder Region prüfen.",404:"Modell nicht verfügbar.",413:"Anfrage zu groß. Weniger Daten oder Bilder nutzen.",429:"Limit des Gratis-Tarifs erreicht. Kurz warten oder den anderen Anbieter nutzen."};
+  return (code>=500?"Der Anbieter hat gerade ein Problem ("+code+").":(m[code]||("Fehler "+code+".")))+" "+msg}
+
+$("#logo").src=document.querySelector('link[rel="icon"]').href;
+function pill(){$("#pill").textContent=PNAME[PROV]+" · "+($("#model").value||"");$("#pill").classList.toggle("ok",!!$("#key").value.trim())}
+$("#key").addEventListener("input",pill);
+$("#model").onchange=pill;
+const fillModels=()=>{$("#model").innerHTML="";MODELS.forEach(m=>$("#model").add(new Option(m,m)));pill()};fillModels();
+const KEYS={gemini:"gk",groq:"qk",openrouter:"ok"},SK=()=>KEYS[PROV];
+function setProv(p){
+  $("#prov").value=p;PROV=p;loaded=false;MODELS=DEF[p];fillModels();
+  $("#keylab").textContent=({gemini:"Gemini API-Key (aistudio.google.com)",groq:"Groq API-Key (console.groq.com/keys)",openrouter:"OpenRouter API-Key (openrouter.ai/keys)"})[p];
+  let k="";try{k=localStorage.getItem(SK())||"";localStorage.setItem("pv",p)}catch(e){}
+  $("#key").value=k;$("#rem").checked=!!k;loadModels()}
+$("#prov").onchange=()=>setProv($("#prov").value);
+$("#key").onchange=$("#rem").onchange=()=>{try{$("#rem").checked?localStorage.setItem(SK(),$("#key").value):localStorage.removeItem(SK())}catch(e){}};
+$("#key").addEventListener("change",()=>{loaded=false;loadModels()});
+try{const pv=localStorage.getItem("pv");if(pv&&DEF[pv])$("#prov").value=pv}catch(e){}
+setProv($("#prov").value);
+
+/* Code von Gemini läuft in einem Worker: kein Zugriff auf Seite oder Key, Abbruch nach 10 s */
+const WSRC=`let data=[],columns=[],tables={};
+self.onmessage=e=>{const m=e.data;
+if(m.t==='init'){data=m.data;columns=m.columns;tables=m.tables;return}
+const o={logs:[],charts:[],tables:[],error:null};
+const s=x=>typeof x==='string'?x:JSON.stringify(x,null,1);
+const print=(...a)=>o.logs.push(a.map(s).join(' '));
+const chart=c=>o.charts.push(JSON.parse(JSON.stringify(c)));
+const table=(r,n=30)=>o.tables.push(JSON.parse(JSON.stringify(r.slice(0,n))));
+const num=v=>{if(v==null||v==='')return null;if(typeof v==='number')return isFinite(v)?v:null;let t=String(v).trim();if(/^-?\\d{1,3}(\\.\\d{3})+(,\\d+)?$/.test(t)||/^-?\\d+,\\d+$/.test(t))t=t.replace(/\\./g,'').replace(',','.');const n=parseFloat(t);return isFinite(n)?n:null};
+const colVals=(arr,col)=>{const a=arr||data;return a.map(r=>col?num(r[col]):num(r)).filter(v=>v!=null)};
+const sum=(arr,col)=>{const v=col!=null||typeof arr==='string'?colVals(typeof arr==='string'?data:arr,typeof arr==='string'?arr:col):colVals(arr,null);return v.reduce((a,b)=>a+b,0)};
+const mean=(arr,col)=>{const v=col!=null||typeof arr==='string'?colVals(typeof arr==='string'?data:arr,typeof arr==='string'?arr:col):colVals(arr,null);return v.length?sum(v)/v.length:null};
+const median=(arr,col)=>{const v=colVals(typeof arr==='string'?data:arr,typeof arr==='string'?arr:col).sort((a,b)=>a-b);if(!v.length)return null;const m=Math.floor(v.length/2);return v.length%2?v[m]:(v[m-1]+v[m])/2};
+const quantile=(arr,p,col)=>{const v=colVals(arr,col).sort((a,b)=>a-b);if(!v.length)return null;const i=Math.min(v.length-1,Math.max(0,Math.floor(p*(v.length-1))));return v[i]};
+const groupBy=(arr,keyCol,valCol,agg)=>{agg=agg||'sum';const map={};(arr||data).forEach(r=>{const k=r[keyCol]==null||r[keyCol]===''?'(leer)':String(r[keyCol]);const v=valCol?num(r[valCol]):1;if(v==null&&valCol)return;if(!map[k])map[k]={n:0,s:0};map[k].n++;map[k].s+=(v==null?0:v)});return Object.keys(map).sort().map(k=>{const x=map[k];const row={};row[keyCol]=k;row.anzahl=x.n;if(valCol){row.summe=x.s;row.mittel=x.n?x.s/x.n:null;if(agg==='mean')row.wert=row.mittel;else row.wert=row.summe}return row})};
+const describe=(arr,cols)=>{const a=arr||data;const cs=cols||Object.keys(a[0]||{});return cs.map(c=>{const v=colVals(a,c);if(!v.length)return{spalte:c,n:0,fehlend:a.length};const sorted=v.slice().sort((x,y)=>x-y);const q=p=>sorted[Math.floor(p*(sorted.length-1))];const mean=v.reduce((x,y)=>x+y,0)/v.length;return{spalte:c,n:v.length,fehlend:a.length-v.length,min:sorted[0],q25:q(0.25),median:q(0.5),q75:q(0.75),max:sorted[sorted.length-1],mittel:mean,std:Math.sqrt(v.reduce((x,y)=>x+(y-mean)**2,0)/v.length)}})};
+const corr=(arr,ca,cb)=>{const a=arr||data;const xs=[],ys=[];a.forEach(r=>{const x=num(r[ca]),y=num(r[cb]);if(x!=null&&y!=null){xs.push(x);ys.push(y)}});const n=xs.length;if(n<3)return null;const mx=xs.reduce((p,c)=>p+c,0)/n,my=ys.reduce((p,c)=>p+c,0)/n;let nume=0,dx=0,dy=0;for(let i=0;i<n;i++){const vx=xs[i]-mx,vy=ys[i]-my;nume+=vx*vy;dx+=vx*vx;dy+=vy*vy}const d=Math.sqrt(dx*dy);return d?nume/d:null};
+const topN=(arr,col,n)=>{n=n||10;return (arr||data).filter(r=>num(r[col])!=null).slice().sort((a,b)=>num(b[col])-num(a[col])).slice(0,n)};
+const filterEq=(arr,col,val)=>(arr||data).filter(r=>String(r[col])===String(val));
+try{new Function('data','columns','tables','print','chart','table','num','sum','mean','median','quantile','groupBy','describe','corr','topN','filterEq',m.code)(data,columns,tables,print,chart,table,num,sum,mean,median,quantile,groupBy,describe,corr,topN,filterEq)}catch(x){o.error=String(x&&x.message||x)}
+self.postMessage(o)}`;
+let workerURL=null,workerBusy=false;
+function getWorker(){
+  if(!worker){
+    if(!workerURL)workerURL=URL.createObjectURL(new Blob([WSRC],{type:"text/javascript"}));
+    worker=new Worker(workerURL);
+    worker.postMessage({t:"init",data,columns:cols,tables:TB});
+  }
+  return worker}
+function resetWorkerData(){
+  if(worker)try{worker.postMessage({t:"init",data,columns:cols,tables:TB})}catch(e){try{worker.terminate()}catch(_){}worker=null}
+}
+function runJS(code){return new Promise(res=>{
+  if(workerBusy){res({logs:[],charts:[],tables:[],error:"Ein anderer Code läuft noch. Bitte kurz warten."});return}
+  workerBusy=true;
+  const w=getWorker();
+  const t=setTimeout(()=>{workerBusy=false;try{w.terminate()}catch(_){}worker=null;res({logs:[],charts:[],tables:[],error:"Zeitüberschreitung nach 10 s. Code vereinfachen."})},10000);
+  w.onmessage=e=>{clearTimeout(t);workerBusy=false;res(e.data)};
+  w.onerror=e=>{clearTimeout(t);workerBusy=false;try{w.terminate()}catch(_){}worker=null;res({logs:[],charts:[],tables:[],error:String(e.message||e)})};
+  try{w.postMessage({t:"run",code})}catch(e){clearTimeout(t);workerBusy=false;res({logs:[],charts:[],tables:[],error:String(e.message||e)})}
+})}
+
+/* Daten laden */
+async function parseFiles(fs){
+  const T={};
+  for(const f of fs){
+    const n=f.name.toLowerCase();
+    if(/\.xlsx?$/.test(n)){
+      const wb=XLSX.read(await f.arrayBuffer(),{cellDates:true});
+      wb.SheetNames.forEach(sn=>{
+        const r=XLSX.utils.sheet_to_json(wb.Sheets[sn]);
+        if(r.length)T[wb.SheetNames.length>1?f.name+":"+sn:f.name]=normalizeRows(r);
+      });
+    }else if(n.endsWith(".json")){
+      const r=JSON.parse(await f.text());
+      if(!Array.isArray(r))throw new Error(f.name+": JSON muss eine Liste von Objekten sein.");
+      T[f.name]=normalizeRows(r);
+    }else{
+      T[f.name]=normalizeRows(Papa.parse(await f.text(),{header:true,dynamicTyping:true,skipEmptyLines:true}).data);
+    }
+  }
+  return T;
+}
+
+function deNumber(v){
+  if(v==null||v==="")return null;
+  if(typeof v==="number")return isFinite(v)?v:null;
+  let s=String(v).trim();
+  if(!s)return null;
+  // 1.234,56 or 1.234 or 1234,56
+  if(/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)||/^-?\d+,\d+$/.test(s))
+    s=s.replace(/\./g,"").replace(",",".");
+  else if(/^-?\d+(\.\d+)?$/.test(s)){/* en */}
+  else return null;
+  const n=parseFloat(s);return isFinite(n)?n:null;
+}
+function deDate(v){
+  if(v==null||v==="")return null;
+  if(v instanceof Date&&!isNaN(v))return v.toISOString().slice(0,10);
+  const s=String(v).trim();
+  let m=s.match(/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/);
+  if(m){const d=new Date(+m[3],+m[2]-1,+m[1]);if(!isNaN(d))return d.toISOString().slice(0,10)}
+  m=s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if(m)return m[1]+"-"+m[2]+"-"+m[3];
+  const d=new Date(s);if(!isNaN(d)&&s.length>=6)return d.toISOString().slice(0,10);
+  return null;
+}
+function normalizeRows(rows){
+  if(!rows||!rows.length)return rows;
+  // empty / generic headers
+  let keys=Object.keys(rows[0]||{});
+  const rename={};
+  keys.forEach((k,i)=>{
+    let nk=String(k==null?"":k).trim();
+    if(!nk||/^(_|field|column|spalte)?\d+$/i.test(nk)||nk.toLowerCase()==="undefined")
+      nk="Spalte_"+String(i+1);
+    rename[k]=nk;
+  });
+  // detect numeric/date columns from sample
+  const sample=rows.slice(0,80);
+  const cols2=[...new Set(Object.values(rename))];
+  const asNum={},asDate={};
+  cols2.forEach(c=>{
+    const vals=sample.map(r=>r[Object.keys(rename).find(k=>rename[k]===c)]).filter(v=>v!=null&&v!=="");
+    if(!vals.length)return;
+    const nums=vals.map(deNumber).filter(v=>v!=null);
+    const dates=vals.map(deDate).filter(v=>v!=null);
+    if(nums.length>=Math.ceil(vals.length*0.7))asNum[c]=true;
+    else if(dates.length>=Math.ceil(vals.length*0.7))asDate[c]=true;
+  });
+  return rows.map(r=>{
+    const o={};
+    Object.keys(r).forEach(k=>{
+      const c=rename[k]||k;let v=r[k];
+      if(asNum[c]){const n=deNumber(v);o[c]=n!=null?n:v}
+      else if(asDate[c]){const d=deDate(v);o[c]=d!=null?d:v}
+      else o[c]=v;
+    });
+    return o;
+  });
+}
+function showPreview(){
+  const box=$("#preview"),b=$("#prevb");
+  if(!box||!b)return;
+  if(!data.length){box.hidden=true;return}
+  b.innerHTML="";
+  addTable(b,data.slice(0,8),false);
+  const more=document.createElement("p");more.className="mut";
+  more.textContent="Vorschau: "+Math.min(8,data.length)+" von "+data.length+" Zeilen. Haupttabelle über die Auswahl wechseln, falls mehrere geladen sind.";
+  b.appendChild(more);
+  box.hidden=false;
+}
+
+function uniqueTableName(base){
+  if(!TB[base])return base;
+  let i=2;while(TB[base+" ("+i+")"])i++;return base+" ("+i+")";
+}
+function refreshTablePicker(){
+  const keys=Object.keys(TB),box=$("#tblpick"),sel=$("#mainTbl");
+  if(!sel)return;
+  const cur=sel.value;
+  sel.innerHTML="";
+  keys.forEach(k=>sel.add(new Option(k+" ("+TB[k].length+" Zeilen)",k)));
+  if(keys.includes(cur))sel.value=cur;
+  else if(keys.length)sel.value=keys[0];
+  box.hidden=keys.length<2;
+  $("#cmp").disabled=keys.length<2;
+  const others=keys.filter(k=>k!==sel.value);
+  $("#tblhint").textContent=keys.length<2
+    ? "Lade eine Vergleichsdatei oder das Vergleichs-Beispiel, um zwei Tabellen zu analysieren."
+    : "Vergleich: „"+sel.value+"“ (Haupt) mit "+others.map(k=>"„"+k+"“").join(", ")+". Wechsle die Haupttabelle bei Bedarf.";
+}
+function setMain(name,clearChat){
+  if(!TB[name]||!TB[name].length)throw new Error("Tabelle nicht gefunden: "+name);
+  data=TB[name];cols=Object.keys(data[0]||{});
+  if(clearChat){contents=[];$("#chat").innerHTML=""}
+  dname=Object.keys(TB).join(", ");
+  PF=profile();
+  resetWorkerData();
+  showCheck();showPreview();chips(suggest());renderTemplates();
+  const msg=(Object.keys(TB).length>1?"Mehrere Tabellen geladen. Aktiv: ":"Geladen: ")+name+" · "+data.length.toLocaleString("de-DE")+" Zeilen · "+cols.length+" Spalten";
+  setInfo(msg,"ok");
+  toast(data.length.toLocaleString("de-DE")+" Zeilen bereit","ok");
+  const ob=$("#onboard");if(ob)ob.hidden=true;
+  ["#reset","#autorep","#rep","#repmd","#replast","#san"].forEach(s=>{const el=$(s);if(el)el.disabled=false});
+  refreshTablePicker();
+}
+function setData(rows,name,tb,opts){
+  opts=opts||{};
+  TB=tb||{[name]:rows};
+  setMain(name,opts.clearChat!==false);
+  if(!opts.keepFocus)try{$("#q").focus()}catch(e){}
+}
+function load(T,opts){
+  opts=opts||{};
+  const k=Object.keys(T);
+  if(!k.length||!Array.isArray(T[k[0]])||!T[k[0]].length)throw new Error("Keine Daten gefunden.");
+  let note="";
+  k.forEach(n=>{if(T[n].length>200000){T[n]=T[n].slice(0,200000);note=" Sehr große Datei: Es wurden nur die ersten 200.000 Zeilen geladen."}});
+  if(opts.append){
+    const merged=Object.assign({},TB);
+    k.forEach(n=>{merged[uniqueTableName(n)]=T[n]});
+    const firstNew=Object.keys(merged).find(x=>!TB[x])||Object.keys(merged)[0];
+    setData(merged[firstNew]||data, Object.keys(TB)[0]||firstNew, merged, {clearChat:false});
+    $("#info").textContent="Vergleichsdaten ergänzt. "+$("#info").textContent+(note||"");
+  }else{
+    setData(T[k[0]],k[0],T,{clearChat:true});
+    if(note)$("#info").textContent+=note;
+  }
+}
+$("#file").onchange=async e=>{
+  let fs=[...e.target.files];const pdfs=fs.filter(f=>/\.pdf$/i.test(f.name));if(pdfs.length){addDocs(pdfs);fs=fs.filter(f=>!/\.pdf$/i.test(f.name))}if(!fs.length)return;
+  try{load(await parseFiles(fs))}catch(err){setInfo("Datei konnte nicht gelesen werden: "+err.message,"warn");toast("Laden fehlgeschlagen","err")}
+  e.target.value="";
+};
+$("#file2").onchange=async e=>{
+  const fs=[...e.target.files];if(!fs.length)return;
+  try{
+    if(!Object.keys(TB).length){load(await parseFiles(fs));$("#info").textContent="Hinweis: Zuerst Hauptdaten, optional danach Vergleichsdatei. "+$("#info").textContent}
+    else load(await parseFiles(fs),{append:true});
+  }catch(err){$("#info").textContent="Vergleichsdatei: "+err.message}
+  e.target.value="";
+};
+if($("#mainTbl"))$("#mainTbl").onchange=()=>{
+  try{setMain($("#mainTbl").value,false)}catch(e){$("#info").textContent=e.message}
+};
+$("#url").onclick=()=>{
+  let u=prompt("Link zu einer CSV-Datei oder einem öffentlichen Google-Sheet:");if(!u)return;u=u.trim();
+  const g=u.match(/docs\.google\.com\/spreadsheets\/d\/([\w-]+)/);
+  if(g)u="https://docs.google.com/spreadsheets/d/"+g[1]+"/gviz/tq?tqx=out:csv";
+  const x=new XMLHttpRequest();x.open("GET",u);x.timeout=60000;
+  x.onload=()=>{try{if(x.status!=200)throw new Error("Status "+x.status);const t=x.responseText;
+    const r=/^\s*[\[{]/.test(t)?JSON.parse(t):Papa.parse(t,{header:true,dynamicTyping:true,skipEmptyLines:true}).data;
+    load({[g?"Google-Sheet":(u.split("/").pop().split("?")[0]||"Link")]:r})
+  }catch(e){$("#info").textContent="Link konnte nicht geladen werden: "+e.message}};
+  x.onerror=x.ontimeout=()=>{$("#info").textContent="Link nicht erreichbar oder vom Server blockiert. Lade die Datei stattdessen herunter und wähle sie aus."};
+  x.send()};
+function makeDemo(year,seed,scale){
+  let s=seed;const r=()=>(s=(s*16807)%2147483647)/2147483647;
+  const P={"Laptop":899,"Handy":599,"Kopfhörer":89},R=["Nord","Süd","West","Ost"],rows=[];
+  for(let m=1;m<=12;m++)for(const p in P)for(const g of R){
+    const q=Math.max(1,Math.round((20+(r()-.5)*14)*(1+.03*m)*scale));
+    rows.push({datum:year+"-"+String(m).padStart(2,"0")+"-15",produkt:p,region:g,menge:q,umsatz:q*P[p]});
+  }
+  return rows;
+}
+$("#demo").onclick=()=>setData(makeDemo(2026,7,1),"Beispiel 2026");
+$("#demo2").onclick=()=>{
+  const rows=makeDemo(2025,13,0.88);
+  if(!Object.keys(TB).length){
+    // Beide Jahre auf einmal, Haupt = 2026
+    const T={"Beispiel 2026":makeDemo(2026,7,1),"Beispiel 2025":rows};
+    setData(T["Beispiel 2026"],"Beispiel 2026",T,{clearChat:true});
+    setInfo("Vergleich 2026 (aktiv) und 2025 geladen. Tippe „Jetzt vergleichen“ oder stelle eine Frage.","ok");toast("Zwei Jahre geladen","ok");
+  }else{
+    load({"Beispiel 2025":rows},{append:true});
+  }
+};
+$("#cmp").onclick=()=>{
+  const keys=Object.keys(TB);
+  if(keys.length<2){$("#info").textContent="Mindestens zwei Tabellen nötig. Lade eine Vergleichsdatei oder das Vergleichs-Beispiel.";return}
+  const main=$("#mainTbl")?$("#mainTbl").value:keys[0];
+  const others=keys.filter(k=>k!==main);
+  const q="Vergleiche die Tabellen miteinander. Haupttabelle: \""+main+"\". Weitere: "+others.map(k=>"\""+k+"\"").join(", ")+". "+
+    "1) Schema: gemeinsame und unterschiedliche Spalten. 2) Zeilenanzahl und fehlende Werte. "+
+    "3) Für gemeinsame Zahlenspalten Summen und Mittelwerte je Tabelle und die absolute sowie relative Differenz. "+
+    "4) Wenn sinnvoll, Gruppierung nach einer gemeinsamen Kategorie (z. B. Region oder Produkt) und ein Vergleichsdiagramm (grouped bar). "+
+    "Nutze tables[\"…\"] im Code, nicht nur data. Zeige eine Übersichtstabelle.";
+  ask(q);
+};
+$("#reset").onclick=()=>{
+  if(contents.length&&!confirm("Gespräch wirklich löschen?"))return;
+  contents=[];$("#chat").innerHTML="";save()};
+
+
+/* Gemini */
+const sys=()=>{
+  const keys=Object.keys(TB);
+  const multi=keys.length>1;
+  const numCols=PF.filter(p=>p.t==="Zahl").map(p=>p.c);
+  const catCols=PF.filter(p=>p.t==="Text"&&p.u>1&&p.u<=20).map(p=>p.c);
+  const datCols=PF.filter(p=>p.t==="Datum").map(p=>p.c);
+  return "Du bist ein sorgfältiger Daten-Analyst. Antworte auf Deutsch, klar und nachvollziehbar.\n"+
+"Angehängte PDFs und Bilder siehst du direkt (auch Scans). Nenne bei Fakten aus PDFs die Seitenzahl. Zahlen aus Anhängen sind nicht durch Berechnung belegt, weise darauf hin.\n"+
+"METHODIK:\n"+
+"1) Zahlen nie schätzen – immer run_js nutzen.\n"+
+"2) Zuerst aggregieren (groupBy, sum, mean, describe), keine Roh-Dumps großer Tabellen.\n"+
+"3) Ergebnisse einordnen: Was ist hoch/niedrig, was fällt auf, was fehlt?\n"+
+"4) Unsicherheiten nennen (fehlende Werte, kleine n, gemischte Typen).\n"+
+"5) Am Ende 2–4 kurze Kernaussagen (Bullets).\n"+
+"TOOL run_js: data, columns, tables, print, chart (reines JSON, options.plugins.title.text, Achsen), table.\n"+
+"Hilfsfunktionen: num, sum, mean, median, quantile, groupBy(arr,key,val,agg), describe, corr, topN, filterEq.\n"+
+"Datumswerte oft als 'YYYY-MM-DD'. Zahlen deutsch formatieren (1.234,56). Zeitachsen chronologisch, Monatsnamen lesbar.\\n"+
+(data.length?"":"Es sind keine Tabellendaten geladen. ")+
+(multi?"Mehrere Tabellen: Vergleiche mit tables['Name']; data ist nur die Haupttabelle.\\n":"")+
+"Erkannte Zahlenspalten: "+(numCols.join(", ")||"–")+"; Kategorien: "+(catCols.join(", ")||"–")+"; Datum: "+(datCols.join(", ")||"–")+".\\n"+
+"Zeilen: "+data.length+"\\nSpalten: "+cols.map(c=>c+" ("+typeof(data.find(r=>r[c]!=null)||{})[c]+")").join(", ")+
+"\\nErste Zeilen: "+JSON.stringify(data.slice(0,5))+
+(multi?"\\nAlle Tabellen: "+Object.entries(TB).map(([k,r])=>k+" ["+r.length+" Zeilen: "+Object.keys(r[0]||{}).join(", ")+"]").join("; "):"")+
+"\\nDaten-Check:\\n"+PF.map(p=>p.c+": "+p.t+", fehlend "+p.miss+", "+p.u+" verschieden; "+p.x).join("\\n");
+};
+function xhr(method,url,key,body,signal){return new Promise((res,rej)=>{
+  const x=new XMLHttpRequest();x.open(method,url);
+  if(body)x.setRequestHeader("content-type","application/json");
+  if(PROV!="gemini")x.setRequestHeader("Authorization","Bearer "+key);else x.setRequestHeader("x-goog-api-key",key);
+  x.timeout=120000;
+  const onAbort=()=>{try{x.abort()}catch(e){};rej(new Fatal("Abgebrochen."))};
+  if(signal){
+    if(signal.aborted)return onAbort();
+    signal.addEventListener("abort",onAbort,{once:true});
+  }
+  x.onload=()=>res({status:x.status,text:x.responseText,ra:x.getResponseHeader("retry-after")});
+  x.onerror=()=>rej(new Error(friendlyHttpError(0,"Netzwerkfehler")));
+  x.ontimeout=()=>rej(new Error(friendlyHttpError(0,"Zeitüberschreitung")));
+  x.onabort=()=>rej(new Fatal("Abgebrochen."));
+  x.send(body||null)})}
+const post=(url,key,body,signal)=>xhr("POST",url,key,body,signal);
+const sleep=ms=>new Promise(z=>setTimeout(z,ms));
+/* Fragt ab, welche Modelle dieser Key aktuell nutzen darf */
+async function loadModels(){
+  const key=$("#key").value.trim(),gq=PROV!="gemini";if(!key||loaded)return;
+  try{
+    const r=await xhr("GET",PROV=="openrouter"?"https://openrouter.ai/api/v1/models":gq?"https://api.groq.com/openai/v1/models":"https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",key);
+    if(r.status!=200||gq!=(PROV!="gemini"))return;
+    const j=JSON.parse(r.text);let l;
+    if(PROV=="openrouter"){const p=pickOR(j);l=p.ids;p.vision.forEach(x=>VISION.add(x))}
+    else if(gq){
+      const ids=j.data.map(m=>m.id).filter(i=>!/whisper|guard|tts|playai|orpheus|embed|compound|prompt-guard/.test(i));
+      l=[...new Set([...DEF.groq.filter(m=>ids.includes(m)),...ids.filter(i=>/llama|gpt-oss|qwen|muse/.test(i))])]
+    }else{
+      const v=n=>{
+        const m=n.match(/gemini-([\d.]+)/);if(m)return parseFloat(m[1]);
+        if(/helium|neon|hydrogen|carbon/.test(n))return 4;
+        return 0};
+      l=[...new Set(j.models
+        .filter(m=>{
+          const name=m.name||"",meth=m.supportedGenerationMethods||[];
+          if(!meth.includes("generateContent"))return false;
+          if(/image|tts|live|audio|embed|robotics|computer|customtools|exp|preview-tts/.test(name))return false;
+          return /models\/gemini-[\d.]+-flash|models\/gemini-helium|models\/gemini-4-(neon|hydrogen|carbon)/.test(name)&&!/thinking/.test(name)})
+        .map(m=>m.name.slice(7)))];
+      l.sort((a,b)=>v(b)-v(a)||(/lite/.test(a)-/lite/.test(b))||a.localeCompare(b))}
+    if(l.length){MODELS=l.slice(0,8);fillModels();loaded=true}
+  }catch(e){}}
+
+/* Groq spricht das OpenAI-Format: Verlauf und Antworten werden umgewandelt */
+const GTOOL=[{type:"function",function:{name:"run_js",description:TOOL.functionDeclarations[0].description,parameters:TOOL.functionDeclarations[0].parameters}}];
+function toOpenAI(){
+  const out=[{role:"system",content:sys()}];
+  contents.forEach(c=>{const p=c.parts||[];
+    if(c.role=="user"){
+      const fr=p.filter(x=>x.functionResponse);
+      if(fr.length)fr.forEach(x=>out.push({role:"tool",tool_call_id:x.functionResponse.id,content:String(x.functionResponse.response.result).slice(0,3000)}));
+      else{const all=p.filter(x=>x.inline_data),im=all.filter(x=>/^image\//.test(x.inline_data.mime_type)),tx=p.filter(x=>x.text).map(x=>x.text).join("")+(all.length>im.length?"\n[PDF angehängt, mit Groq nicht lesbar]":"");
+        out.push({role:"user",content:im.length?[{type:"text",text:tx},...im.map(x=>({type:"image_url",image_url:{url:"data:"+x.inline_data.mime_type+";base64,"+x.inline_data.data}}))]:tx})}
+    }else{
+      const calls=p.filter(x=>x.functionCall).map(x=>({id:x.functionCall.id,type:"function",function:{name:x.functionCall.name,arguments:JSON.stringify(x.functionCall.args||{})}}));
+      const m={role:"assistant",content:p.filter(x=>x.text&&!x.thought).map(x=>x.text).join("")||null};
+      if(calls.length)m.tool_calls=calls;out.push(m)}});
+  return out}
+function fromOpenAI(r){
+  if(!r||!r.choices||!r.choices[0])throw new Error((r&&r.error&&r.error.message)||"Leere Antwort vom Modell");
+  const m=r.choices[0].message,parts=[];
+  if(m.content)parts.push({text:m.content});
+  (m.tool_calls||[]).forEach(t=>{let a={};try{a=JSON.parse(t.function.arguments||"{}")}catch(e){}
+    parts.push({functionCall:{id:t.id,name:t.function.name,args:a}})});
+  return {candidates:[{content:{role:"model",parts}}]}}
+
+function forGemini(){
+  const bad=new Set(),id=f=>f.id||f.name;
+  const a=contents.map(c=>{
+    const p=c.parts||[],calls=p.filter(x=>x.functionCall);
+    if(c.role=="model"&&calls.length&&!calls.some(x=>x.thoughtSignature||x.thought_signature)){
+      calls.forEach(x=>bad.add(id(x.functionCall)));
+      return {role:"model",parts:p.map(x=>x.functionCall?{text:"[Rechenschritt] "+((x.functionCall.args||{}).code||"")}:x)}}
+    return c});
+  return a.map(c=>{
+    const p=c.parts||[];
+    if(c.role=="user"&&p.some(x=>x.functionResponse&&bad.has(id(x.functionResponse))))
+      return {role:"user",parts:p.map(x=>x.functionResponse&&bad.has(id(x.functionResponse))?{text:"[Ergebnis] "+x.functionResponse.response.result}:x)};
+    return c})}
+async function gem(onModel){
+  const key=$("#key").value.trim(),gq=PROV!="gemini";
+  if(!key){$("#set").open=true;throw new Fatal("Bitte zuerst den API-Key in den Einstellungen eintragen.")}
+  let last="";const errs=[];
+  for(;mi<MODELS.length;mi++){
+    const m=MODELS[mi];onModel(m);
+    const url=gq?(PROV=="openrouter"?"https://openrouter.ai/api/v1/chat/completions":"https://api.groq.com/openai/v1/chat/completions"):EP(m);
+    const body=gq?JSON.stringify({model:m,messages:toOpenAI(),tools:GTOOL,tool_choice:"auto",temperature:.2,max_tokens:2048})
+      :JSON.stringify({systemInstruction:{parts:[{text:sys()}]},contents:forGemini(),tools:[TOOL]});
+    for(let at=1;at<=2;at++){
+      try{
+        if(abortAsk&&abortAsk.signal.aborted)throw new Fatal("Abgebrochen.");
+        const r=await post(url,key,body,abortAsk?abortAsk.signal:null);
+        if(r.status>=200&&r.status<300){const j=JSON.parse(r.text);return gq?fromOpenAI(j):j}
+        let msg=r.text;try{msg=JSON.parse(r.text).error.message}catch(_){}
+        last=friendlyHttpError(r.status,msg);
+        if(r.status==429&&at==1&&gq){await sleep(Math.min(+r.ra||5,20)*1000);continue}
+        if(r.status>=500&&at==1)continue;
+        if([401,403,404,413,429].includes(r.status)||r.status>=500||(gq&&r.status==400)){errs.push(last);break}
+        throw new Fatal(last)
+      }catch(e){if(e instanceof Fatal)throw e;last=friendlyHttpError(0,e.message);if(at==2)errs.push(last)}
+    }
+  }
+  mi=0;throw new Error(errs.length?errs.join("\n"):"Kein Modell erreichbar.")}
+
+/* Anzeige */
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+/* UI Component factory – Design Patterns in JS */
+const UI={
+  button(label,opts){
+    opts=opts||{};
+    const b=el("button",(opts.ghost?"ghost ":"")+(opts.sm?"sm ":"")+(opts.cls||""),label);
+    if(opts.title)b.title=opts.title;
+    if(opts.primary)b.classList.remove("ghost");
+    if(opts.onclick)b.onclick=opts.onclick;
+    if(opts.disabled)b.disabled=true;
+    return b;
+  },
+  chip(label,onClick,opts){
+    opts=opts||{};
+    const w=el("span","chip");
+    const b=el("button","ghost sm",(opts.star?"★ ":"")+label);
+    b.onclick=onClick;
+    w.appendChild(b);
+    if(opts.onRemove){
+      const x=el("button","ghost sm","×");
+      x.setAttribute("aria-label","Entfernen");
+      x.onclick=opts.onRemove;
+      w.appendChild(x);
+    }
+    return w;
+  },
+  card(title,bodyNode,opts){
+    opts=opts||{};
+    const s=el("section","card surface");
+    if(opts.id)s.id=opts.id;
+    if(title){
+      const h=el("header","section-head");
+      if(opts.n!=null){const n=el("span","n");n.setAttribute("aria-hidden","true");n.textContent=String(opts.n);h.appendChild(n)}
+      const d=el("div");d.appendChild(el("h2",null,title));
+      if(opts.sub)d.appendChild(el("p",null,opts.sub));
+      h.appendChild(d);s.appendChild(h);
+    }
+    if(bodyNode)s.appendChild(bodyNode);
+    return s;
+  },
+  banner(text,kind){
+    return el("div","banner"+(kind?" "+kind:""),text);
+  },
+  metric(value,label,warn){
+    const t=el("div","tile"+(warn?" w":""));
+    t.append(el("b",null,value),el("span",null,label));
+    return t;
+  },
+  empty(title,text){
+    const d=el("div");
+    d.append(el("b",null,title),document.createTextNode(text||""));
+    return d;
+  }
+};
+
+function addText(box,t){
+  t.split("\n").forEach(line=>{
+    if(!line.trim())return;
+    const li=/^\s*[*-] /.test(line),p=el("div",li?"li":"p");
+    line.replace(/^\s*[*-] /,"").split("**").forEach((x,i)=>p.appendChild(i%2?el("strong",null,x):document.createTextNode(x)));
+    box.appendChild(p)})}
+function exportRows(rows,kind){
+  if(kind=="csv")return saveBlob(new Blob(["\ufeff"+Papa.unparse(rows,{delimiter:";"})],{type:"text/csv"}),"auswertung.csv");
+  const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(rows),"Auswertung");
+  saveBlob(new Blob([XLSX.write(wb,{type:"array",bookType:"xlsx"})],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}),"auswertung.xlsx")}
+function addTable(box,rows,ex=true){
+  if(!rows.length)return;
+  const view=rows.length>200?rows.slice(0,200):rows;
+  const k=Object.keys(rows[0]),w=el("div","tw"),t=el("table"),h=t.insertRow();
+  k.forEach(c=>h.appendChild(el("th",typeof rows[0][c]=="number"?"num":null,c)));
+  const tb=document.createElement("tbody");
+  for(let i=0;i<view.length;i++){
+    const r=view[i],tr=document.createElement("tr");
+    for(let j=0;j<k.length;j++){
+      const c=k[j],v=r[c],td=document.createElement("td");
+      if(typeof v=="number"){td.className="num";td.textContent=v.toLocaleString("de-DE",{maximumFractionDigits:2})}
+      else td.textContent=v==null?"":typeof v=="object"?JSON.stringify(v):v;
+      tr.appendChild(td);
+    }
+    tb.appendChild(tr);
+  }
+  t.appendChild(tb);w.appendChild(t);box.appendChild(w);
+  if(rows.length>200)box.appendChild(el("p","mut","Tabelle: erste 200 von "+rows.length+" Zeilen (Export enthält alles)."));
+  if(ex){const x=el("div","row"),c=el("button","ghost sm","CSV speichern"),e=el("button","ghost sm","Excel speichern");
+    c.onclick=()=>exportRows(rows,"csv");e.onclick=()=>exportRows(rows,"xlsx");x.append(c,e);box.appendChild(x)}}
+/* Daten bereinigen */
+function cleanUI(b){
+  const w=el("div");w.appendChild(el("p","mut","Daten bereinigen: Spalten umbenennen, Typ ändern oder Zeilen filtern."));
+  const rows=cols.map(c=>{const r=el("div","cl"),i=document.createElement("input"),t=document.createElement("select");
+    i.type="text";i.value=c;i.setAttribute("aria-label","Name von "+c);["Typ behalten","Zahl","Text","Datum"].forEach(x=>t.add(new Option(x)));
+    r.append(i,t);w.appendChild(r);return {c,i,t}});
+  const f=document.createElement("input");f.type="text";f.placeholder="Zeilen behalten, wenn … (z. B. r.umsatz>100)";f.setAttribute("aria-label","Filter");w.appendChild(f);
+  const x=el("div","row"),ok=el("button","sm","Übernehmen"),dd=el("button","ghost sm","Doppelte entfernen");
+  ok.onclick=()=>applyClean(rows,f.value);dd.onclick=()=>applyClean(rows,"",true);x.append(ok,dd);w.appendChild(x);b.appendChild(w)}
+function applyClean(rows,flt,dd){
+  try{
+    let d=data;
+    if(flt.trim()){
+      // Nur sichere Ausdrücke: r.feld, Zahlen, Operatoren, Klammern, && || ! === !== < > <= >=
+      if(!/^[r.\w\s+\-*/%<>=!&|()"'\[\],]+$/.test(flt)||/\b(window|document|Function|eval|fetch|import|constructor)\b/.test(flt))
+        throw new Error("Filter enthält unerlaubte Zeichen oder Schlüsselwörter.");
+      const fn=new Function("r","return ("+flt+")");
+      d=d.filter(r=>{try{return !!fn(r)}catch(e){return false}})}
+    if(dd){const s=new Set();d=d.filter(r=>{const k=JSON.stringify(r);return s.has(k)?false:(s.add(k),true)})}
+    const num=v=>{if(v==null||v==="")return null;const n=typeof v=="number"?v:String(v).includes(",")?parseFloat(String(v).replace(/\./g,"").replace(",",".")):parseFloat(v);return isFinite(n)?n:null};
+    d=d.map(r=>{const o={};rows.forEach(({c,i,t})=>{let v=r[c];
+      if(t.value=="Zahl")v=num(v);else if(t.value=="Text")v=v==null?"":String(v);
+      else if(t.value=="Datum"){const x=new Date(v);v=isNaN(x)?v:x.toISOString().slice(0,10)}
+      o[i.value.trim()||c]=v});return o});
+    if(!d.length)throw new Error("Keine Zeilen übrig.");
+    TB[Object.keys(TB)[0]]=d;resetWorkerData();
+    data=d;cols=Object.keys(d[0]);contents=[];$("#chat").innerHTML="";PF=profile();showCheck();chips(suggest());
+    $("#info").textContent="Bereinigt: "+d.length+" Zeilen, "+cols.length+" Spalten ("+cols.join(", ")+"). Das Gespräch wurde neu gestartet."
+  }catch(e){$("#info").textContent="Bereinigen fehlgeschlagen: "+e.message}}
+function isDark(){
+  const t=document.documentElement.dataset.theme;
+  return t==="dark"||(!t&&matchMedia("(prefers-color-scheme:dark)").matches)}
+function chartTheme(){
+  Chart.defaults.locale="de-DE";
+  Chart.defaults.color=isDark()?"#c5d4db":"#26343a";
+  Chart.defaults.borderColor=isDark()?"#2a3d48":"#dde4e6"}
+function addChart(box,cfg){
+  const w=el("div","cw"),c=document.createElement("canvas");w.appendChild(c);box.appendChild(w);
+  const type=cfg.type||"bar",circ=/pie|doughnut|polarArea/.test(type);
+  ((cfg.data||{}).datasets||[]).forEach((d,i)=>{
+    if(!d.backgroundColor)d.backgroundColor=circ?(cfg.data.labels||[]).map((_,j)=>PAL()[j%8]):PAL()[i%8];
+    if(!d.borderColor&&type=="line")d.borderColor=PAL()[i%8]});
+  cfg.options=Object.assign({responsive:true,maintainAspectRatio:true},cfg.options);
+  if(cfg.options.plugins&&cfg.options.plugins.title&&!cfg.options.plugins.title.display)
+    cfg.options.plugins.title.display=true;
+  chartTheme();
+  new Chart(c,cfg);
+  const b=el("button","ghost sm","PNG speichern");b.onclick=()=>savePNG(c,"diagramm.png");w.appendChild(b)}
+
+/* Code anzeigen, Speichern, Daten-Check, Vorschläge */
+function addCode(box,code){const d=el("details","code");d.appendChild(el("summary",null,"Code anzeigen"));d.appendChild(el("pre",null,code));box.appendChild(d)}
+function saveBlob(b,name){
+  const f=new File([b],name,{type:b.type});
+  (async()=>{if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});return true}catch(e){if(e.name=="AbortError")return true}}return false})()
+  .then(ok=>{if(!ok){const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;a.click()}})}
+function savePNG(c,name){
+  const t=document.createElement("canvas");t.width=c.width;t.height=c.height;
+  const g=t.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,t.width,t.height);g.drawImage(c,0,0);
+  t.toBlob(b=>saveBlob(b,name))}
+
+function fmtDE(n,d){
+  if(n==null||!isFinite(n))return "–";
+  return n.toLocaleString("de-DE",{maximumFractionDigits:d==null?2:d});
+}
+function computeAutoReport(){
+  if(!data.length)throw new Error("Keine Daten geladen.");
+  const prof=PF.length?PF:profile();
+  const num=prof.filter(p=>p.t==="Zahl");
+  const cat=prof.filter(p=>p.t==="Text");
+  const dat=prof.filter(p=>p.t==="Datum");
+  const dup=typeof estimateDupes==="function"?estimateDupes(data):0;
+  const miss=prof.reduce((a,p)=>a+p.miss,0);
+  const qScore=prof.length?Math.round(100*prof.reduce((a,p)=>a+(p.quality==null?1:p.quality),0)/prof.length):100;
+  const metrics=[];
+  num.forEach(p=>{
+    const vals=data.map(r=>r[p.c]).filter(v=>typeof v==="number"&&isFinite(v));
+    if(!vals.length)return;
+    const s=vals.slice().sort((a,b)=>a-b);
+    const sum=vals.reduce((a,b)=>a+b,0);
+    const mean=sum/vals.length;
+    const mid=s[Math.floor(s.length/2)];
+    metrics.push({spalte:p.c,n:vals.length,fehlend:p.miss,summe:sum,mittel:mean,median:mid,min:s[0],max:s[s.length-1]});
+  });
+  const rankings=[];
+  cat.filter(p=>p.u>1&&p.u<=30).slice(0,2).forEach(p=>{
+    const metric=num[0]&&num[0].c;
+    const map={};
+    data.forEach(r=>{
+      const k=r[p.c]==null||r[p.c]===""?"(leer)":String(r[p.c]);
+      if(!map[k])map[k]={n:0,s:0};
+      map[k].n++;
+      if(metric&&typeof r[metric]==="number")map[k].s+=r[metric];
+    });
+    rankings.push({
+      dimension:p.c,
+      metric:metric||"Anzahl",
+      rows:Object.entries(map).map(([k,v])=>({gruppe:k,anzahl:v.n,summe:metric?v.s:v.n}))
+        .sort((a,b)=>b.summe-a.summe).slice(0,12)
+    });
+  });
+  const findings=[];
+  findings.push("Datensatz „"+(dname||"Haupt")+"“ mit "+data.length+" Zeilen und "+cols.length+" Spalten.");
+  findings.push("Datenqualität ca. "+qScore+" % · fehlende Zellen: "+miss+" · mögliche Duplikate: "+dup+".");
+  if(metrics[0]){
+    const m=metrics[0];
+    findings.push("Leitmetrik „"+m.spalte+"“: Summe "+fmtDE(m.summe)+", Mittel "+fmtDE(m.mittel)+", Median "+fmtDE(m.median)+" (n="+m.n+").");
+  }
+  if(rankings[0]&&rankings[0].rows[0]){
+    const r=rankings[0].rows[0];
+    findings.push("Stärkste Gruppe bei „"+rankings[0].dimension+"“: "+r.gruppe+" ("+fmtDE(r.summe)+").");
+  }
+  if(dat[0])findings.push("Zeitbezug über Spalte „"+dat[0].c+"“: "+dat[0].x+".");
+  if(qScore<70)findings.push("Qualitätshinweis: unter 70 % – Bereinigung oder getrennte Ausweisung fehlender Werte empfohlen.");
+  if(Object.keys(TB).length>1)findings.push("Es sind "+Object.keys(TB).length+" Tabellen geladen: "+Object.keys(TB).join(", ")+".");
+  return {prof,metrics,rankings,findings,dup,miss,qScore,created:new Date()};
+}
+function reportTableHTML(rows){
+  if(!rows||!rows.length)return "<p><em>Keine Daten</em></p>";
+  const keys=Object.keys(rows[0]);
+  let h="<div class='tw'><table><thead><tr>"+keys.map(k=>"<th>"+String(k).replace(/</g,"&lt;")+"</th>").join("")+"</tr></thead><tbody>";
+  rows.forEach(r=>{h+="<tr>"+keys.map(k=>{const v=r[k];const t=v==null?"":typeof v==="number"?fmtDE(v):String(v);return "<td>"+t.replace(/</g,"&lt;")+"</td>"}).join("")+"</tr>"});
+  return h+"</tbody></table></div>";
+}
+function buildAutoReportDocuments(extraChatHtml,extraChatMd){
+  const R=computeAutoReport();
+  const title="Automatischer Bericht: "+(dname||"Daten").replace(/</g,"&lt;");
+  const when=R.created.toLocaleString("de-DE");
+  const findingsHtml="<ul>"+R.findings.map(f=>"<li>"+f.replace(/</g,"&lt;")+"</li>").join("")+"</ul>";
+  const findingsMd=R.findings.map(f=>"- "+f).join("\\n");
+  const metricRows=R.metrics.map(m=>({
+    Spalte:m.spalte,n:m.n,Fehlend:m.fehlend,
+    Summe:Number(m.summe.toFixed(2)),Mittel:Number(m.mittel.toFixed(2)),
+    Median:Number(m.median.toFixed(2)),Min:m.min,Max:m.max
+  }));
+  const profRows=R.prof.map(p=>({Spalte:p.c,Typ:p.t,Fehlend:p.miss,Verschieden:p.u,Details:p.x}));
+  let rankHtml="",rankMd="";
+  R.rankings.forEach(rk=>{
+    rankHtml+="<h3>"+rk.dimension+(rk.metric?" · "+rk.metric:"")+"</h3>"+reportTableHTML(rk.rows.map(x=>({Gruppe:x.gruppe,Anzahl:x.anzahl,Wert:Number(x.summe.toFixed(2))})));
+    rankMd+="\\n### "+rk.dimension+"\\n\\n"+rk.rows.slice(0,8).map(x=>"- "+x.gruppe+": "+fmtDE(x.summe)+" (n="+x.anzahl+")").join("\\n")+"\\n";
+  });
+  const css="body{font:16px/1.55 system-ui,sans-serif;max-width:820px;margin:24px auto;padding:0 16px;color:#122}h1{font-size:1.6rem;margin:0 0 6px}h2{font-size:1.15rem;margin:28px 0 10px;border-bottom:1px solid #dde4e8;padding-bottom:6px}h3{font-size:1rem;margin:18px 0 8px}.meta{color:#567;font-size:.92rem;margin:0 0 18px}.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border-bottom:1px solid #e2e8eb;padding:8px 10px;text-align:left}th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#567}ul{padding-left:1.2em}li{margin:6px 0}.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:12px 0}.kpi div{background:#f4f8fa;border:1px solid #e1eaef;border-radius:12px;padding:12px}.kpi b{display:block;font-size:1.25rem}.kpi span{color:#567;font-size:.8rem}.foot{margin-top:32px;color:#789;font-size:.85rem}";
+  const html="<!DOCTYPE html><html lang='de'><meta charset=utf-8><title>"+title+"</title><style>"+css+"</style>"+
+    "<h1>"+title+"</h1><p class='meta'>Erstellt "+when+" · Quelle: Daten-Agent (automatisiert)</p>"+
+    "<div class='kpi'>"+
+      "<div><b>"+data.length.toLocaleString("de-DE")+"</b><span>Zeilen</span></div>"+
+      "<div><b>"+cols.length+"</b><span>Spalten</span></div>"+
+      "<div><b>"+R.qScore+" %</b><span>Datenqualität</span></div>"+
+      "<div><b>"+R.miss.toLocaleString("de-DE")+"</b><span>Fehlende Zellen</span></div>"+
+    "</div>"+
+    "<h2>1. Kernergebnisse</h2>"+findingsHtml+
+    "<h2>2. Kennzahlen (Zahlenspalten)</h2>"+reportTableHTML(metricRows)+
+    "<h2>3. Gruppierungen</h2>"+(rankHtml||"<p><em>Keine geeigneten Kategoriespalten.</em></p>")+
+    "<h2>4. Spaltenprofil</h2>"+reportTableHTML(profRows)+
+    (extraChatHtml?"<h2>5. Chat-Auswertung</h2>"+extraChatHtml:"")+
+    "<p class='foot'>Automatisch erzeugt. Bitte kritische Kennzahlen stichprobenartig prüfen.</p></html>";
+
+  let md="# "+title.replace(/&lt;/g,"<")+"\\n\\n";
+  md+="Erstellt: "+when+"\\n\\n";
+  md+="**Zeilen:** "+data.length+" · **Spalten:** "+cols.length+" · **Qualität:** "+R.qScore+" % · **Fehlend:** "+R.miss+"\\n\\n";
+  md+="## 1. Kernergebnisse\\n\\n"+findingsMd+"\\n\\n";
+  md+="## 2. Kennzahlen\\n\\n";
+  if(metricRows.length){
+    md+="| Spalte | n | Summe | Mittel | Median | Min | Max |\\n|---|---:|---:|---:|---:|---:|---:|\\n";
+    metricRows.forEach(m=>{md+="| "+m.Spalte+" | "+m.n+" | "+fmtDE(m.Summe)+" | "+fmtDE(m.Mittel)+" | "+fmtDE(m.Median)+" | "+fmtDE(m.Min)+" | "+fmtDE(m.Max)+" |\\n"});
+  }else md+="_Keine Zahlenspalten._\\n";
+  md+="\\n## 3. Gruppierungen\\n"+rankMd+"\\n";
+  md+="## 4. Spaltenprofil\\n\\n";
+  profRows.forEach(p=>{md+="- **"+p.Spalte+"** ("+p.Typ+"): fehlend "+p.Fehlend+", verschieden "+p.Verschieden+" – "+p.Details+"\\n"});
+  if(extraChatMd)md+="\\n## 5. Chat-Auswertung\\n\\n"+extraChatMd+"\\n";
+  md+="\\n---\\n_Automatisch erzeugt mit Daten-Agent._\\n";
+  return {html,md,R};
+}
+function chatToMarkdown(onlyLast){
+  const nodes=[...$("#chat").querySelectorAll(".msg")];
+  let list=nodes;
+  if(onlyLast){
+    const lastA=[...nodes].reverse().find(n=>n.classList.contains("a"));
+    const idx=nodes.indexOf(lastA);
+    list=idx>0?[nodes[idx-1],lastA].filter(Boolean):lastA?[lastA]:[];
+  }
+  let md="";
+  list.forEach(n=>{
+    if(n.classList.contains("u")){
+      const t=n.cloneNode(true);t.querySelectorAll("img").forEach(i=>i.remove());
+      md+="### Frage\\n\\n"+t.textContent.trim()+"\\n\\n";
+    }else if(n.classList.contains("a")){
+      const t=n.cloneNode(true);
+      t.querySelectorAll("button,.code,.st,canvas").forEach(e=>e.remove());
+      md+="### Antwort\\n\\n"+t.innerText.trim()+"\\n\\n";
+    }
+  });
+  return md;
+}
+function exportMarkdown(onlyLast){
+  if(onlyLast){
+    saveBlob(new Blob(["# Letzte Antwort\\n\\n"+chatToMarkdown(true)],{type:"text/markdown;charset=utf-8"}),"bericht-letzte.md");
+    return;
+  }
+  try{
+    const doc=buildAutoReportDocuments("",chatToMarkdown(false));
+    saveBlob(new Blob([doc.md],{type:"text/markdown;charset=utf-8"}),"auto-bericht.md");
+  }catch(e){
+    saveBlob(new Blob(["# Bericht\\n\\n"+chatToMarkdown(false)],{type:"text/markdown;charset=utf-8"}),"bericht.md");
+  }
+}
+function report(){
+  try{
+    const src=[...$("#chat").querySelectorAll("canvas")];
+    const box=$("#chat").cloneNode(true);
+    box.querySelectorAll("canvas").forEach((c,i)=>{const im=new Image();im.src=src[i]?src[i].toDataURL():"";im.style.maxWidth="100%";c.replaceWith(im)});
+    box.querySelectorAll("button,.code,.st").forEach(e=>e.remove());
+    const doc=buildAutoReportDocuments(box.innerHTML,"");
+    saveBlob(new Blob([doc.html],{type:"text/html;charset=utf-8"}),"auto-bericht.html");
+  }catch(e){
+    const src=[...$("#chat").querySelectorAll("canvas")],box=$("#chat").cloneNode(true);
+    box.querySelectorAll("canvas").forEach((c,i)=>{const im=new Image();im.src=src[i].toDataURL();im.style.maxWidth="100%";c.replaceWith(im)});
+    box.querySelectorAll("button,.code,.st").forEach(e=>e.remove());
+    const css="body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:20px auto;padding:0 14px}";
+    saveBlob(new Blob(["<!DOCTYPE html><meta charset=utf-8><title>Bericht</title><style>"+css+"</style><h1>Bericht</h1>"+box.innerHTML],{type:"text/html"}),"bericht.html");
+  }
+}
+async function autoReport(){
+  if(!data.length){$("#info").textContent="Bitte zuerst Daten laden.";return}
+  if(busy)return;
+  const withAI=!!$("#key").value.trim()&&confirm("Automatischen Bericht erzeugen.\\n\\nOK = inkl. KI-Pipeline „Monatsbericht“ (API-Calls)\\nAbbrechen = nur lokaler Sofortbericht (ohne API)");
+  setInfo(withAI?"Bericht: Auswertung läuft (KI) …":"Bericht wird erstellt …");
+  try{
+    if(withAI){
+      await runPipeline("Monatsbericht",BUILTIN["Monatsbericht"]);
+    }
+    const chatHtml=(()=>{const src=[...$("#chat").querySelectorAll("canvas")];const box=$("#chat").cloneNode(true);
+      box.querySelectorAll("canvas").forEach((c,i)=>{const im=new Image();if(src[i])im.src=src[i].toDataURL();im.style.maxWidth="100%";c.replaceWith(im)});
+      box.querySelectorAll("button,.code,.st").forEach(e=>e.remove());return box.innerHTML})();
+    const doc=buildAutoReportDocuments(withAI?chatHtml:"",withAI?chatToMarkdown(false):"");
+    saveBlob(new Blob([doc.html],{type:"text/html;charset=utf-8"}),"auto-bericht.html");
+    saveBlob(new Blob([doc.md],{type:"text/markdown;charset=utf-8"}),"auto-bericht.md");
+    setInfo("Bericht gespeichert (HTML + Markdown).","ok");toast("Bericht fertig · Qualität "+doc.R.qScore+" %","ok");
+  }catch(e){$("#info").textContent="Auto-Bericht fehlgeschlagen: "+e.message}
+}
+function profile(){
+  const n=data.length,sampleCap=8000,useSample=n>sampleCap;
+  const sample=useSample?sampleRows(data,sampleCap):data;
+  const sn=sample.length;
+  return cols.map(c=>{
+    let miss=0,nn=[];
+    // Full miss count in one pass for accuracy; values for stats from sample if huge
+    for(let i=0;i<n;i++){const x=data[i][c];if(x==null||x==="")miss++;}
+    for(let i=0;i<sn;i++){const x=sample[i][c];if(x!=null&&x!=="")nn.push(x)}
+    const u=new Set(nn.map(x=>typeof x==="object"?JSON.stringify(x):x)).size;
+    let t="Text",x="",quality=1;
+    const allNum=nn.length&&nn.every(y=>typeof y=="number"&&isFinite(y));
+    const allDate=nn.length&&nn.every(y=>y instanceof Date||/^\d{4}-\d{2}-\d{2}/.test(String(y)));
+    if(allNum){
+      t="Zahl";
+      const s=nn.slice().sort((a,b)=>a-b),q=k=>s[Math.floor(k*(s.length-1))];
+      const iqr=q(.75)-q(.25),out=s.filter(y=>y<q(.25)-1.5*iqr||y>q(.75)+1.5*iqr).length;
+      let mean=0;for(let i=0;i<s.length;i++)mean+=s[i];mean/=s.length;
+      let varsum=0;for(let i=0;i<s.length;i++){const d=s[i]-mean;varsum+=d*d}
+      const std=Math.sqrt(varsum/s.length);
+      x="min "+s[0]+", Q1 "+q(.25)+", Median "+q(.5)+", Q3 "+q(.75)+", max "+s[s.length-1]+", Mittel "+mean.toFixed(2)+", Std "+std.toFixed(2)+(out?", "+out+" Ausreißer (IQR)":"")+(useSample?" · Stichprobe":"");
+      if(miss/n>0.2)quality-=0.3;if(out>s.length*0.1)quality-=0.2;
+    }else if(allDate){
+      t="Datum";const s=nn.map(y=>y instanceof Date?y.toISOString():String(y)).sort();
+      x=s[0].slice(0,10)+" bis "+s[s.length-1].slice(0,10)+" ("+u+" Werte"+(useSample?", Stichprobe":"")+")";
+    }else{
+      const f=Object.create(null);for(let i=0;i<nn.length;i++){const k=String(nn[i]);f[k]=(f[k]||0)+1}
+      const top=Object.keys(f).map(k=>[k,f[k]]).sort((a,b)=>b[1]-a[1]).slice(0,5);
+      x="häufig: "+top.map(e=>e[0]+" ("+e[1]+")").join(", ");
+      if(u>50)x+=", hohe Kardinalität";
+      if(miss/n>0.2)quality-=0.3;
+    }
+    const missShare=n?miss/n:0;
+    return {c,t,miss,u,x,quality:Math.max(0,quality-missShare),missShare};
+  });
+}
+function estimateDupes(arr){
+  const n=arr.length;if(!n)return 0;
+  const cap=5000;const src=n>cap?sampleRows(arr,cap):arr;
+  const seen=new Set();let d=0;
+  for(let i=0;i<src.length;i++){
+    const k=JSON.stringify(src[i]);
+    if(seen.has(k))d++;else seen.add(k);
+  }
+  if(n>cap&&src.length)d=Math.round(d*(n/src.length));
+  return d;
+}
+function showCheck(){
+  const d=estimateDupes(data),b=$("#chkb");b.innerHTML="";
+  addTable(b,PF.map(p=>({Spalte:p.c,Typ:p.t,Fehlend:p.miss,Verschieden:p.u,Details:p.x})),false);
+  b.appendChild(el("p","mut",d?(d+(data.length>5000?" ≈":"")+" doppelte Zeilen gefunden."):"Keine doppelten Zeilen."));
+  const mis=PF.reduce((x,y)=>x+y.miss,0),T=$("#tiles");T.innerHTML="";
+  const qScore=PF.length?Math.round(100*PF.reduce((a,p)=>a+(p.quality||1),0)/PF.length):100;
+  const f=frag();
+  [["Zeilen",data.length,0],["Spalten",cols.length,0],["Fehlende Werte",mis,mis>0],["Doppelte Zeilen",d,d>0],["Datenqualität",qScore+" %",qScore<70]].forEach(([l,v,w])=>{f.appendChild(UI.metric(typeof v==="number"?v.toLocaleString("de-DE"):v,l,!!w))});
+  T.appendChild(f);
+  const hints=[];
+  if(mis>0)hints.push(mis+" fehlende Zellen – Auswertungen mit count/fehlend dokumentieren.");
+  if(d>0)hints.push(d+" mögliche Duplikate – vor Aggregationen prüfen.");
+  if(qScore<70)hints.push("Datenqualität unter 70 %: Typen und Ausreißer im Check beachten.");
+  if(hints.length)b.appendChild(el("p","mut","Hinweise: "+hints.join(" ")));
+  cleanUI(b);$("#chk").hidden=false}
+function suggest(){
+  const num=PF.filter(p=>p.t=="Zahl"),dat=PF.find(p=>p.t=="Datum"),cat=PF.find(p=>p.t=="Text"&&p.u>1&&p.u<=12);
+  const q=["Strukturiere einen kurzen Analyseüberblick: Volumen, wichtige Kennzahlen, Datenqualität"];
+  const keys=Object.keys(TB);
+  if(keys.length>1){
+    const main=($("#mainTbl")&&$("#mainTbl").value)||keys[0];
+    const other=keys.find(k=>k!==main)||keys[1];
+    q.unshift("Vergleiche \""+main+"\" mit \""+other+"\": Schema, Summen, relative Differenzen und 3 Thesen");
+  }
+  if(dat&&num[0])q.push("Analysiere "+num[0].c+" über die Zeit ("+dat.c+"): Trend, Min/Max-Monate, Liniendiagramm");
+  if(cat&&num[0])q.push(num[0].c+" nach "+cat.c+": Ranking, Anteile und Balkendiagramm");
+  if(num.length>1)q.push("Zusammenhang "+num[0].c+" und "+num[1].c+" (Korrelation) und Streuung beschreiben");
+  if(num[0])q.push("Top 10 und Ausreißer bei "+num[0].c+" mit kurzer Einordnung");
+  q.push("Datenqualität: Fehlwerte, Duplikate, IQR-Ausreißer und Empfehlungen");
+  return q.slice(0,6)}
+try{SQ=JSON.parse(localStorage.getItem("sq")||"[]")}catch(e){}
+const saveSQ=()=>{try{localStorage.setItem("sq",JSON.stringify(SQ))}catch(e){}};
+let AN={};try{AN=JSON.parse(localStorage.getItem("an")||"{}")}catch(e){}
+const saveAN=()=>{try{localStorage.setItem("an",JSON.stringify(AN))}catch(e){}};
+const BUILTIN={
+  "Monatsbericht":[
+    "Analyseüberblick: Zeilen, Spalten, Zeitraum, Datenqualität und wichtigste Zahlenspalten (describe).",
+    "Kernkennzahlen: Summe, Mittel, Median, Min, Max der zentralen Metrik(en); fehlende Werte nennen.",
+    "Zeitverlauf der wichtigsten Kennzahl als Liniendiagramm; Trend und Extreme kurz einordnen.",
+    "Vergleich nach der wichtigsten Kategorie (groupBy): Ranking, Anteile, Balkendiagramm.",
+    "Top 10 und IQR-Ausreißer der Kernmetrik; was bedeuten sie fachlich?",
+    "Executive Summary: 4 Bullets mit Befunden und 2 konkreten nächsten Prüfschritten."
+  ],
+  "Datenqualität":[
+    "Vollständiger Qualitätscheck: Fehlwerte je Spalte, Duplikate, Typmischung, IQR-Ausreißer.",
+    "describe() für alle Zahlenspalten als Tabelle; markiere problematische Spalten.",
+    "Empfehlungen: bereinigen, filtern oder gesondert ausweisen – priorisiert."
+  ],
+  "Vergleich":[
+    "Vergleiche alle Tabellen in tables: Schema (gemeinsam/nur A/nur B), Zeilenanzahl, Fehlwerte.",
+    "Gemeinsame Zahlenspalten: Summen, Mittel, absolute und relative Differenz als Übersichtstabelle und grouped bar.",
+    "Drei Thesen, was den Unterschied erklären könnte, und was noch zu prüfen wäre."
+  ],
+  "Tiefenanalyse":[
+    "Beschreibende Statistik (describe) und Korrelationen zwischen Zahlenspalten.",
+    "Segmente: groupBy über die beste Kategorie × Metrik; Abweichungen vom Gesamtmittel.",
+    "Risiken und Chancen aus den Zahlen – mit Belegen aus den Berechnungen."
+  ]
+};
+async function runPipeline(name,steps){
+  if(busy)return;
+  if(!data.length){$("#info").textContent="Bitte zuerst Daten laden.";return}
+  $("#info").textContent="Pipeline „"+name+"“ startet ("+steps.length+" Schritte) …";
+  for(let i=0;i<steps.length;i++){
+    if(abortAsk&&abortAsk.signal.aborted)break;
+    $("#info").textContent="Pipeline „"+name+"“: Schritt "+(i+1)+"/"+steps.length;
+    await ask(steps[i]);
+    if(i<steps.length-1)await sleep(400);
+  }
+  $("#info").textContent="Pipeline „"+name+"“ beendet.";
+}
+function renderTemplates(){
+  const box=$("#templates");if(!box)return;box.innerHTML="";
+  const all=Object.assign({},BUILTIN,Object.fromEntries(Object.keys(AN).map(k=>[k,AN[k]])));
+  Object.keys(all).forEach(name=>{
+    const b=el("button","ghost sm");
+    b.innerHTML=(AN[name]?"▶ ":"✦ ")+name;
+    b.title=(all[name]||[]).length+" Schritte";
+    b.onclick=()=>runPipeline(name,all[name]);
+    box.appendChild(b);
+  });
+}
+async function runAN(n){await runPipeline(n,AN[n]||[])}
+$("#san").onclick=()=>{
+  const qs=contents.filter(c=>c.role=="user"&&c.parts&&c.parts[0]&&c.parts[0].text&&!c.parts[0].text.startsWith("Prüfe die Zahlen")).map(c=>c.parts[0].text);
+  if(!qs.length){$("#info").textContent="Stelle zuerst ein paar Fragen, dann kannst du sie als Pipeline speichern.";return}
+  const n=prompt("Name der Pipeline (z. B. Monatsbericht Team A):");if(!n)return;AN[n.trim()]=qs;saveAN();chips(SUG);renderTemplates()};
+function chips(sug){
+  SUG=sug;const b=$("#chips");b.innerHTML="";
+  const f=frag();
+  const mk=(q,saved)=>f.appendChild(UI.chip(q,()=>ask(q),{star:!!saved,onRemove:saved?()=>{SQ=SQ.filter(y=>y!=q);saveSQ();chips(SUG)}:null}));
+  SQ.forEach(q=>mk(q,1));sug.forEach(q=>mk(q,0));
+  b.appendChild(f);
+  renderTemplates();
+}
+
+/* Sitzung speichern und fortsetzen */
+const idb=(m,v)=>new Promise(res=>{try{
+  const r=indexedDB.open("da",1);r.onupgradeneeded=()=>r.result.createObjectStore("s");
+  r.onsuccess=()=>{const st=r.result.transaction("s",m=="get"?"readonly":"readwrite").objectStore("s"),q=m=="get"?st.get("sess"):st.put(v,"sess");
+    q.onsuccess=()=>res(q.result);q.onerror=()=>res()};
+  r.onerror=()=>res()}catch(e){res()}});
+const save=()=>idb("put",{data,dname,contents,TB});
+async function restore(S){
+  setData(S.data,Object.keys(S.TB||{})[0]||S.dname,S.TB);contents=S.contents||[];
+  $("#info").textContent="Sitzung wird wiederhergestellt …";let a;
+  for(const c of contents){const p=c.parts||[];
+    if(c.role=="user"){const t=p.filter(x=>x.text).map(x=>x.text).join("");
+      if(t){a=el("div","msg a");$("#chat").append(el("div","msg u",t),a)}}
+    else for(const x of p){
+      if(x.text&&!x.thought&&a)addText(a,x.text);
+      if(x.functionCall&&a){const code=(x.functionCall.args||{}).code||"",o=await runJS(code);addCode(a,code);
+        o.charts.forEach(g=>{try{addChart(a,g)}catch(e){}});o.tables.forEach(t=>addTable(a,t))}}}
+  $("#info").textContent="Sitzung wiederhergestellt: "+S.dname+" ("+S.data.length+" Zeilen)."}
+idb("get").then(S=>{if(S&&S.data&&S.data.length){SESS=S;$("#resume").hidden=false;$("#resume").textContent="Fortsetzen: "+(S.dname||"Sitzung").slice(0,24)}});
+$("#resume").onclick=()=>{$("#resume").hidden=true;restore(SESS)};
+
+/* Agent-Schleife */
+/* Zahlenprüfung: kommen die Zahlen der Antwort in den Berechnungen vor? */
+function nums(t){const o=[];(String(t).match(/\d[\d.,]*\d|\d/g)||[]).forEach(x=>{
+  [parseFloat(x.replace(/\./g,"").replace(",",".")),parseFloat(x.replace(/,/g,""))].forEach(y=>{if(isFinite(y))o.push(y)})});return o}
+function checkNums(text,proof){
+  const P=nums(proof).slice(0,20000);P.slice().forEach(w=>{if(Math.abs(w)<=1.5)P.push(w*100)});
+  const bad=[],re=/\d[\d.,]*\d|\d/g;let m,n=0;
+  while((m=re.exec(text))){
+    const x=m[0];if(/^\s*(Mio|Mrd|Tsd)/i.test(text.slice(m.index+x.length,m.index+x.length+5)))continue;
+    const c=nums(x);if(!c.length||c.every(v=>Number.isInteger(v)&&(Math.abs(v)<10||(v>=1900&&v<=2100))))continue;
+    n++;if(!c.some(v=>P.some(w=>Math.abs(v-w)<=Math.max(.011,Math.abs(w)*.006))))bad.push(x)}
+  return {n,bad:[...new Set(bad)]}}
+function switchProv(){
+  const ord=["gemini","groq","openrouter"];
+  for(let i=1;i<ord.length;i++){
+    const o=ord[(ord.indexOf(PROV)+i)%ord.length];let k="";
+    try{k=localStorage.getItem(KEYS[o])||""}catch(e){}
+    if(k){setProv(o);return true}}
+  return false}
+function toGemini(){
+  if(PROV=="gemini")return true;
+  try{if(localStorage.getItem("gk")){setProv("gemini");return true}}catch(e){}
+  return false}
+
+/* Bilder aufnehmen oder anhängen */
+let IMGS=[];
+async function addImages(files){
+  for(const f of files){
+    if(IMGS.length>=4){$("#info").textContent="Maximal 4 Bilder pro Frage.";break}
+    try{
+      const u=URL.createObjectURL(f),im=new Image();im.src=u;await im.decode();
+      const k=Math.min(1,1280/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement("canvas");
+      c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);
+      c.getContext("2d").drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);
+      const url=c.toDataURL("image/jpeg",.82);IMGS.push({mime:"image/jpeg",data:url.split(",")[1],url})
+    }catch(e){$("#info").textContent="Bild konnte nicht gelesen werden: "+f.name}}
+  showImgs()}
+function showImgs(){
+  const b=$("#thumbs");b.innerHTML="";
+  IMGS.forEach((m,i)=>{const w=el("span","th"),im=new Image(),x=el("button",null,"×");im.src=m.url;im.alt="Anhang "+(i+1);
+    x.setAttribute("aria-label","Bild entfernen");x.onclick=()=>{IMGS.splice(i,1);showImgs()};w.append(im,x);b.appendChild(w)});
+  b.hidden=!IMGS.length}
+$("#cam").onchange=$("#pic").onchange=e=>{addImages([...e.target.files]);e.target.value=""};
+
+/* Hilft dem Modell, typische Code-Fehler selbst zu korrigieren */
+function fixHint(err,code){
+  const hints=[];
+  if(/is not defined|Can't find variable|ReferenceError/i.test(err)){
+    hints.push("Nutze nur data, columns, tables, print, chart, table. Keine externen Bibliotheken.");
+    const miss=(err.match(/([A-Za-z_$][\w$]*) is not defined/)||err.match(/Can't find variable: ([A-Za-z_$][\w$]*)/)||[])[1];
+    if(miss&&cols.includes(miss))hints.push("Spalte '"+miss+"' ist ein Feld in den Zeilen: r."+miss+" oder row['"+miss+"'], nicht eine globale Variable.");
+    else if(miss)hints.push("Unbekannte Variable '"+miss+"'. Verfügbare Spalten: "+cols.join(", ")+".")}
+  if(/Cannot read propert|undefined|null/i.test(err))hints.push("Prüfe fehlende Werte und Spaltennamen. Spalten: "+cols.join(", ")+".");
+  if(/Unexpected token|SyntaxError/i.test(err))hints.push("Syntaxfehler im Code – Klammern und Anführungszeichen prüfen.");
+  if(/Zeitüberschreitung/i.test(err))hints.push("Code vereinfachen: zuerst gruppieren/aggregieren, nicht alle Zeilen einzeln durchlaufen.");
+  if(/chart|Chart/i.test(err))hints.push("chart(config) nur mit reinem JSON (type, data, options), keine Funktionen in der Config.");
+  if(!hints.length)hints.push("Korrigiere den Fehler und rufe run_js erneut mit verbessertem Code auf.");
+  return "FEHLER: "+err+"\nKorrekturhinweis: "+hints.join(" ")+"\nBitte run_js mit korrigiertem Code erneut ausführen."}
+
+/* Agent-Schleife: eine Runde bis zur Textantwort */
+async function turn(a,st){
+  let proof="",used=false,sw=0,codeErrs=0;const wait=m=>st.textContent="Warte auf "+m+" …";
+  for(let i=0;i<12;i++){
+    let r;
+    for(;;){
+      try{r=await gem(wait);break}
+      catch(e){
+        if(!(e instanceof Fatal)&&sw<2&&switchProv()){sw++;mi=0;a.appendChild(el("div","mut","Zu "+PNAME[PROV]+" gewechselt. Grund: "+e.message.replace(/\n/g," | ").slice(0,300)))}
+        else throw e}}
+    const c=(r.candidates||[])[0]&&r.candidates[0].content;
+    if(!c)throw new Error("Keine Antwort erhalten, evtl. blockiert.");
+    contents.push(c);
+    const parts=c.parts||[],calls=parts.filter(p=>p.functionCall);
+    if(!calls.length){
+      const t=parts.filter(p=>p.text&&!p.thought).map(p=>p.text).join("")||"(leere Antwort)";
+      addText(a,t);addSpeak(a,t);return {t,proof,used}}
+    const resp=[];
+    for(const {functionCall:f} of calls){
+      st.textContent="Führe Code aus …";used=true;
+      const code=(f.args||{}).code||"",o=await runJS(code);addCode(a,code);
+      o.charts.forEach(cfg=>{proof+=" "+JSON.stringify(cfg.data||{});try{addChart(a,cfg)}catch(e){o.error=(o.error||"")+" Diagramm: "+e.message}});
+      o.tables.forEach(t=>{proof+=" "+JSON.stringify(t);addTable(a,t)});
+      let out;
+      if(o.error){
+        codeErrs++;
+        st.textContent="Korrigiere Fehler …";
+        out=fixHint(o.error,code);
+        if(o.logs.length)out=o.logs.join("\n")+"\n"+out;
+        a.appendChild(el("div","mut","Code-Fehler – automatische Korrektur wird versucht …"));
+      }else{
+        out=[o.logs.join("\n"),o.charts.length?"["+o.charts.length+" Diagramm(e) angezeigt]":"",o.tables.length?"["+o.tables.length+" Tabelle(n) angezeigt]":""].filter(Boolean).join("\n").slice(0,6000)||"(keine Ausgabe)";
+      }
+      proof+=" "+out;
+      const fr={name:f.name,response:{result:String(out).slice(0,6000)}};if(f.id)fr.id=f.id;resp.push({functionResponse:fr})}
+    contents.push({role:"user",parts:resp});
+    if(codeErrs>=5){addText(a,"Zu viele Code-Fehler hintereinander. Bitte die Frage enger formulieren.");return {t:"",proof,used}}}
+  addText(a,"Abbruch: zu viele Schritte. Stelle die Frage genauer.");return {t:"",proof,used}}
+
+async function ask(q){
+  if(q&&!busy)qhAdd(q);
+  if(q&&!busy&&isPriceQ(q))return webPrice(q);
+  if(busy||!q)return;
+  if(!data.length&&!IMGS.length){
+    $("#info").textContent="Bitte zuerst Daten laden oder ein Bild anhängen.";
+    $("#q").focus();return}
+  busy=true;abortAsk=new AbortController();
+  $("#go").disabled=true;$("#go").textContent="…";
+  const stopBtn=$("#stop");if(stopBtn){stopBtn.hidden=false;stopBtn.disabled=false}
+  await loadModels();
+  // Langen Verlauf kappen, damit Kontext und Speicher nicht explodieren
+  if(contents.length>48){
+    const keep=contents.slice(-36);
+    contents.length=0;contents.push(...keep);
+    $("#info").textContent="Ältere Gesprächsteile wurden aus dem Kontext entfernt (Speicher)."}
+  const a=el("div","msg a"),st=el("div","st","Agent arbeitet …");
+  const im=IMGS.slice();IMGS=[];showImgs();
+  const ub=el("div","msg u",q);im.forEach(m=>{if(m.mime=="application/pdf"){ub.appendChild(el("div","vf","📄 "+m.name))}else{const i=new Image();i.src=m.url;i.alt="Anhang";i.className="uimg";ub.appendChild(i)}});
+  $("#chat").append(ub,a);a.appendChild(st);a.scrollIntoView({block:"end"});
+  const n0=contents.length;mi=Math.max(0,MODELS.indexOf($("#model").value));
+  contents.push({role:"user",parts:[{text:q},...im.map(m=>({inline_data:{mime_type:m.mime,data:m.data}}))]});
+  if(im.length&&PROV!="gemini"&&toGemini()){mi=0;a.appendChild(el("div","mut","Für Bilder wird Gemini genutzt."))}
+  if(im.length&&PROV!="gemini"){const v=MODELS.filter(m=>/llama-4|vision|scout|maverick/.test(m)||VISION.has(m));if(v.length){MODELS=[...v,...MODELS.filter(m=>!v.includes(m))];mi=0}}
+  const isTransient=e=>{
+    const m=String(e&&e.message||e||"");
+    return !(e instanceof Fatal)&&/429|500|502|503|504|Netzwerk|Zeitüberschreitung|timeout|fetch|unreachable|Kein Modell|blockiert|empty|Overloaded|rate limit|temporar/i.test(m)};
+  try{
+    let R, lastErr=null;
+    for(let attempt=0;attempt<3;attempt++){
+      try{
+        if(attempt){
+          contents.length=n0;
+          contents.push({role:"user",parts:[{text:q},...im.map(m=>({inline_data:{mime_type:m.mime,data:m.data}}))]});
+          mi=0;
+          st.textContent="Automatischer erneuter Versuch ("+(attempt+1)+"/3) …";
+          a.appendChild(el("div","mut","Automatische Fehlerkorrektur: Versuch "+(attempt+1)+" …"));
+          await sleep(Math.min(1500*attempt,4000));
+        }
+        R=await turn(a,st);
+        lastErr=null;
+        break;
+      }catch(e){
+        lastErr=e;
+        if(!isTransient(e)||attempt===2)throw e;
+      }
+    }
+    const k=checkNums(R.t,R.used?q+" "+R.proof:q);
+    if(R.used&&k.n&&!k.bad.length)a.appendChild(el("div","vf","✓ Alle genannten Zahlen kommen in den Berechnungen vor."));
+    else if(k.bad.length)a.appendChild(el("div","vf w","⚠ "+(R.used?"Nicht in den Berechnungen gefunden: ":im.length?"Aus dem Bild gelesen, nicht automatisch geprüft: ":"Es wurde nichts berechnet, Zahlen ungeprüft: ")+k.bad.slice(0,8).join(", ")+". Bitte nachprüfen."));
+    if($("#dbl").checked&&R.used&&R.t){
+      const b=el("div","vf");b.appendChild(el("div","mut","Gegenrechnung:"));a.appendChild(b);
+      contents.push({role:"user",parts:[{text:"Prüfe die Zahlen deiner letzten Antwort unabhängig: berechne sie mit run_js auf einem anderen Rechenweg neu und vergleiche. Antworte nur kurz: „Bestätigt“ oder nenne die Abweichungen mit den korrekten Werten."}]});
+      await turn(b,st)}
+  }catch(e){
+    contents.length=n0;
+    a.appendChild(el("div","err",e.message));
+    const row=el("div","row"), retry=el("button","ghost sm","Nochmal versuchen");
+    retry.setAttribute("type","button");
+    retry.onclick=()=>{
+      if(busy)return;
+      const prev=a.previousElementSibling;
+      a.remove();
+      if(prev&&prev.classList.contains("u"))prev.remove();
+      if(im.length){IMGS=im.map(m=>({mime:m.mime,data:m.data,url:m.url}));showImgs()}
+      mi=0;
+      ask(q);
+    };
+    row.appendChild(retry);
+    a.appendChild(row);
+  }
+  st.remove();busy=false;abortAsk=null;
+  $("#go").disabled=false;$("#go").textContent="Fragen";
+  const stopBtn2=$("#stop");if(stopBtn2){stopBtn2.hidden=true;stopBtn2.disabled=true}
+  a.scrollIntoView({block:"end"});trimContents();save()}
+const dz=document.querySelector("section.card");
+["dragenter","dragover"].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.add("drag")}));
+["dragleave","drop"].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.remove("drag")}));
+dz.addEventListener("drop",e=>{if(e.dataTransfer.files.length){$("#file").files=e.dataTransfer.files;$("#file").dispatchEvent(new Event("change"))}});
+try{const th=localStorage.getItem("th");if(th)document.documentElement.dataset.theme=th}catch(e){}
+$("#theme").onclick=()=>{
+  const d=document.documentElement,now=d.dataset.theme||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"),nx=now=="dark"?"light":"dark";
+  d.dataset.theme=nx;try{localStorage.setItem("th",nx)}catch(e){}
+  chartTheme();
+  // Bestehende Diagramme neu einfärben (Achsen/Text)
+  document.querySelectorAll(".cw canvas").forEach(c=>{const ch=Chart.getChart(c);if(ch){ch.options.color=Chart.defaults.color;ch.update("none")}})};
+
+/* ===== Preisvergleich (Gemini mit Google-Websuche) ===== */
+const PSYS="Du bist ein erfahrener Pricing-Analyst. Vergleiche den internen Produktpreis mit dem aktuellen Marktpreis auf öffentlichen Websites. Nutze zwingend die Websuche (und die angegebene URL, falls vorhanden). Marktpreise sind Endkundenpreise brutto. Achte auf identische Verpackungseinheit. Erfinde nie Preise: Wird das Produkt nicht gefunden oder ist es ausverkauft, setze status auf nicht_verfuegbar und preis auf null. Antworte NUR mit einem JSON-Objekt ohne Erklärung: {\"anbieter\":\"\",\"preis\":Zahl in Euro oder null,\"versand\":Zahl oder null,\"rabatt\":\"Text oder leer\",\"quelle\":\"direkte URL der Produktseite\",\"status\":\"gefunden oder nicht_verfuegbar\",\"hinweis\":\"kurz, z. B. andere Verpackungseinheit\"}";
+let pAbort=null;
+const pNum=v=>{if(typeof v=="number")return isFinite(v)?v:null;if(v==null||v==="")return null;const n=parseFloat(String(v).replace(/[^\d,.-]/g,"").replace(/\.(?=\d{3}(\D|$))/g,"").replace(",","."));return isFinite(n)?n:null};
+const pMoney=v=>v==null?"–":v.toLocaleString("de-DE",{style:"currency",currency:"EUR"});
+function fillPrice(){
+  const g=(re,i)=>cols.find(c=>re.test(c.toLowerCase()))||cols[i]||"";
+  const guess={pId:g(/art|sku|ean|nr|nummer/,0),pName:g(/name|produkt|bezeichn|titel/,1),pPrice:g(/preis|price|vk|brutto|netto|euro|eur/,-1),pUrl:g(/url|link/,-1),pEk:g(/einkauf|ek|cost/,-1)};
+  Object.keys(guess).forEach(id=>{const s=$("#"+id),old=s.value;s.innerHTML="";if(id=="pUrl"||id=="pEk"||id=="pPrice")s.add(new Option("(keine)",""));cols.forEach(c=>s.add(new Option(c,c)));s.value=cols.includes(old)?old:guess[id]});
+  $("#pInfo").textContent=cols.length?"":"Lade zuerst eine Tabelle mit deinen Produkten und Preisen."}
+$("#price").addEventListener("toggle",()=>{if($("#price").open)fillPrice()});
+function parseJSONLoose(t){const m=String(t).replace(/```json|```/g,"").match(/\{[\s\S]*\}/);if(!m)return null;try{return JSON.parse(m[0])}catch(e){return null}}
+async function priceOne(row,key,sig){
+  const sites=$("#pSites").value.trim(),tax=+$("#pTax").value;
+  const q="Mein Produkt: Artikelnummer "+row.id+", Name: "+row.name+(row.price>0?", Mein Preis: "+pMoney(row.price)+(tax?" netto (entspricht ca. "+pMoney(row.price*(1+tax))+" brutto)":" brutto"):", kein eigener Preis (nur den Marktpreis ermitteln)")+". "+(row.url?"Ziel-URL: "+row.url+". ":"")+(sites?"Suche auf: "+sites+".":"Suche auf gängigen deutschen Shops und Preisvergleichen.");
+  const sets=row.url?[[{google_search:{}},{url_context:{}}],[{google_search:{}}]]:[[{google_search:{}}]];
+  let last="";
+  for(let m=Math.max(0,MODELS.indexOf($("#model").value));m<MODELS.length;m++){
+    for(const tools of sets){
+      for(let at=1;at<=2;at++){
+        const r=await xhr("POST",EP(MODELS[m]),key,JSON.stringify({systemInstruction:{parts:[{text:PSYS}]},contents:[{role:"user",parts:[{text:q}]}],tools}),sig);
+        if(r.status>=200&&r.status<300){
+          const j=JSON.parse(r.text),c=(j.candidates||[])[0]||{},t=((c.content||{}).parts||[]).filter(p=>p.text&&!p.thought).map(p=>p.text).join("");
+          const gl=(((c.groundingMetadata||{}).groundingChunks||[]).map(x=>x.web&&x.web.uri).filter(Boolean))[0]||"";
+          return {o:parseJSONLoose(t),text:t,gl,model:MODELS[m]}}
+        let msg=r.text;try{msg=JSON.parse(r.text).error.message}catch(_){}
+        last=MODELS[m]+": "+friendlyHttpError(r.status,msg);
+        if(r.status==429&&at==1){await sleep(Math.min(+r.ra||15,30)*1000);continue}
+        break}
+      if(!/tool|url_context|search/i.test(last))break}
+    if(!/404|429|no longer available/i.test(last))break}
+  throw new Error(last||"Keine Antwort")}
+function priceRow(src,res){
+  const mine=src.price>0?src.price*(1+(+$("#pTax").value)):null,o=res&&res.o||{},mp=pNum(o.preis),ok=o.status!="nicht_verfuegbar"&&mp>0;
+  const row={"Produkt / Art.-Nr.":src.name+" ("+src.id+")","Mein Preis":mine,"Wettbewerber-Preis":null,"Anbieter":o.anbieter||"","Preisdifferenz €":null,"Preisdifferenz %":null,"Status":"Nicht verfügbar","Versand":pNum(o.versand),"Rabatt":o.rabatt||"","Quelle":/^https?:\/\//.test(o.quelle||"")?o.quelle:(res&&res.gl)||"","Hinweis":o.hinweis||""};
+  if(!ok){row.Quelle="";return row}
+  if(mine==null){row["Wettbewerber-Preis"]=mp;row.Status="Nur Markt";return row}
+  const ratio=mp/mine;row["Wettbewerber-Preis"]=mp;
+  row["Preisdifferenz €"]=Math.round((mine-mp)*100)/100;row["Preisdifferenz %"]=Math.round((mine-mp)/mp*1000)/10;
+  if(ratio<.05||ratio>20){row.Status="Prüfen";row.Hinweis=("Preis unplausibel (Einheit/Steuer?). "+row.Hinweis).trim()}
+  else row.Status=Math.abs(row["Preisdifferenz %"])<.5?"Gleich":mine<mp?"Günstiger":"Teurer";
+  return row}
+function priceSummary(rows){
+  const f=rows.filter(r=>r["Wettbewerber-Preis"]!=null&&r.Status!="Prüfen"&&r.Status!="Unsicher"),t=f.filter(r=>r.Status=="Teurer"),g=f.filter(r=>r.Status=="Günstiger"),eq=f.filter(r=>r.Status=="Gleich");
+  const pl=n=>n+" Produkt"+(n==1?"":"e"),avg=a=>a.length?(a.reduce((x,r)=>x+r["Preisdifferenz %"],0)/a.length):0,fmt=x=>x.toLocaleString("de-DE",{maximumFractionDigits:1}),nm=r=>r["Produkt / Art.-Nr."];
+  const mk=rows.filter(r=>r.Status=="Nur Markt"),L=["Gefunden: "+f.length+" von "+rows.length+" Produkten. Nicht verfügbar oder zu prüfen: "+(rows.length-f.length)+"."];
+  if(mk.length){const v=mk.map(r=>r["Wettbewerber-Preis"]);L.push("Marktpreise ohne eigenen Preis: "+pl(mk.length)+", von "+pMoney(Math.min(...v))+" bis "+pMoney(Math.max(...v))+" (Ø "+pMoney(v.reduce((a,b)=>a+b,0)/v.length)+").")}
+  if(t.length){const w=t.slice().sort((a,b)=>b["Preisdifferenz %"]-a["Preisdifferenz %"])[0];L.push("Teurer als der Markt: "+pl(t.length)+" (Ø +"+fmt(avg(t))+" %). Größte Lücke: "+nm(w)+" mit +"+fmt(w["Preisdifferenz %"])+" %.")}
+  if(g.length){const room=g.filter(r=>r["Preisdifferenz %"]<=-5);L.push("Günstiger als der Markt: "+pl(g.length)+" (Ø "+fmt(avg(g))+" %)."+(room.length?" Spielraum für Preiserhöhungen (mehr als 5 % unter Markt): "+room.slice(0,4).map(nm).join(", ")+".":""))}
+  if(eq.length)L.push("Preisgleich: "+pl(eq.length)+".");
+  L.push("Die Preise stammen aus einer KI-gestützten Websuche und sind nicht verifiziert. Prüfe wichtige Werte über die Links.");
+  return L.slice(0,5)}
+function renderPrice(rows,box){
+  box.innerHTML="";const w=el("div","tw"),t=el("table"),h=t.insertRow();
+  ["Produkt / Art.-Nr.","Mein Preis","Wettbewerber-Preis","Preisdifferenz","Preisvorschlag","Status","Quelle"].forEach(c=>h.appendChild(el("th",/Preis/.test(c)?"num":null,c)));
+  const ic={"Teurer":"▲ Teurer","Günstiger":"▼ Günstiger","Gleich":"＝ Gleich","Nicht verfügbar":"? Nicht verfügbar","Prüfen":"! Prüfen","Unsicher":"~ Unsicher","Nur Markt":"€ Nur Markt"};
+  rows.forEach(r=>{const tr=t.insertRow(),cell=(txt,cls)=>{const d=tr.insertCell();d.textContent=txt;if(cls)d.className=cls;return d};
+    cell(r["Produkt / Art.-Nr."]);cell(pMoney(r["Mein Preis"]),"num");
+    cell(r["Wettbewerber-Preis"]==null?"Nicht verfügbar":pMoney(r["Wettbewerber-Preis"])+(r.Anbieter?" ("+r.Anbieter+")":"")+(r.Versand?" + "+pMoney(r.Versand)+" Versand":"")+(r.Rabatt?", "+r.Rabatt:""),"num");
+    cell(r["Preisdifferenz €"]==null?"–":(r["Preisdifferenz €"]>0?"+":"")+pMoney(r["Preisdifferenz €"])+" / "+(r["Preisdifferenz %"]>0?"+":"")+r["Preisdifferenz %"].toLocaleString("de-DE")+" %","num");
+    cell(r.Vorschlag==null?"–":pMoney(r.Vorschlag),"num");const st=cell(ic[r.Status]);st.style.fontWeight="700";if(r.Hinweis)st.title=r.Hinweis;
+    const q=tr.insertCell();if(/^https?:\/\//.test(r.Quelle)){const a=el("a",null,"Link");a.href=r.Quelle;a.target="_blank";a.rel="noopener noreferrer";q.appendChild(a)}else q.textContent="–"});
+  w.appendChild(t);box.appendChild(w);
+  const x=el("div","row"),c=el("button","ghost sm","CSV speichern"),e=el("button","ghost sm","Excel speichern");
+  c.onclick=()=>exportRows(rows,"csv");e.onclick=()=>exportRows(rows,"xlsx");x.append(c,e);box.appendChild(x);
+  const ul=el("ul","pbul");priceSummary(rows).forEach(l=>ul.appendChild(el("li",null,l)));box.appendChild(ul)}
+
+async function verifyPrice(url,key,sig){
+  const r=await xhr("POST",EP(MODELS[Math.max(0,MODELS.indexOf($("#model").value))]),key,JSON.stringify({contents:[{role:"user",parts:[{text:"Öffne genau diese Produktseite: "+url+" Nenne den dort aktuell angezeigten Endkundenpreis. Antworte NUR als JSON: {\"preis\":Zahl oder null,\"gesehen\":true oder false}. Wenn du die Seite nicht lesen kannst, setze gesehen auf false. Rate nie."}]}],tools:[{url_context:{}}]}),sig);
+  if(r.status<200||r.status>=300)return null;
+  const c=((JSON.parse(r.text).candidates||[])[0]||{}).content,o=parseJSONLoose(((c&&c.parts)||[]).map(p=>p.text||"").join(""));
+  return o&&o.gesehen?pNum(o.preis):null}
+function applyRules(row,src){
+  if(row["Wettbewerber-Preis"]==null||row.Status=="Prüfen"||row.Status=="Unsicher")return;
+  const tax=+$("#pTax").value,z=pNum($("#pTarget").value)||0,mm=pNum($("#pMinM").value);
+  let sug=row["Wettbewerber-Preis"]/(1+tax)*(1+z/100),bound=false;
+  if(src.ek>0&&mm>0&&mm<100&&src.ek/(1-mm/100)>sug){sug=src.ek/(1-mm/100);bound=true}
+  sug=Math.round(sug*100)/100;
+  if(!(src.price>0)||Math.abs(sug-src.price)/src.price>.02){row.Vorschlag=sug;if(bound)row.Hinweis=("Mindestmarge begrenzt den Vorschlag. "+row.Hinweis).trim()}}
+function pvSave(rows){try{const h=JSON.parse(localStorage.getItem("pv_hist")||"[]");h.push({t:new Date().toISOString(),rows:rows.map(r=>({p:r["Produkt / Art.-Nr."],m:r["Wettbewerber-Preis"]}))});localStorage.setItem("pv_hist",JSON.stringify(h.slice(-20)))}catch(e){}}
+$("#pHistBtn").onclick=()=>{
+  const b=$("#pHist");b.innerHTML="";let h=[];try{h=JSON.parse(localStorage.getItem("pv_hist")||"[]")}catch(e){}
+  if(!h.length){b.appendChild(el("p","mut","Noch kein gespeicherter Lauf."));return}
+  const L=h[h.length-1],P=h[h.length-2],d=t=>new Date(t).toLocaleString("de-DE");
+  b.appendChild(el("p","mut","Läufe gespeichert: "+h.length+". Letzter: "+d(L.t)+(P?". Vorheriger: "+d(P.t):"")));
+  addTable(b,L.rows.map(r=>{const o=P&&P.rows.find(x=>x.p==r.p);return {"Produkt":r.p,"Markt jetzt":r.m,"Markt vorher":o?o.m:null,"Änderung %":(r.m!=null&&o&&o.m>0)?Math.round((r.m-o.m)/o.m*1000)/10:null}}),false)};
+let PART=null;try{PART=JSON.parse(localStorage.getItem("pv_cur")||"null")}catch(e){}
+if(PART&&PART.rows&&PART.rows.length)$("#pResL").hidden=false;
+$("#pStop").onclick=()=>{if(pAbort)pAbort.abort()};
+$("#pGo").onclick=async()=>{
+  if(!data.length&&!$("#pList").value.trim()){$("#pInfo").textContent="Lade eine Tabelle oder trage Produkte ein.";return}
+  if(PROV!="gemini"){let k="";try{k=localStorage.getItem("gk")||""}catch(e){}if(!k){$("#pInfo").textContent="Die Websuche braucht einen Gemini-Key. Trage ihn in den Einstellungen ein.";$("#set").open=true;return}setProv("gemini")}
+  const key=$("#key").value.trim();if(!key){$("#pInfo").textContent="Bitte zuerst den Gemini-Key in den Einstellungen eintragen.";$("#set").open=true;return}
+  await loadModels();
+  const idc=$("#pId").value,nc=$("#pName").value,pc=$("#pPrice").value,uc=$("#pUrl").value,max=Math.max(1,Math.min(200,parseInt($("#pMax").value)||10));
+  const listTxt=$("#pList").value.trim();
+  const src=listTxt?parseList(listTxt).slice(0,max):data.map(r=>({id:r[idc]==null?"":String(r[idc]),name:String(r[nc]==null?"":r[nc]),price:pc?pNum(r[pc]):null,url:uc?String(r[uc]||""):"",ek:$("#pEk").value?pNum(r[$("#pEk").value]):null})).filter(r=>r.name).slice(0,max);
+  if(!src.length){$("#pInfo").textContent="Keine Produkte gefunden. Prüfe die Spaltenwahl oder trage Produkte ein.";return}
+  pAbort=new AbortController();$("#pGo").disabled=true;$("#pStop").hidden=false;$("#pOut").innerHTML="";
+  const rows=[];let err="",start=0;const sig=src.map(x=>x.id+"|"+x.name).join("§");
+  if($("#pResume").checked&&PART&&PART.sig==sig){rows.push(...PART.rows);start=rows.length}
+  try{
+    for(let i=start;i<src.length;i++){
+      $("#pInfo").textContent="Recherchiere "+(i+1)+" von "+src.length+": "+src[i].name+" …";
+      let res=null;try{res=await priceOne(src[i],key,pAbort.signal)}catch(e){if(e instanceof Fatal)throw e;err=e.message;res=null}
+      const row=priceRow(src[i],res),q=res&&res.o&&res.o.quelle||"";
+      if($("#pVerify").checked&&row["Wettbewerber-Preis"]!=null&&/^https?:\/\//.test(q)){
+        const mp=row["Wettbewerber-Preis"];let vp=null;try{vp=await verifyPrice(q,key,pAbort.signal)}catch(e){if(e instanceof Fatal)throw e}
+        if(vp==null)row.Hinweis=("Seite nicht lesbar, Preis nicht bestätigt. "+row.Hinweis).trim();
+        else if(Math.abs(vp-mp)/mp>.01){row.Status="Unsicher";row.Hinweis=("Auf der Seite steht "+pMoney(vp)+". "+row.Hinweis).trim()}
+        else row.Hinweis=("Auf der Seite bestätigt. "+row.Hinweis).trim()}
+      applyRules(row,src[i]);rows.push(row);renderPrice(rows,$("#pOut"));
+      try{localStorage.setItem("pv_cur",JSON.stringify({sig,rows}))}catch(e){}await sleep(800)}
+    pvSave(rows);try{localStorage.removeItem("pv_cur")}catch(e){}PART=null;$("#pResL").hidden=true;
+    $("#pInfo").textContent="Fertig: "+rows.length+(rows.length==1?" Produkt.":" Produkte.")+(err?" Letzter Fehler: "+err.slice(0,160):"")
+  }catch(e){$("#pInfo").textContent=e instanceof Fatal?"Abgebrochen. "+rows.length+" Produkte sind fertig.":"Fehler: "+e.message}
+  pAbort=null;$("#pGo").disabled=false;$("#pStop").hidden=true};
+
+
+/* ===== Diktat, Vorlesen, PDF, Farben ===== */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+$("#mic").onclick=()=>{
+  if(!SR){toast("Diktat wird von diesem Browser nicht unterstützt.");return}
+  if(window._rec){window._rec.stop();return}
+  const r=new SR();window._rec=r;r.lang="de-DE";r.interimResults=false;
+  r.onresult=e=>{const q=$("#q");q.value=(q.value+" "+e.results[0][0].transcript).trim();grow()};
+  r.onend=()=>{window._rec=null;$("#mic").classList.remove("on")};r.onerror=()=>{};r.start();$("#mic").classList.add("on")};
+function addSpeak(a,t){
+  if(!window.speechSynthesis)return;
+  const b=el("button","ghost sm","🔊 Vorlesen");b.style.marginTop="8px";
+  b.onclick=()=>{if(speechSynthesis.speaking){speechSynthesis.cancel();return}const u=new SpeechSynthesisUtterance(t);u.lang="de-DE";speechSynthesis.speak(u)};a.appendChild(b)}
+$("#pdf").onclick=()=>{
+  const src=[...$("#chat").querySelectorAll("canvas")],box=$("#chat").cloneNode(true);
+  box.querySelectorAll("canvas").forEach((c,i)=>{const im=new Image();im.src=src[i].toDataURL();im.style.maxWidth="100%";c.replaceWith(im)});
+  box.querySelectorAll("button,.code,.st,details").forEach(e=>e.remove());
+  const w=window.open("","_blank");if(!w){toast("Pop-ups sind blockiert.");return}
+  w.document.write("<!DOCTYPE html><meta charset=utf-8><title>Bericht</title><style>body{font:15px/1.5 system-ui,sans-serif;max-width:760px;margin:20px auto;padding:0 14px}.u{font-weight:700;margin:16px 0 6px}table{border-collapse:collapse;font-size:13px}td,th{border-bottom:1px solid #ccc;padding:4px 8px;text-align:left}img{max-width:100%}</style>"+box.innerHTML);
+  w.document.close();setTimeout(()=>w.print(),400)};
+const PAL=()=>window.PALX||PAL0();
+const PRES={pastell:["#8ecae6","#ffb4a2","#b5e48c","#cdb4db","#ffd166","#9bf6ff","#f4a6c0","#c7d3a1"],kontrast:["#0044cc","#e60000","#008a00","#ff8800","#7a00cc","#000000","#00a3a3","#cc0077"],grau:["#222222","#555555","#888888","#aaaaaa","#444444","#777777","#999999","#bbbbbb"]};
+$("#palSel").onchange=()=>{window.PALX=PRES[$("#palSel").value]||null;try{localStorage.setItem("pal",$("#palSel").value)}catch(e){}};
+try{const p=localStorage.getItem("pal");if(p&&PRES[p]){$("#palSel").value=p;window.PALX=PRES[p]}}catch(e){}
+try{const d=localStorage.getItem("dbl");$("#dbl").checked=d==null?true:d=="1"}catch(e){}
+$("#dbl").addEventListener("change",()=>{try{localStorage.setItem("dbl",$("#dbl").checked?"1":"0")}catch(e){}});
+/* ===== Projekte ===== */
+const pdb=(op,key,val)=>new Promise(res=>{try{
+  const r=indexedDB.open("da",1);r.onupgradeneeded=()=>r.result.createObjectStore("s");
+  r.onsuccess=()=>{const st=r.result.transaction("s",op=="get"||op=="keys"?"readonly":"readwrite").objectStore("s"),q=op=="get"?st.get(key):op=="put"?st.put(val,key):op=="del"?st.delete(key):st.getAllKeys();
+    q.onsuccess=()=>res(q.result);q.onerror=()=>res()};r.onerror=()=>res()}catch(e){res()}});
+async function projList(){const k=(await pdb("keys"))||[],s=$("#projSel");s.innerHTML="";k.filter(x=>String(x).startsWith("proj:")).forEach(x=>s.add(new Option(String(x).slice(5),String(x).slice(5))))}
+$("#projSave").onclick=async()=>{const n=$("#projName").value.trim()||$("#projSel").value;if(!n||!data.length){toast("Daten laden und einen Namen eingeben.");return}
+  await pdb("put","proj:"+n,{data,dname,contents,TB});await projList();$("#projSel").value=n;toast("Projekt gespeichert.")};
+$("#projLoad").onclick=async()=>{const S=await pdb("get","proj:"+$("#projSel").value);if(S)restore(S);else toast("Kein Projekt gewählt.")};
+$("#projDel").onclick=async()=>{const n=$("#projSel").value;if(n){await pdb("del","proj:"+n);projList()}};
+projList();
+/* ===== Selbsttest: index.html#tests ===== */
+async function runTests(){
+  const T=[],ok=(n,c)=>T.push((c?"✓ ":"✗ ")+n),tax=$("#pTax").value;$("#pTax").value="0";
+  const wr=await runJS("print(num('1.234,5'));print(describe([{a:1},{a:3},{a:5}],['a'])[0].median);print(sum([{a:1},{a:2}],'a'))");
+  ok("Rechen-Worker läuft"+(wr.error?" ("+wr.error+")":""),!wr.error&&wr.logs.join(",")=="1234.5,3,3");
+  ok("pNum 1.234,5",pNum("1.234,5")===1234.5);ok("pNum 12,00 €",pNum("12,00 €")===12);ok("pNum leer",pNum("")===null);
+  const A=(p,o)=>priceRow({id:"x",name:"A",price:p},{o,gl:""});
+  const t=A(100,{preis:80,status:"gefunden",quelle:"https://a.de"});ok("Teurer +25 %",t.Status=="Teurer"&&t["Preisdifferenz %"]==25);
+  ok("Günstiger",A(50,{preis:80,status:"gefunden"}).Status=="Günstiger");ok("Gleich",A(80,{preis:80,status:"gefunden"}).Status=="Gleich");
+  ok("Nicht verfügbar",A(10,{status:"nicht_verfuegbar"}).Status=="Nicht verfügbar");ok("Unplausibel",A(15,{preis:9999,status:"gefunden"}).Status=="Prüfen");
+  ok("Link javascript: blockiert",A(10,{preis:9,status:"gefunden",quelle:"javascript:1"}).Quelle==="");
+  ok("Zahlenprüfung erfundene Zahl",checkNums("Umsatz 9.999 €","total 100").bad.length==1);ok("Zahlenprüfung ok",checkNums("Umsatz 1.234,5 €","x 1234.5").bad.length==0);
+  const c0=contents;contents=[{role:"model",parts:[{functionCall:{id:"1",name:"run_js",args:{code:"x"}}}]},{role:"user",parts:[{functionResponse:{id:"1",name:"run_js",response:{result:"r"}}}]}];
+  const g=forGemini();ok("Gemini-Verlauf ohne Signatur wird Text",!g[0].parts[0].functionCall&&!g[1].parts[0].functionResponse);contents=c0;
+  ok("Fehlertext 429",/Limit/.test(friendlyHttpError(429,"")));ok("Fehlertext 0",/Verbindung/.test(friendlyHttpError(0,"x")));
+  const we=wpEval({angebote:[{anbieter:"A",preis:100,versand:5,quelle:"https://a.de"},{anbieter:"B",preis:"90,00",versand:null,quelle:"javascript:1"},{anbieter:"B",preis:90},{anbieter:"C",preis:110},{anbieter:"X",preis:5},{anbieter:"Y",preis:95,verfuegbar:false}]},120);
+  ok("Webpreissuche: Duplikat entfernt",we.O.length==5);ok("Webpreissuche: Ausreißer erkannt",we.O.find(x=>x.an=="X").out===true);
+  ok("Webpreissuche: günstigster ohne Ausreißer/nicht lieferbar",we.best&&we.best.an=="B"&&we.best.u==="");
+  ok("Webpreissuche: Median und Vergleich",we.st.med==100&&/über dem Median/.test(we.bul.join(" ")));
+  const wv=wpEval({angebote:[{anbieter:"A",preis:100,quelle:"https://a.de"},{anbieter:"B",preis:90,quelle:"https://b.de"},{anbieter:"C",preis:120,quelle:"https://c.de"}]},null,{"https://a.de":"ok","https://b.de":{seite:99},"https://c.de":"unlesbar"});
+  ok("Gegenprüfung: abweichender Preis wird unsicher, nicht günstigster",wv.best.an=="A"&&wv.O.find(x=>x.an=="B").unsure===true);
+  ok("Gegenprüfung: Zusammenfassung",/1 bestätigt, 1 abweichend, 1 nicht lesbar/.test(wv.bul[0]));
+  ok("Preisfrage erkannt",isPriceQ("Was kostet Bosch GSR?")&&isPriceQ("Preissuche: Zange")&&!isPriceQ("Umsatz pro Monat"));
+  const orp=pickOR({data:[{id:"a/b:free",context_length:8000,supported_parameters:["tools"],architecture:{input_modalities:["text"]}},{id:"c/d:free",context_length:128000,supported_parameters:["tools"],architecture:{input_modalities:["text","image"]}},{id:"e/f:free",context_length:200000,supported_parameters:["temperature"]},{id:"g/h",context_length:9000,supported_parameters:["tools"],pricing:{prompt:"0.5",completion:"1"}},{id:"i/j",context_length:5000,supported_parameters:["tools"],pricing:{prompt:"0",completion:"0"}}]});
+  ok("OpenRouter: nur kostenlose Modelle mit Tool-Unterstützung, größte zuerst",orp.ids.join()=="c/d:free,a/b:free,i/j");ok("OpenRouter: Bild-Modelle erkannt",orp.vision.join()=="c/d:free");
+  ok("Anbieter-Namen",PNAME.openrouter=="OpenRouter"&&KEYS.openrouter=="ok");
+  const nm=priceRow({id:"x",name:"A",price:null},{o:{preis:50,status:"gefunden"},gl:""});
+  ok("Ohne eigenen Preis: Nur Markt",nm.Status=="Nur Markt"&&nm["Wettbewerber-Preis"]==50&&nm["Preisdifferenz %"]==null);
+  const pl=parseList("Akku 18V; A1; 99,90\nBohrer");ok("Produktliste lesen",pl.length==2&&pl[0].price===99.9&&pl[0].id=="A1"&&pl[1].price===null);
+  const pr=pdfRows({spalten:["Art","Menge","Preis","Datum",""],zeilen:[["001","3","1.234,50 €","05.03.2026","x"],["002","4","12,00 €","06.03.2026"]]});
+  ok("PDF-Tabelle: Artikelnummer bleibt Text",pr.rows[0].Art==="001");
+  ok("PDF-Tabelle: Zahl und Datum erkannt",pr.rows[0].Preis===1234.5&&pr.rows[0].Datum==="2026-03-05"&&pr.rows[1].Menge===4);
+  ok("PDF-Tabelle: abweichende Zeile gezählt",pr.fixed===1&&pr.cols[4]==="Spalte 5");
+  $("#pTax").value=tax;const d=document.createElement("div");d.id="testout";d.textContent=T.join("\n")+"\n\n"+T.filter(x=>x[0]=="✓").length+" von "+T.length+" bestanden";document.body.appendChild(d)}
+if(location.hash=="#tests")addEventListener("load",()=>setTimeout(runTests,300));
+
+
+/* ===== PDF-Anhänge ===== */
+const PDFICON="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="58" height="58"><rect width="58" height="58" rx="10" fill="#c0392b"/><text x="29" y="35" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" font-family="sans-serif">PDF</text></svg>');
+async function addDocs(files){
+  for(const f of files){
+    if(IMGS.length>=4){toast("Maximal 4 Anhänge pro Frage.");break}
+    if(f.size>10*1048576){toast(f.name+" ist größer als 10 MB.");continue}
+    if(IMGS.filter(m=>m.mime=="application/pdf").reduce((a,m)=>a+m.size,f.size)>12*1048576){toast("Insgesamt höchstens 12 MB PDF pro Frage.");break}
+    try{
+      const url=await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(f)});
+      IMGS.push({mime:"application/pdf",data:String(url).split(",")[1],name:f.name,size:f.size,url:PDFICON})
+    }catch(e){toast("PDF konnte nicht gelesen werden: "+f.name)}}
+  showImgs();if(IMGS.some(m=>m.mime=="application/pdf"))toast("PDF angehängt. Stelle jetzt deine Frage dazu.")}
+$("#docIn").onchange=e=>{addDocs([...e.target.files]);e.target.value=""};
+
+
+/* ===== PDF-Tabelle als Datenquelle (Gemini liest, die Seite wandelt um) ===== */
+const isNumStr=v=>/^[\s€$£+\-−]*\d[\d.,\s]*\s*(€|EUR|Euro|%)?\s*$/i.test(String(v));
+const toNum=v=>{const t=String(v).replace(/−/g,"-").replace(/[^\d,.\-]/g,""),n=t.includes(",")?parseFloat(t.replace(/\./g,"").replace(",",".")):(/^-?\d{1,3}(\.\d{3})+$/.test(t)?parseFloat(t.replace(/\./g,"")):parseFloat(t));return isFinite(n)?n:null};
+function pdfRows(t){
+  const seen={},cols=(t.spalten||[]).map((c,i)=>{let n=String(c==null?"":c).trim()||"Spalte "+(i+1);if(seen[n]){seen[n]++;n+=" ("+seen[n]+")"}else seen[n]=1;return n});
+  let fixed=0;
+  const rows=(t.zeilen||[]).filter(Array.isArray).map(z=>{if(z.length!=cols.length)fixed++;const o={};cols.forEach((c,i)=>o[c]=z[i]==null?"":String(z[i]).trim());return o});
+  const D=/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/;
+  cols.forEach(c=>{
+    const v=rows.map(r=>r[c]).filter(x=>x!=="");if(!v.length)return;
+    if(v.filter(x=>D.test(x)).length/v.length>=.9)rows.forEach(r=>{const m=r[c].match(D);if(m)r[c]=m[3]+"-"+m[2].padStart(2,"0")+"-"+m[1].padStart(2,"0")});
+    else if(v.filter(isNumStr).length/v.length>=.9&&!v.some(x=>/^0\d/.test(x)||/^\d{9,}$/.test(x)))rows.forEach(r=>{r[c]=r[c]!==""&&isNumStr(r[c])?toNum(r[c]):null})});
+  return {rows,cols,fixed}}
+async function pdfTable(file){
+  if(file.size>10*1048576){toast("Das PDF ist größer als 10 MB.");return}
+  if(PROV!="gemini"){let k="";try{k=localStorage.getItem("gk")||""}catch(e){}if(!k){toast("Die PDF-Tabelle braucht einen Gemini-Key.");$("#set").open=true;return}setProv("gemini")}
+  const key=$("#key").value.trim();if(!key){toast("Bitte zuerst den Gemini-Key eintragen.");$("#set").open=true;return}
+  await loadModels();
+  const b64=String(await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(file)})).split(",")[1],pages=$("#pdfPages").value.trim();
+  const q="Lies das PDF und extrahiere die Tabelle(n) vollständig und originalgetreu. Gib NUR JSON zurück: {\"tabellen\":[{\"name\":\"kurzer Name\",\"spalten\":[\"...\"],\"zeilen\":[[\"...\"]]}]}. Regeln: Eine Zeile pro Tabellenzeile, jede Zeile hat genau so viele Werte wie Spalten. Zellen als Text exakt wie gedruckt (Zahlen mit Komma und Punkt wie im Dokument, nichts umrechnen, nichts runden). Leere Zellen als leerer String. Keine Zusammenfassung, keine erfundenen Zeilen. Mehrseitige Tabellen zusammenführen, Kopfzeilen nicht wiederholen. Gibt es keine Tabelle: {\"tabellen\":[]}."+(pages?" Lies nur die Seiten "+pages+".":"");
+  const body=JSON.stringify({contents:[{role:"user",parts:[{text:q},{inline_data:{mime_type:"application/pdf",data:b64}}]}],generationConfig:{temperature:0,maxOutputTokens:32768,responseMimeType:"application/json"}});
+  $("#info").textContent="PDF wird gelesen … das kann bis zu einer Minute dauern.";
+  let last="",res=null;
+  for(let m=Math.max(0,MODELS.indexOf($("#model").value));m<MODELS.length&&!res;m++){
+    for(let at=1;at<=2&&!res;at++){
+      const r=await xhr("POST",EP(MODELS[m]),key,body);
+      if(r.status>=200&&r.status<300){res=JSON.parse(r.text);break}
+      let msg=r.text;try{msg=JSON.parse(r.text).error.message}catch(_){}
+      last=friendlyHttpError(r.status,msg);
+      if(r.status==429&&at==1){$("#info").textContent="Limit erreicht, warte kurz …";await sleep(Math.min(+r.ra||15,30)*1000);continue}
+      if(r.status>=500&&at==1)continue;
+      if(![404,413,429].includes(r.status)&&r.status<500)throw new Error(last);
+      break}}
+  if(!res)throw new Error(last||"Keine Antwort");
+  const c=(res.candidates||[])[0]||{},o=parseJSONLoose(((c.content||{}).parts||[]).filter(p=>p.text&&!p.thought).map(p=>p.text).join(""));
+  if(!o||!Array.isArray(o.tabellen))throw new Error(c.finishReason=="MAX_TOKENS"?"Die Tabelle ist zu groß für eine Antwort. Gib einen Seitenbereich an (z. B. 1-3).":"Das PDF konnte nicht als Tabelle gelesen werden.");
+  const T={};let fixed=0;
+  o.tabellen.forEach((t,i)=>{const p=pdfRows(t);if(!p.rows.length)return;fixed+=p.fixed;let n=file.name+(o.tabellen.length>1?": "+(t.name||"Tabelle "+(i+1)):"");while(T[n])n+="'";T[n]=p.rows});
+  if(!Object.keys(T).length)throw new Error("Im PDF wurde keine Tabelle gefunden.");
+  load(T);
+  $("#info").textContent+=" · Per KI aus dem PDF gelesen, bitte Stichproben prüfen."+(fixed?" "+fixed+" Zeilen mit abweichender Spaltenzahl wurden angepasst.":"")+(c.finishReason=="MAX_TOKENS"?" Achtung: Die Antwort wurde abgeschnitten, es fehlen evtl. Zeilen.":"")}
+$("#pdfTab").onchange=async e=>{
+  const f=e.target.files[0];e.target.value="";if(!f)return;
+  const L=$("#pdfTabL");L.style.opacity=".5";L.style.pointerEvents="none";
+  try{await pdfTable(f)}catch(err){$("#info").textContent="PDF: "+err.message}
+  L.style.opacity="";L.style.pointerEvents=""};
+
+
+/* ===== Produktliste für den Preisvergleich ===== */
+function parseList(t){return t.split(/\n+/).map(l=>l.trim()).filter(Boolean).map(l=>{const p=l.split(/\s*[;\t|]\s*/);return {name:p[0],id:p[1]||"",price:p[2]?pNum(p[2]):null,url:"",ek:null}}).filter(r=>r.name)}
+/* ===== iPhone-Eingabeleiste: Anhänge und Diktat hinter ＋ ===== */
+(()=>{
+  const tools=document.querySelector(".composer-tools"),menu=document.createElement("div");menu.id="amenu";menu.hidden=true;
+  ["#cam","#pic","#docIn"].forEach(i=>menu.appendChild($(i).closest("label")));menu.appendChild($("#mic"));
+  const plus=document.createElement("button");plus.type="button";plus.id="plus";plus.className="ghost ic";plus.textContent="＋";
+  plus.setAttribute("aria-label","Foto, Bild, PDF oder Diktat");plus.setAttribute("aria-expanded","false");
+  tools.prepend(plus);$("#composer").insertBefore(menu,tools);
+  const set=o=>{menu.hidden=!o;plus.textContent=o?"✕":"＋";plus.setAttribute("aria-expanded",String(o))};
+  plus.onclick=()=>set(menu.hidden);
+  menu.addEventListener("click",()=>setTimeout(()=>set(false),350));
+  document.addEventListener("click",e=>{if(!menu.hidden&&!e.target.closest("#composer"))set(false)});
+  $("#q").placeholder="Frage stellen …"})();
+/* ===== Seitenmenü: Projekte, Suchverlauf, Schnellzugriff ===== */
+const qhGet=()=>{try{return JSON.parse(localStorage.getItem("qh")||"[]")}catch(e){return[]}};
+function qhAdd(q){q=String(q).trim();if(!q)return;try{const h=qhGet().filter(x=>x!=q);h.unshift(q);localStorage.setItem("qh",JSON.stringify(h.slice(0,50)))}catch(e){}}
+const dr=$("#drawer"),scrim=$("#scrim");
+function drOpen(o){
+  dr.classList.toggle("open",o);dr.setAttribute("aria-hidden",o?"false":"true");scrim.hidden=!o;
+  $("#menuBtn").setAttribute("aria-expanded",String(o));document.body.style.overflow=o?"hidden":"";
+  if(o){renderDrawer();$("#drClose").focus()}else $("#menuBtn").focus()}
+$("#menuBtn").onclick=()=>drOpen(!dr.classList.contains("open"));
+$("#drClose").onclick=scrim.onclick=()=>drOpen(false);
+addEventListener("keydown",e=>{if(e.key=="Escape"&&dr.classList.contains("open"))drOpen(false)});
+async function renderDrawer(){
+  const P=$("#drProj");P.innerHTML="";
+  const keys=((await pdb("keys"))||[]).filter(k=>String(k).startsWith("proj:")).map(k=>String(k).slice(5));
+  if(!keys.length)P.appendChild(el("p","mut","Noch keine Projekte. Speichere eines unter „Projekte“ oder starte ein neues."));
+  keys.forEach(n=>{const r=el("div","dr-item"),b=el("button","ghost sm dr-main","📁 "+n),x=el("button","ghost sm","✕");
+    x.setAttribute("aria-label","Projekt "+n+" löschen");
+    b.onclick=async()=>{const S=await pdb("get","proj:"+n);if(S){restore(S);drOpen(false)}};
+    x.onclick=async()=>{if(confirm("Projekt „"+n+"“ löschen?")){await pdb("del","proj:"+n);renderDrawer();projList()}};
+    r.append(b,x);P.appendChild(r)});
+  const H=$("#drHist");H.innerHTML="";const h=qhGet();
+  if(!h.length)H.appendChild(el("p","mut","Noch keine Fragen gestellt."));
+  h.forEach(q=>{const b=el("button","ghost sm dr-q",q);b.onclick=()=>{$("#q").value=q;grow();drOpen(false);$("#q").focus()};H.appendChild(b)})}
+$("#drHistClr").onclick=()=>{try{localStorage.removeItem("qh")}catch(e){}renderDrawer()};
+$("#drNew").onclick=async()=>{
+  if(data.length&&!confirm("Das aktuelle Projekt wird gespeichert und ein neues, leeres begonnen. Fortfahren?"))return;
+  if(data.length)await pdb("put","proj:"+(dname||"Projekt").slice(0,40)+" "+new Date().toLocaleDateString("de-DE"),{data,dname,contents,TB});
+  await pdb("del","sess");location.reload()};
+document.querySelectorAll("#drawer [data-go]").forEach(b=>b.onclick=()=>{
+  const g=b.dataset.go;drOpen(false);if(g=="theme"){$("#theme").click();return}
+  if(g=="wp"){$("#q").value="Preissuche: ";grow();$("#q").focus();return}
+  const t={data:$("#file").closest("section")||$("#file"),price:$("#price"),set:$("#set")}[g];
+  if(g=="price"||g=="set")t.open=true;setTimeout(()=>t.scrollIntoView({behavior:"smooth",block:"start"}),260)});
+let sx=0;addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
+addEventListener("touchend",e=>{if(dr.classList.contains("open")&&e.changedTouches[0].clientX-sx<-70)drOpen(false)},{passive:true});
+
+
+/* ===== Webpreissuche: Angebote im Netz finden (Gemini + Google-Websuche) ===== */
+const WPSYS="Du bist ein Preisrecherche-Assistent. Suche mit der Websuche aktuelle Angebote für das genannte Produkt bei verschiedenen Händlern (neue Ware, Endkundenpreis brutto, gleiche Variante und Verpackungseinheit). Erfinde nie Preise: Nenne nur Angebote, die du auf einer Seite gesehen hast. Antworte NUR mit JSON ohne Erklärung: {\"produkt\":\"genaue Bezeichnung\",\"angebote\":[{\"anbieter\":\"\",\"preis\":Zahl in Euro,\"versand\":Zahl oder null,\"verfuegbar\":true oder false,\"quelle\":\"direkte URL der Produktseite\",\"hinweis\":\"kurz\"}]}. Gibt es keine Angebote: {\"produkt\":\"\",\"angebote\":[]}.";
+const WPRE=/^\s*(preissuche|preis(?:\s+für)?|marktpreis|was kostet|wie teuer ist|wie\s?viel kostet)\b[:\s]*/i,WPOWN=/[,;]?\s*(?:mein(?:en)?\s+preis|vk)\s*[:=]?\s*([\d.,]+)\s*€?/i;
+const isPriceQ=q=>WPRE.test(q);
+const wpMed=a=>{const s=a.slice().sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2};
+function wpEval(o,mine,chk){chk=chk||{};
+  const seen=new Set();
+  let O=(o&&Array.isArray(o.angebote)?o.angebote:[]).map(x=>({an:String(x.anbieter||"").trim(),p:pNum(x.preis),v:pNum(x.versand),ok:x.verfuegbar!==false,u:/^https?:\/\//.test(x.quelle||"")?x.quelle:"",h:String(x.hinweis||"")})).filter(x=>x.an&&x.p>0)
+    .filter(x=>{const k=x.an.toLowerCase()+"|"+x.p;if(seen.has(k))return false;seen.add(k);return true});
+  O.forEach(x=>{x.g=x.p+(x.v||0);const c=chk[x.u];x.c=c?(c==="ok"?"ok":c==="unlesbar"?"unlesbar":"abw"):"";
+    if(x.c=="abw"){x.unsure=true;x.h=("Auf der Seite steht "+pMoney(c.seite)+". "+x.h).trim()}});
+  const med=O.length?wpMed(O.map(x=>x.p)):0;
+  O.forEach(x=>{x.out=O.length>2&&(x.p<med*.4||x.p>med*2.5)});
+  const rk=x=>x.out?3:x.unsure?2:!x.ok?1:x.c=="unlesbar"?.5:0;
+  O.sort((a,b)=>(rk(a)-rk(b))||a.g-b.g);
+  const V=O.filter(x=>!x.out&&x.ok&&!x.unsure),best=V[0]||null,pr=V.map(x=>x.p),st=V.length?{min:Math.min(...pr),max:Math.max(...pr),med:wpMed(pr),avg:pr.reduce((a,b)=>a+b,0)/pr.length}:null;
+  const bul=[],eur=pMoney,pc=x=>x.toLocaleString("de-DE",{maximumFractionDigits:1});
+  bul.push(O.length?"Gefunden: "+O.length+" Angebote bei "+new Set(O.map(x=>x.an.toLowerCase())).size+" Händlern."+(O.length-V.length?" Davon nicht gewertet (nicht lieferbar oder Ausreißer): "+(O.length-V.length)+".":""):"Es wurden keine Angebote gefunden.");
+  const nc=O.filter(x=>x.c);
+  if(nc.length)bul[0]+=" Auf der Produktseite geprüft: "+nc.filter(x=>x.c=="ok").length+" bestätigt, "+nc.filter(x=>x.c=="abw").length+" abweichend, "+nc.filter(x=>x.c=="unlesbar").length+" nicht lesbar.";
+  if(best)bul.push("Günstigstes Angebot: "+best.an+" mit "+eur(best.p)+(best.v?" plus "+eur(best.v)+" Versand ("+eur(best.g)+" gesamt)":"")+".");
+  if(st)bul.push("Preisspanne: "+eur(st.min)+" bis "+eur(st.max)+", Median "+eur(st.med)+", Durchschnitt "+eur(st.avg)+".");
+  if(st&&mine>0){const d=(mine-st.med)/st.med*100;bul.push("Dein Preis "+eur(mine)+" liegt "+pc(Math.abs(d))+" % "+(Math.abs(d)<.5?"genau im Markt (Median).":d>0?"über dem Median.":"unter dem Median."))}
+  bul.push("Die Preise stammen aus einer KI-gestützten Websuche und sind nicht verifiziert. Prüfe wichtige Werte über die Links.");
+  return {O,V,best,st,bul:bul.slice(0,5)}}
+async function webPrice(q){
+  busy=true;$("#go").disabled=true;
+  const own=(q.match(WPOWN)||[])[1],mine=own?pNum(own):null,name=q.replace(WPRE,"").replace(WPOWN,"").replace(/\?+$/,"").trim();
+  const a=el("div","msg a"),st=el("div","st","Websuche läuft …");
+  $("#chat").append(el("div","msg u","🔎 "+q),a);a.appendChild(st);a.scrollIntoView({block:"end"});
+  try{
+    if(!name)throw new Error("Welches Produkt soll ich suchen? Beispiel: Preissuche Bosch GSR 18V-55");
+    if(PROV!="gemini"){let k="";try{k=localStorage.getItem("gk")||""}catch(e){}if(!k){$("#set").open=true;throw new Error("Die Webpreissuche braucht einen Gemini-Key. Trage ihn in den Einstellungen ein.")}setProv("gemini")}
+    const key=$("#key").value.trim();if(!key){$("#set").open=true;throw new Error("Bitte zuerst den Gemini-Key eintragen.")}
+    await loadModels();
+    const sites=$("#pSites").value.trim(),n=10;
+    const body=JSON.stringify({systemInstruction:{parts:[{text:WPSYS}]},contents:[{role:"user",parts:[{text:"Produkt: "+name+". Nenne bis zu "+n+" Angebote von verschiedenen Händlern. "+(sites?"Bevorzugte Websites: "+sites+".":"Suche auf gängigen deutschen Shops und Preisvergleichen.")}]}],tools:[{google_search:{}}]});
+    let res=null,last="";
+    for(let m=Math.max(0,MODELS.indexOf($("#model").value));m<MODELS.length&&!res;m++){
+      for(let at=1;at<=2&&!res;at++){
+        const r=await xhr("POST",EP(MODELS[m]),key,body);
+        if(r.status>=200&&r.status<300){res=JSON.parse(r.text);break}
+        let msg=r.text;try{msg=JSON.parse(r.text).error.message}catch(_){}
+        last=friendlyHttpError(r.status,msg);
+        if(r.status==429&&at==1){st.textContent="Limit erreicht, warte kurz …";await sleep(Math.min(+r.ra||15,30)*1000);continue}
+        if(r.status>=500&&at==1)continue;
+        if(![404,413,429].includes(r.status)&&r.status<500)throw new Error(last);
+        break}}
+    if(!res)throw new Error(last||"Keine Antwort");
+    const c=(res.candidates||[])[0]||{},o=parseJSONLoose(((c.content||{}).parts||[]).filter(p=>p.text&&!p.thought).map(p=>p.text).join(""));
+    if(!o)throw new Error("Die Antwort konnte nicht gelesen werden. Versuche es mit genauerer Produktbezeichnung.");
+    const chk={};
+    if($("#pVerify").checked){
+      const cand=wpEval(o,mine).O.filter(x=>x.u&&x.ok&&!x.out).slice(0,5);
+      for(let i=0;i<cand.length;i++){
+        st.textContent="Prüfe Produktseite "+(i+1)+" von "+cand.length+" …";
+        let vp=null;try{vp=await verifyPrice(cand[i].u,key)}catch(e){}
+        chk[cand[i].u]=vp==null?"unlesbar":Math.abs(vp-cand[i].p)/cand[i].p>.01?{seite:vp}:"ok"}}
+    const R=wpEval(o,mine,chk);
+    a.appendChild(el("div","p","Webpreissuche: "+(o.produkt||name)));
+    if(R.O.length){
+      const w=el("div","tw"),t=el("table"),h=t.insertRow();
+      ["Anbieter","Preis","Versand","Gesamt","Status","Quelle"].forEach(x=>h.appendChild(el("th",/Preis|Versand|Gesamt/.test(x)?"num":null,x)));
+      R.O.forEach(x=>{const tr=t.insertRow(),cell=(txt,cls)=>{const d=tr.insertCell();d.textContent=txt;if(cls)d.className=cls;return d};
+        const d0=cell((x===R.best?"★ ":"")+x.an);if(x===R.best)d0.style.fontWeight="700";
+        cell(pMoney(x.p),"num");cell(x.v?pMoney(x.v):"–","num");cell(pMoney(x.g),"num");
+        const s2=cell(x.out?"! Ausreißer, prüfen":x.unsure?"~ Unsicher, Seite weicht ab":!x.ok?"Nicht lieferbar":"Lieferbar"+(x.c=="ok"?" · bestätigt":x.c=="unlesbar"?" · Seite nicht lesbar":""));if(x.h)s2.title=x.h;
+        const l=tr.insertCell();if(x.u){const an=el("a",null,"Link");an.href=x.u;an.target="_blank";an.rel="noopener noreferrer";l.appendChild(an)}else l.textContent="–"});
+      w.appendChild(t);a.appendChild(w);
+      const rows=R.O.map(x=>({Anbieter:x.an,Preis:x.p,Versand:x.v,Gesamt:x.g,Status:x.out?"Ausreißer":x.unsure?"Unsicher":x.ok?"Lieferbar":"Nicht lieferbar",Geprüft:x.c=="ok"?"ja":x.c=="abw"?"abweichend":x.c=="unlesbar"?"nicht lesbar":"nein",Link:x.u,Hinweis:x.h})),bx=el("div","row"),b1=el("button","ghost sm","CSV speichern"),b2=el("button","ghost sm","Excel speichern");
+      b1.onclick=()=>exportRows(rows,"csv");b2.onclick=()=>exportRows(rows,"xlsx");bx.append(b1,b2);a.appendChild(bx)}
+    const ul=el("ul","pbul");R.bul.forEach(l=>ul.appendChild(el("li",null,l)));a.appendChild(ul)
+  }catch(e){a.appendChild(el("div","err",e.message))}
+  st.remove();busy=false;$("#go").disabled=false;a.scrollIntoView({block:"end"})}
+
+if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol))
+  navigator.serviceWorker.register("sw.js").then(reg=>{reg.addEventListener("updatefound",()=>{const w=reg.installing;if(w)w.addEventListener("statechange",()=>{if(w.state=="installed"&&navigator.serviceWorker.controller)toast("Neue Version geladen. Lade die App neu, um sie zu nutzen.")})})}).catch(()=>{});
+/* ===== App-Funktionen: Installieren, Offline, Speicher, Verknüpfungen ===== */
+let DIP=null;
+const isStandalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();DIP=e;$("#instBtn").hidden=false;$("#instHint").textContent="Installiere den Daten-Agent als App mit eigenem Icon, ohne Browserleiste und mit Offline-Start."});
+$("#instBtn").onclick=async()=>{if(!DIP)return;DIP.prompt();try{await DIP.userChoice}catch(e){}DIP=null;$("#instBtn").hidden=true};
+addEventListener("appinstalled",()=>{toast("App installiert.");$("#drInst").hidden=true});
+(()=>{
+  if(isStandalone()){$("#drInst").hidden=true}
+  else{const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform=="MacIntel"&&navigator.maxTouchPoints>1);
+    $("#instHint").textContent=ios?"Tippe in Safari auf Teilen (Quadrat mit Pfeil) und dann auf „Zum Home-Bildschirm“. Danach startet der Daten-Agent wie eine App ohne Browserleiste.":"Öffne das Browser-Menü und wähle „App installieren“ oder „Zum Startbildschirm“."}
+  if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
+  addEventListener("offline",()=>toast("Offline: Die KI-Funktionen brauchen Internet. Projekte und Verlauf bleiben nutzbar."));
+  addEventListener("online",()=>toast("Wieder online."));
+  const u=new URLSearchParams(location.search),q=u.get("q");
+  if(q){$("#q").value=q;grow();setTimeout(()=>$("#q").focus(),300)}
+  if(u.get("go")=="price"){$("#price").open=true;setTimeout(()=>$("#price").scrollIntoView(),400)}
+})();
+const composer=$("#composer")||document.querySelector(".bar");
+if(composer&&composer.tagName==="FORM"){
+  composer.addEventListener("submit",e=>{e.preventDefault();const b=$("#go");if(b)b.click()});
+}
+if($("#stop"))$("#stop").onclick=()=>{
+  if(abortAsk)try{abortAsk.abort()}catch(e){}
+  setInfo("Wird abgebrochen …","warn");toast("Abgebrochen","err");
+};
+$("#go").onclick=()=>{
+  const q=$("#q").value.trim()||(IMGS.length?(IMGS.every(m=>m.mime=="application/pdf")?"Fasse das PDF zusammen und werte es aus.":"Beschreibe den Anhang und werte ihn aus."):"");
+  if(q){
+    $("#q").value="";grow();
+    // iPhone: Tastatur schließen, damit die Antwort sichtbar wird
+    if(matchMedia("(pointer:coarse)").matches)$("#q").blur();
+    ask(q);
+  }
+};
+$("#rep").onclick=report;
+if($("#autorep"))$("#autorep").onclick=()=>autoReport();
+if($("#repmd"))$("#repmd").onclick=()=>exportMarkdown(false);
+if($("#replast"))$("#replast").onclick=()=>exportMarkdown(true);
+
+if($("#star"))$("#star").onclick=()=>{const q=$("#q").value.trim();if(q&&!SQ.includes(q)){SQ.push(q);saveSQ();chips(SUG)}};
+function grow(){const q=$("#q");q.style.height="auto";const max=window.matchMedia("(max-width:520px)").matches?120:160;q.style.height=Math.min(q.scrollHeight,max)+"px"}
+const growDebounced=debounce(grow,50);
+$("#q").oninput=growDebounced;
+$("#q").onkeydown=e=>{
+  if(e.key=="Enter"&&(e.metaKey||e.ctrlKey||(!e.shiftKey&&!e.isComposing))){e.preventDefault();$("#go").click()}
+  if(e.key=="Escape")e.target.blur()};
+
+
+/* iPhone: Composer über der Tastatur halten */
+(function(){
+  const root=document.documentElement;
+  const bar=document.querySelector(".bar");
+  const q=$("#q");
+  function setKb(){
+    try{
+      if(!window.visualViewport){root.style.setProperty("--kb","0px");return}
+      const vv=window.visualViewport;
+      const kb=Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
+      root.style.setProperty("--kb", kb>40 ? kb+"px" : "0px");
+    }catch(e){root.style.setProperty("--kb","0px")}
+  }
+  if(window.visualViewport){
+    visualViewport.addEventListener("resize",setKb);
+    visualViewport.addEventListener("scroll",setKb);
+  }
+  window.addEventListener("resize",setKb);
+  q.addEventListener("focus",()=>{
+    setKb();
+    setTimeout(()=>{
+      setKb();
+      try{q.scrollIntoView({block:"nearest",behavior:"smooth"})}catch(e){}
+      // Chat-Ende sichtbar lassen
+      const chat=$("#chat");
+      if(chat&&chat.lastElementChild)try{chat.lastElementChild.scrollIntoView({block:"nearest"})}catch(e){}
+    },300);
+  });
+  q.addEventListener("blur",()=>setTimeout(setKb,100));
+  setKb();
+})();
+/* iOS: Datei-Picker nach Auswahl Fokus zurück */
+$("#file").addEventListener("change",()=>setTimeout(()=>$("#q").blur(),50));
+
+document.querySelectorAll(".ex-ask").forEach(b=>{
+  b.onclick=()=>{
+    const q=b.getAttribute("data-q");
+    if(!q)return;
+    if(!data.length){
+      $("#info").textContent="Zuerst Beispieldaten oder eine Datei laden, dann das Beispiel starten.";
+      $("#demo").focus();
+      return;
+    }
+    ask(q);
+  };
+});
+document.querySelectorAll(".ex-copy").forEach(b=>{
+  b.onclick=async()=>{
+    const pre=b.closest(".ex-item")&&b.closest(".ex-item").querySelector("pre");
+    if(!pre)return;
+    const text=pre.textContent;
+    try{
+      await navigator.clipboard.writeText(text);
+      const old=b.textContent;b.textContent="Kopiert";
+      setTimeout(()=>{b.textContent=old},1200);
+    }catch(e){
+      $("#info").textContent="Kopieren nicht möglich – Code manuell markieren.";
+    }
+  };
+});
+
+</script>
+
+</body>
+</html>

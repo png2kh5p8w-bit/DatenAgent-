@@ -1,0 +1,24 @@
+{
+  "name": "Daten-Agent",
+  "short_name": "Daten-Agent",
+  "description": "Daten, PDFs und Bilder mit KI auswerten und Preise im Netz vergleichen.",
+  "lang": "de",
+  "id": "./",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0b2f3b",
+  "theme_color": "#0b2f3b",
+  "categories": ["productivity", "business", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Webpreissuche", "short_name": "Preissuche", "url": "./?q=Preissuche:%20", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Preisvergleich", "short_name": "Preisvergleich", "url": "./?go=price", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
